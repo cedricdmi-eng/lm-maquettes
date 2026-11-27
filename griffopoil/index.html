@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Griff’O Poil · Maquette de la nouvelle page d’accueil</title>
+<meta name="description" content="Salon de toilettage professionnel pour chiens, chats et lapins sur la rue King Est à Sherbrooke.">
+<link rel="icon" href="img/logo-icone.webp">
+<link rel="preload" href="fonts/roboto-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/montserrat-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/roboto-slab-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/roboto-slab-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/roboto-slab-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/roboto-slab-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+:root{
+  --teal:#5ABFC1;--teal-d:#3E9EA0;--teal-dd:#2C7F81;
+  --aqua:#A4DCDD;--mint:#D8F0F0;--mint2:#EDF8F8;
+  --ink:#2A2B2B;--ink2:#383A3A;--grey:#D2D2D2;
+  --cream:#F7F3F0;--white:#fff;--muted:#5E6262;--line:rgba(42,43,43,.1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:"Roboto Slab",Georgia,serif;font-weight:700;line-height:1.12;margin:0;color:var(--ink);letter-spacing:-.01em}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+p{margin:0 0 1em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d);margin-bottom:18px}
+.eyebrow:before{content:"";width:34px;height:2px;background:currentColor;border-radius:2px}
+.eyebrow.lt{color:var(--aqua)}
+.mark{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M2 13c40-7 92-9 196-6' stroke='%235ABFC1' stroke-width='9' fill='none' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E") no-repeat left bottom/100% .42em;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .04em}
+.mark.lt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M2 13c40-7 92-9 196-6' stroke='%235ABFC1' stroke-width='9' fill='none' stroke-linecap='round' opacity='.9'/%3E%3C/svg%3E")}
+
+/* boutons */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .25s,background .25s,box-shadow .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .25s}
+.btn:hover svg.ar{transform:translateX(3px)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 16px 34px -14px rgba(90,191,193,.95);position:relative;overflow:hidden}
+.btn-teal:hover{background:var(--teal-d)}
+.btn-teal:before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 5s infinite}
+@keyframes shine{0%,72%{left:-60%}100%{left:130%}}
+.btn-glass{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(8px)}
+.btn-glass:hover{background:#fff;color:var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#000}
+.btn-line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+.ribbon{background:var(--ink);color:#fff;font-size:.8rem;font-weight:500;text-align:center;padding:8px 12px;position:relative;z-index:7}
+.ribbon b{color:var(--aqua);font-weight:700}
+
+/* en-tête */
+.top{position:absolute;top:37px;left:0;right:0;z-index:6}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;transition:padding .3s}
+.top.fixed{position:fixed;top:0;background:rgba(42,43,43,.95);backdrop-filter:blur(14px);box-shadow:0 12px 30px -16px rgba(0,0,0,.6);animation:slideDown .35s ease}
+.top.fixed .wrap{padding-top:10px;padding-bottom:10px}
+.top.fixed .brand img{height:46px}
+@keyframes slideDown{from{transform:translateY(-100%)}to{transform:none}}
+.brand img{height:62px;width:auto;transition:height .3s}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a.l{white-space:nowrap;color:rgba(255,255,255,.9);text-decoration:none;font-weight:600;font-size:.94rem;position:relative;padding:4px 0}
+.nav a.l:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;border-radius:2px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a.l:hover:after,.nav a.l.on:after{transform:scaleX(1)}
+.right{display:flex;align-items:center;gap:10px}
+.btn-sm{padding:12px 22px;font-size:.9rem}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);cursor:pointer;position:relative;z-index:8}
+.burger i{position:absolute;left:15px;right:15px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
+body.menu-open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0}
+body.menu-open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* héros */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ink)}
+.hero .bg{position:absolute;inset:0;background:url(img/salon.webp) center 60%/cover no-repeat;animation:kb 26s ease-in-out infinite alternate;transform-origin:60% 60%}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(100deg,rgba(30,32,32,.92) 0%,rgba(30,32,32,.78) 38%,rgba(44,127,129,.38) 72%,rgba(44,127,129,.15) 100%),linear-gradient(0deg,rgba(30,32,32,.65),transparent 40%)}
+.hero .wrap{position:relative;width:100%;padding-top:170px;padding-bottom:120px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{color:#fff;font-size:clamp(2.6rem,5.6vw,4.7rem);line-height:1.04;letter-spacing:-.02em;max-width:13ch;margin-bottom:22px}
+.hero .lead{font-family:"Roboto Slab",serif;font-weight:500;font-size:clamp(1.15rem,1.8vw,1.45rem);color:rgba(255,255,255,.92);max-width:34ch;margin-bottom:32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 15px;font-size:.84rem;font-weight:600;backdrop-filter:blur(6px)}
+.chip svg{width:16px;height:16px;color:var(--aqua)}
+.rate-card{justify-self:end;background:rgba(255,255,255,.96);color:var(--ink);border-radius:22px;padding:24px 26px;max-width:330px;box-shadow:0 30px 60px -25px rgba(0,0,0,.55);animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.rate-card .big{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.rate-card .big b{font-family:"Roboto Slab",serif;font-size:2.8rem;line-height:1}
+.stars{display:flex;gap:2px;color:#F4B63F}
+.stars svg{width:18px;height:18px}
+.rate-card small{display:block;color:var(--muted);font-size:.8rem;font-weight:600}
+.rate-card q{display:block;font-size:.93rem;font-style:italic;color:var(--ink2);border-top:1px solid var(--line);padding-top:12px;margin-top:4px;quotes:"« " " »"}
+.rate-card q+span{display:block;font-size:.8rem;font-weight:700;color:var(--teal-d);margin-top:8px}
+.scroll{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.55);border-radius:20px}
+.scroll:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;background:#fff;border-radius:2px;animation:wheel 1.8s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* sections */
+section{position:relative}
+.sec{padding:110px 0}
+.center{text-align:center}
+.center .eyebrow{justify-content:center}
+.sub{color:var(--muted);font-size:1.06rem;max-width:62ch}
+.center .sub{margin:16px auto 0}
+
+/* intro */
+.intro{background:var(--white);overflow:hidden}
+.intro .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.pup{position:relative;display:flex;justify-content:center}
+.pup:before{content:"";position:absolute;width:min(86%,440px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--mint),var(--aqua));bottom:4%;}
+.pup:after{content:"";position:absolute;width:min(96%,490px);aspect-ratio:1;border-radius:50%;border:2px dashed var(--aqua);bottom:-1%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pup img{position:relative;z-index:1;width:62%;max-width:330px;filter:drop-shadow(0 30px 30px rgba(42,43,43,.18))}
+.pup .badge{position:absolute;z-index:2;right:4%;top:10%;background:var(--ink);color:#fff;border-radius:16px;padding:14px 18px;font-size:.86rem;font-weight:600;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.pup .badge b{display:block;font-family:"Roboto Slab",serif;color:var(--aqua);font-size:1.15rem}
+.intro h2{margin-bottom:24px}
+.intro p{color:var(--ink2);font-size:1.05rem}
+.intro p b{color:var(--ink)}
+.hl{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hl span{display:inline-flex;align-items:center;gap:8px;background:var(--mint2);border:1px solid var(--mint);color:var(--teal-dd);font-weight:700;font-size:.88rem;padding:9px 16px;border-radius:999px}
+.hl svg{width:17px;height:17px}
+
+/* services */
+.services{background:var(--ink);color:#fff;overflow:hidden}
+.services:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(90,191,193,.22),transparent 65%);top:-220px;right:-180px}
+.services h2{color:#fff;max-width:20ch;margin:0 auto}
+.services .sub{color:rgba(255,255,255,.72)}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:60px}
+.card{grid-column:span 2;position:relative;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:34px 30px 30px;transition:transform .35s,background .35s,border-color .35s;overflow:hidden}
+.card:nth-child(4){grid-column:2/span 2}
+.card:hover{transform:translateY(-6px);background:rgba(90,191,193,.1);border-color:rgba(90,191,193,.5)}
+.card .ico{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;background:var(--teal);color:#fff;margin-bottom:22px;transition:transform .35s}
+.card:hover .ico{transform:rotate(-8deg) scale(1.06)}
+.card .ico svg{width:30px;height:30px}
+.card h3{color:#fff;font-size:1.45rem;margin-bottom:12px}
+.card p{color:rgba(255,255,255,.74);font-size:.95rem;margin:0}
+.card .n{position:absolute;right:22px;top:18px;font-family:"Roboto Slab",serif;font-weight:800;font-size:3.2rem;color:rgba(255,255,255,.06);line-height:1}
+
+/* promesse */
+.promise{background:var(--mint2)}
+.promise .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.promise .ph{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 40px 70px -35px rgba(42,43,43,.45)}
+.promise .ph img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.promise .tag{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:14px;padding:12px 16px;font-weight:700;font-size:.88rem;display:flex;align-items:center;gap:10px;box-shadow:0 14px 30px -14px rgba(0,0,0,.35)}
+.promise .tag svg{width:22px;height:22px;color:var(--teal-d)}
+.promise h2{margin-bottom:24px}
+.promise p{font-size:1.06rem;color:var(--ink2)}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.ticks svg{flex:none;width:24px;height:24px;color:#fff;background:var(--teal);border-radius:50%;padding:5px;margin-top:1px}
+
+/* soins spécialisés */
+.species{background:var(--cream)}
+.sp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px}
+.sp{background:#fff;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 26px 50px -36px rgba(42,43,43,.5);transition:transform .35s,box-shadow .35s}
+.sp:hover{transform:translateY(-8px);box-shadow:0 40px 60px -36px rgba(42,43,43,.55)}
+.sp .im{position:relative;aspect-ratio:4/4.3;overflow:hidden}
+.sp .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sp:hover .im img{transform:scale(1.06)}
+.sp .im:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(42,43,43,.55),transparent 45%)}
+.sp .im h3{position:absolute;left:28px;bottom:22px;z-index:1;color:#fff;font-size:2rem}
+.sp .bd{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.sp .bd p{color:var(--ink2);font-size:.97rem;flex:1}
+.sp .lnk{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--teal-dd);text-decoration:none;font-size:.95rem;margin-top:8px}
+.sp .lnk svg{width:18px;height:18px;transition:transform .25s}
+.sp:hover .lnk svg{transform:translateX(4px)}
+.sp:nth-child(2) .lnk{color:var(--ink)}
+.sp-top{height:6px}
+.sp:nth-child(1) .sp-top{background:var(--ink)}
+.sp:nth-child(2) .sp-top{background:var(--grey)}
+.sp:nth-child(3) .sp-top{background:var(--teal)}
+
+/* philosophie */
+.philo{background:var(--ink);color:#fff;overflow:hidden}
+.philo .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.philo h2{color:#fff;margin-bottom:26px}
+.philo p{color:rgba(255,255,255,.8);font-size:1.05rem}
+.philo .more{display:inline-flex;align-items:center;gap:10px;color:var(--aqua);font-weight:700;text-decoration:none;margin-top:10px;border-bottom:1px solid rgba(164,220,221,.4);padding-bottom:3px}
+.philo .more:hover{border-color:var(--aqua)}
+.philo .more svg{width:18px;height:18px}
+.shop{position:relative}
+.shop img{border-radius:28px;width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:0 40px 70px -30px rgba(0,0,0,.7)}
+.shop .addr{position:absolute;left:-28px;bottom:36px;background:var(--teal);color:#fff;border-radius:18px;padding:16px 20px;font-weight:700;font-size:.92rem;line-height:1.4;box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
+.shop .addr small{display:block;font-weight:500;opacity:.9}
+
+/* avis */
+.reviews{background:#fff}
+.rv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:18px;background:var(--mint2);border:1px solid var(--mint);border-radius:20px;padding:18px 24px}
+.score b{font-family:"Roboto Slab",serif;font-size:2.6rem;line-height:1}
+.score small{display:block;color:var(--muted);font-weight:600;font-size:.84rem;margin-top:4px}
+.rv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+.rv{background:var(--cream);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;position:relative}
+.rv:before{content:"“";position:absolute;right:20px;top:4px;font-family:"Roboto Slab",serif;font-size:5rem;color:var(--aqua);line-height:1}
+.rv p{font-size:.95rem;color:var(--ink2);flex:1;margin:14px 0 18px}
+.rv .who{display:flex;align-items:center;gap:12px;font-weight:700;font-size:.92rem}
+.rv .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:800}
+.rv .who small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.g-link{display:inline-flex;align-items:center;gap:8px;margin-top:34px;font-weight:700;color:var(--teal-dd);text-decoration:none}
+.g-link svg{width:18px;height:18px}
+
+/* contact */
+.contact{background:var(--mint2);overflow:hidden}
+.contact .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:start}
+.contact h2{margin-bottom:20px}
+.info{display:grid;gap:14px;margin-top:30px}
+.info a,.info div{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:18px;padding:18px 20px;text-decoration:none;box-shadow:0 14px 30px -26px rgba(42,43,43,.6);transition:transform .25s}
+.info a:hover{transform:translateX(4px)}
+.info .i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--teal);color:#fff;display:grid;place-items:center}
+.info .i svg{width:22px;height:22px}
+.info b{display:block;font-size:1.02rem}
+.info span{color:var(--muted);font-size:.92rem}
+.hours{display:grid;grid-template-columns:auto auto;gap:2px 18px;font-size:.92rem;color:var(--ink2)}
+.hours .t{font-weight:700;color:var(--ink)}
+.form{background:#fff;border-radius:28px;padding:40px;box-shadow:0 40px 70px -40px rgba(42,43,43,.5)}
+.form h3{font-size:1.7rem;margin-bottom:6px}
+.form .s{color:var(--muted);font-size:.94rem;margin-bottom:24px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.f label{font-size:.82rem;font-weight:700}
+.f input,.f select,.f textarea{font:inherit;font-size:.95rem;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;background:var(--cream);color:var(--ink);transition:border-color .2s,background .2s;width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+.f textarea{min-height:110px;resize:vertical}
+.pets{display:flex;gap:10px;flex-wrap:wrap}
+.pets label{cursor:pointer}
+.pets input{position:absolute;opacity:0}
+.pets span{display:inline-flex;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:.9rem;background:var(--cream);transition:.2s}
+.pets input:checked+span{background:var(--teal);border-color:var(--teal);color:#fff}
+.form .btn{width:100%;margin-top:6px}
+.form .note{font-size:.8rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* pied de page */
+footer{background:#1F2020;color:rgba(255,255,255,.75);padding:70px 0 30px;font-size:.93rem}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.ft img{height:66px;width:auto;margin-bottom:18px}
+.ft h4{color:#fff;font-size:1.05rem;margin-bottom:16px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.ft a{text-decoration:none}
+.ft a:hover{color:var(--aqua)}
+.soc{display:flex;gap:10px;margin-top:16px}
+.soc a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08)}
+.soc a:hover{background:var(--teal);color:#fff}
+.soc svg{width:18px;height:18px}
+.legal{border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.84rem}
+.legal a{color:var(--aqua);text-decoration:none}
+
+/* barre mobile + haut de page */
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:9}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop svg.r{position:absolute;inset:0;width:54px;height:54px;transform:rotate(-90deg)}
+.totop svg.r circle{fill:none;stroke-width:3}
+.totop svg.a{width:20px;height:20px}
+
+/* apparitions */
+.rv-in{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv-in.on{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+@media (max-width:1100px){
+  .rv-grid{grid-template-columns:repeat(2,1fr)}
+  .nav{gap:20px}
+}
+@media (max-width:980px){
+  .burger{display:block}
+  .nav{position:fixed;inset:0;background:rgba(30,32,32,.98);flex-direction:column;justify-content:center;gap:26px;opacity:0;visibility:hidden;transition:.35s;z-index:7}
+  .nav a.l{font-size:1.4rem;font-family:"Roboto Slab",serif}
+  body.menu-open .nav{opacity:1;visibility:visible}
+  .right .btn{display:none}
+  .hero .wrap{grid-template-columns:1fr;padding-top:150px;padding-bottom:110px}
+  .rate-card{justify-self:start}
+  .intro .grid,.promise .grid,.philo .grid,.contact .grid{grid-template-columns:1fr;gap:50px}
+  .cards{grid-template-columns:1fr 1fr}
+  .card,.card:nth-child(4){grid-column:auto}
+  .card:nth-child(5){grid-column:1/-1}
+  .sp-grid{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+  .ft{grid-template-columns:1fr 1fr}
+  .shop{max-width:460px;margin:0 auto}
+  .shop .addr{left:14px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .sec{padding:80px 0}
+  .ribbon{font-size:.72rem}
+  .top{top:33px}
+  .brand img{height:48px}
+  .hero h1{font-size:2.45rem}
+  .cta-row .btn{width:100%}
+  .cards,.rv-grid,.row{grid-template-columns:1fr}
+  .card:nth-child(5){grid-column:auto}
+  .form{padding:28px 22px}
+  .ft{grid-template-columns:1fr}
+  .rate-card{max-width:none;width:100%}
+  .pup .badge{right:0;top:4%}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--ink);box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 10px;color:#fff;text-decoration:none;font-weight:700;font-size:.92rem}
+  .mbar a+a{background:var(--teal)}
+  .mbar svg{width:18px;height:18px}
+  body{padding-bottom:54px}
+  .totop{bottom:72px;right:16px}
+  .scroll{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv-in{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="currentColor"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="paw" viewBox="0 0 24 24"><ellipse cx="6.5" cy="9" rx="2" ry="2.6" fill="currentColor"/><ellipse cx="10.2" cy="5.6" rx="2" ry="2.6" fill="currentColor"/><ellipse cx="13.8" cy="5.6" rx="2" ry="2.6" fill="currentColor"/><ellipse cx="17.5" cy="9" rx="2" ry="2.6" fill="currentColor"/><path d="M12 11c-3 0-6 3.6-6 6.2 0 1.8 1.4 2.8 3 2.8 1.2 0 1.9-.6 3-.6s1.8.6 3 .6c1.6 0 3-1 3-2.8 0-2.6-3-6.2-6-6.2z" fill="currentColor"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.3-9.2C1.4 7.4 3.6 4 7 4c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v7h4v-7h3l1-4h-4V8.5c0-.3.2-.5.5-.5z" fill="currentColor"/></symbol>
+  <symbol id="g" viewBox="0 0 24 24"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z" fill="#4285F4"/><path d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z" fill="#34A853"/><path d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9z" fill="#FBBC05"/><path d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5L6.4 10C7.2 7.7 9.4 5.9 12 5.9z" fill="#EA4335"/></symbol>
+</svg>
+
+<div class="ribbon">Aperçu de votre future page d’accueil, préparé par <b>LM Web</b> pour Griff’O Poil</div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Griff’O Poil, accueil"><img src="img/logo-h-blanc.webp" alt="Griff’O Poil Toilettage" width="900" height="295"></a>
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a class="l" href="#services">Nos services</a>
+      <a class="l" href="#soins">Chiens, chats et lapins</a>
+      <a class="l" href="#philosophie">Qui sommes-nous</a>
+      <a class="l" href="#avis">Avis</a>
+      <a class="l" href="#contact">Contactez-nous</a>
+    </nav>
+    <div class="right">
+      <a class="btn btn-teal btn-sm" href="tel:+18198526488"><svg><use href="#tel"/></svg>(819) 852-6488</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="bg" role="img" aria-label="Le salon Griff’O Poil, rue King Est à Sherbrooke"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow lt">Salon de toilettage · Rue King Est, Sherbrooke</div>
+      <h1>Le meilleur service de <span class="mark lt">Toilettage à Sherbrooke</span>&nbsp;!</h1>
+      <p class="lead">L’Expertise et la Douceur de votre Toiletteur à Sherbrooke</p>
+      <div class="cta-row">
+        <a class="btn btn-teal" href="#contact">Demandez un rendez-vous <svg class="ar"><use href="#arr"/></svg></a>
+        <a class="btn btn-glass" href="tel:+18198526488"><svg><use href="#tel"/></svg>(819) 852-6488</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg><use href="#paw"/></svg>Chiens, chats et lapins</span>
+        <span class="chip"><svg><use href="#heart"/></svg>Approche douce, sans stress</span>
+        <span class="chip"><svg><use href="#clock"/></svg>Jeudi jusqu’à 20 h</span>
+      </div>
+    </div>
+    <aside class="rate-card" aria-label="Note Google">
+      <div class="big"><b>5,0</b><div><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><small>42 avis Google</small></div></div>
+      <q>D’une douceur et d’une patience&nbsp;!! Elle s’occupe de mon chien comme si c’était le sien.</q>
+      <span>Mélanie G., propriétaire de Charlie</span>
+    </aside>
+  </div>
+  <a class="scroll" href="#intro" aria-label="Défiler vers le bas"></a>
+</section>
+
+<section class="intro sec" id="intro">
+  <div class="wrap grid">
+    <div class="pup rv-in">
+      <img src="img/yorkie.webp" alt="Petit yorkshire fraîchement toiletté chez Griff’O Poil" width="900" height="1350" loading="lazy">
+      <div class="badge"><b>Tout en douceur</b>Patience, respect et confiance</div>
+    </div>
+    <div class="rv-in d1">
+      <div class="eyebrow">Bienvenue chez Griff’O Poil</div>
+      <h2>L’Expertise et la Douceur de votre <span class="mark">Toiletteur à Sherbrooke</span></h2>
+      <p>Bienvenue chez <b>Griff O Poil</b>, l’endroit à <b>Sherbrooke</b> où le bien-être de votre animal est notre seule priorité. Nous sommes plus qu’un simple <b>salon de toilettage</b>; nous sommes une équipe de <b>toiletteurs</b> dévoués qui croit que les meilleurs résultats s’obtiennent par la patience, le respect et la confiance.</p>
+      <p>Nous comprenons que confier votre compagnon est un acte de foi. Notre approche est conçue pour minimiser le stress, garantissant que chaque bain, tonte ou coupe aux ciseaux se déroule dans le calme. Confiez-nous votre animal pour un <b>toilettage professionnel à Sherbrooke</b> qui allie beauté et sérénité.</p>
+      <div class="hl">
+        <span><svg><use href="#check"/></svg>Patience</span>
+        <span><svg><use href="#check"/></svg>Respect</span>
+        <span><svg><use href="#check"/></svg>Confiance</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services sec" id="services">
+  <div class="wrap">
+    <div class="center rv-in">
+      <div class="eyebrow lt">Nos services</div>
+      <h2>Un service complet de toilettage sur la rue King Est à Sherbrooke&nbsp;!</h2>
+    </div>
+    <div class="cards">
+      <article class="card rv-in">
+        <span class="n">01</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div>
+        <h3>Tonte</h3>
+        <p>La tonte est essentielle non seulement pour le style, mais aussi pour le confort de votre compagnon, surtout pendant les mois chauds. Notre toiletteur adapte la coupe à la race, au type de pelage et au style de vie de votre animal. Nous privilégions une approche douce pour garantir une expérience sans stress, vous assurant que votre chien ou chat reparte avec une coupe nette et professionnelle qui respecte les standards de santé et d’esthétique.</p>
+      </article>
+      <article class="card rv-in d1">
+        <span class="n">02</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6v-2z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M8 20l-1 2M16 20l1 2"/><circle cx="14" cy="5" r="1"/><circle cx="17" cy="8" r="1.3"/><circle cx="18.5" cy="4" r=".8"/></svg></div>
+        <h3>Bain</h3>
+        <p>Offrez à votre animal un bain qui va au-delà du nettoyage&nbsp;! Nous utilisons des shampoings et revitalisants professionnels de haute qualité, spécialement formulés pour les peaux sensibles et les différents types de pelage. Le bain permet d’éliminer les saletés, les allergènes et les poils morts, favorisant une peau saine et un pelage brillant et doux. C’est l’occasion idéale de vérifier la peau et de prodiguer un moment de détente.</p>
+      </article>
+      <article class="card rv-in d2">
+        <span class="n">03</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><path d="M6 11v5M9 11v6M12 11v5M15 11v6M18 11v5"/><path d="M10 4V2h4v2"/></svg></div>
+        <h3>Brossage &amp; Débourrage</h3>
+        <p>Le brossage régulier est vital, particulièrement pour les races à poils longs. Notre service de débourrage professionnel vise à retirer les nœuds et le sous-poil mort sans causer de douleur ni irriter la peau de votre animal. En prévenant la formation de tapis de poils, nous évitons les problèmes de peau et permettons à votre compagnon de réguler sa température corporelle plus efficacement.</p>
+      </article>
+      <article class="card rv-in">
+        <span class="n">04</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c0-6 2.5-10 6.5-10S20 7 20 10.5c0 2.6-1.5 3.6-2.8 4.6-1.3 1-1.7 2.2-1.7 3.4A2.5 2.5 0 0 1 13 21c-1.9 0-2.5-1.2-3-2.4"/><path d="M11 12a2.5 2.5 0 0 1 5 0c0 1.4-1 2-1.7 2.6"/><path d="M3 9l2 1M3 14h2.5M3.5 19l2-1.3"/></svg></div>
+        <h3>Nettoyage des oreilles &amp; Hygiène</h3>
+        <p>L’hygiène ne s’arrête pas au pelage&nbsp;! Le nettoyage des oreilles est une étape cruciale de notre routine de toilettage pour prévenir les infections et éliminer l’accumulation de cire. Ce soin délicat permet d’assurer le confort de votre compagnon tout en contribuant à son bien-être général et à la prévention de problèmes de santé courants.</p>
+      </article>
+      <article class="card rv-in d1">
+        <span class="n">05</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3.5l6 6-3 3-6-6z"/><path d="M11.5 6.5L4 14a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0l7.5-7.5"/><path d="M8 16l-2-2"/></svg></div>
+        <h3>Coupe de griffes</h3>
+        <p>La coupe des griffes est un soin essentiel et souvent négligé pour la santé et le confort de votre animal. Chez Griff O Poil, nous réalisons ce service de manière rapide et sécuritaire pour les chiens, les chats et même les lapins. Une taille régulière évite la douleur, prévient les problèmes de posture et réduit les risques de blessures liées aux griffes trop longues ou cassées. Confiez-nous cette tâche délicate pour le bien-être général de votre compagnon.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="promise sec" id="promesse">
+  <div class="wrap grid">
+    <div class="ph rv-in">
+      <img src="img/outils.webp" alt="Outils de toilettage professionnels" width="1300" height="1085" loading="lazy">
+      <div class="tag"><svg><use href="#heart"/></svg>Produits adaptés à chaque pelage</div>
+    </div>
+    <div class="rv-in d1">
+      <div class="eyebrow">Notre promesse</div>
+      <h2>Qualité, Sécurité et <span class="mark">Soins Personnalisés</span></h2>
+      <p>Chaque animal est unique. C’est pourquoi nous adaptons nos produits et nos techniques (du démêlage aux soins des griffes) à l’âge, au tempérament et au type de pelage. Notre engagement en tant que toiletteur sherbrooke est de vous offrir une expertise complète, vous assurant un service transparent et des conseils d’entretien personnalisés pour prolonger le confort de votre animal à la maison.</p>
+      <ul class="ticks">
+        <li><svg><use href="#check"/></svg>Adapté à l’âge, au tempérament et au type de pelage</li>
+        <li><svg><use href="#check"/></svg>Un service transparent</li>
+        <li><svg><use href="#check"/></svg>Des conseils d’entretien personnalisés pour la maison</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="species sec" id="soins">
+  <div class="wrap">
+    <div class="center rv-in">
+      <div class="eyebrow">Nos soins spécialisés</div>
+      <h2>Chiens, chats <span class="mark">et lapins</span></h2>
+    </div>
+    <div class="sp-grid">
+      <article class="sp rv-in">
+        <div class="sp-top"></div>
+        <div class="im"><img src="img/chien.webp" alt="Bouvier bernois toiletté au salon Griff’O Poil" width="512" height="683" loading="lazy"><h3>Chiens</h3></div>
+        <div class="bd">
+          <p>Notre service est conçu pour répondre à toutes les races et à tous les types de pelage. Que votre chien ait le poil court, long, bouclé ou double, nous assurons des soins complets incluant le démêlage, la coupe des griffes canines et la mise en forme dans le respect du standard de race. Offrez à votre compagnon un toilettage expert pour maintenir sa santé et sa beauté.</p>
+          <a class="lnk" href="#contact">Demandez un rendez-vous <svg><use href="#arr"/></svg></a>
+        </div>
+      </article>
+      <article class="sp rv-in d1">
+        <div class="sp-top"></div>
+        <div class="im"><img src="img/chat.webp" alt="Chat roux à poil long sur la table de toilettage" width="584" height="800" loading="lazy" style="object-position:50% 30%"><h3>Chats</h3></div>
+        <div class="bd">
+          <p>Nous abordons le toilettage pour chat avec une approche spécialisée, privilégiant le calme et le respect du tempérament félin. Nous sommes experts dans la gestion de l’anxiété et proposons des solutions douces pour le démêlage chat ou le rasage de confort. De la gestion du poil long (Persans, Maine Coon) au bain sans stress, notre objectif est d’assurer la sécurité et la sérénité de votre chat tout au long de la séance.</p>
+          <a class="lnk" href="#contact">Demandez un rendez-vous <svg><use href="#arr"/></svg></a>
+        </div>
+      </article>
+      <article class="sp rv-in d2">
+        <div class="sp-top"></div>
+        <div class="im"><img src="img/lapin.webp" alt="Lapin bélier toiletté au salon" width="584" height="800" loading="lazy" style="object-position:50% 35%"><h3>Lapins</h3></div>
+        <div class="bd">
+          <p>Les lapins domestiques nécessitent des soins spécifiques et très délicats. Notre service de Toilettage pour Lapin Sherbrooke se concentre sur les soins essentiels pour garantir leur confort et leur hygiène. Nous effectuons des brossages doux pour prévenir l’ingestion excessive de poils (problème courant chez les lapins), des tontes hygiéniques au besoin, et une attention particulière à la coupe des griffes qui est vitale pour leur mobilité et leur santé.</p>
+          <a class="lnk" href="#contact">Demandez un rendez-vous <svg><use href="#arr"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="philo sec" id="philosophie">
+  <div class="wrap grid">
+    <div class="rv-in">
+      <div class="eyebrow lt">Plus qu’un salon</div>
+      <h2>Une Philosophie de <span class="mark lt">Toilettage</span></h2>
+      <p>Chez Griff O Poil, être toiletteur est une vocation qui exige un mélange d’endurance, de patience et d’amour inconditionnel. Loin du travail à la chaîne, nous prenons le temps nécessaire pour lire le langage de votre compagnon, apaiser son anxiété, et bâtir avec lui un lien de confiance essentiel. Nous adaptons chaque étape, du bain au séchage, aux besoins et au tempérament de votre animal.</p>
+      <p>Nous privilégions toujours la qualité et le respect avant la rapidité ou le profit. Notre engagement est simple&nbsp;: offrir à votre chien, chat ou lapin la plus belle des expériences de toilettage à Sherbrooke.</p>
+      <a class="more" href="#contact">Découvrez l’histoire de Griff O Poil, notre engagement et les réponses à vos questions fréquentes. <svg><use href="#arr"/></svg></a>
+    </div>
+    <div class="shop rv-in d1">
+      <img src="img/facade.webp" alt="La devanture du salon Griff’O Poil sur la rue King Est à Sherbrooke" width="525" height="700" loading="lazy">
+      <div class="addr"><svg width="18" height="18" style="vertical-align:-3px;margin-right:6px"><use href="#pin"/></svg>779 rue King Est<small>Sherbrooke, J1G 1C6</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews sec" id="avis">
+  <div class="wrap">
+    <div class="rv-head rv-in">
+      <div>
+        <div class="eyebrow">Ils nous font confiance</div>
+        <h2>Ce que nos clients <span class="mark">en disent</span></h2>
+      </div>
+      <div class="score"><svg width="34" height="34"><use href="#g"/></svg><div><div style="display:flex;align-items:center;gap:10px"><b>5,0</b><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div></div><small>42 avis sur Google</small></div></div>
+    </div>
+    <div class="rv-grid">
+      <figure class="rv rv-in" style="margin:0">
+        <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <p>Service remarquable, très douce et patiente. Elle a su faire une très belle coupe malgré les noeuds qu’avait mon chien. Très à l’écoute des préférences personnelles pour la coupe&nbsp;! Je recommande&nbsp;:)</p>
+        <figcaption class="who"><span class="av">É</span><span>Élodie A.<small>Avis Google</small></span></figcaption>
+      </figure>
+      <figure class="rv rv-in d1" style="margin:0">
+        <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <p>Super expérience, mon chat est très peureux et anxieux avec l’eau et la madame qui s’est occupé de lui l’a très bien gérée. Il est super propre et fière […] je recommande vraiment.</p>
+        <figcaption class="who"><span class="av">M</span><span>Maël S.<small>Avis Google</small></span></figcaption>
+      </figure>
+      <figure class="rv rv-in d2" style="margin:0">
+        <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <p>Mon lapin est très anxieux […] Einstein est ressorti tout beau, parfaitement brossé, sans nœuds et avec les griffes coupées. On voit qu’elle aime sincèrement les animaux et qu’elle fait son travail avec beaucoup de soin.</p>
+        <figcaption class="who"><span class="av">R</span><span>Riley R.<small>Avis Google</small></span></figcaption>
+      </figure>
+      <figure class="rv rv-in d3" style="margin:0">
+        <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+        <p>J’y suis allé avec un chien «&nbsp;rescu&nbsp;» en très mauvais état. Katia en a pris grand soin. […] Elle était douce et en confiance, ce qui a été parfait pour un chien ayant vécu des années de tourment.</p>
+        <figcaption class="who"><span class="av">J</span><span>Janick B.<small>Avis Google</small></span></figcaption>
+      </figure>
+    </div>
+    <a class="g-link rv-in" href="https://maps.google.com/maps?cid=16393976568127886446" target="_blank" rel="noopener">Lire les 42 avis sur Google <svg><use href="#arr"/></svg></a>
+  </div>
+</section>
+
+<section class="contact sec" id="contact">
+  <div class="wrap grid">
+    <div class="rv-in">
+      <div class="eyebrow">Contactez-nous</div>
+      <h2>Prenez rendez-vous pour votre <span class="mark">compagnon</span></h2>
+      <p class="sub">Confiez-nous votre animal pour un toilettage professionnel à Sherbrooke qui allie beauté et sérénité.</p>
+      <div class="info">
+        <a href="tel:+18198526488"><span class="i"><svg><use href="#tel"/></svg></span><span><b>(819) 852-6488</b><span>Appelez-nous pour réserver</span></span></a>
+        <a href="mailto:katafred4@gmail.com"><span class="i"><svg><use href="#mail"/></svg></span><span><b>katafred4@gmail.com</b><span>Écrivez-nous en tout temps</span></span></a>
+        <a href="https://maps.google.com/maps?cid=16393976568127886446" target="_blank" rel="noopener"><span class="i"><svg><use href="#pin"/></svg></span><span><b>779 rue King Est</b><span>Sherbrooke, J1G 1C6</span></span></a>
+        <div><span class="i"><svg><use href="#clock"/></svg></span><span><b>Jours et heures d’ouverture</b>
+          <span class="hours"><span class="t">Lun, Mar, Mer et Ven</span><span>8 h 00 à 16 h 00</span><span class="t">Jeu</span><span>8 h 00 à 20 h 00</span><span class="t">Sam</span><span>8 h 00 à 12 h 30</span><span class="t">Dim</span><span>Fermé</span></span></span></div>
+      </div>
+    </div>
+    <form class="form rv-in d1" onsubmit="event.preventDefault();this.querySelector('.note').textContent='Merci ! Nous vous recontactons rapidement pour confirmer votre rendez-vous.'">
+      <h3>Demandez un rendez-vous</h3>
+      <p class="s">Nous vous recontactons pour confirmer la date et l’heure.</p>
+      <div class="f"><label>Votre animal</label>
+        <div class="pets">
+          <label><input type="radio" name="animal" checked><span>Chien</span></label>
+          <label><input type="radio" name="animal"><span>Chat</span></label>
+          <label><input type="radio" name="animal"><span>Lapin</span></label>
+        </div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="nom">Nom</label><input id="nom" required placeholder="Votre nom"></div>
+        <div class="f"><label for="tel">Téléphone</label><input id="tel" type="tel" required placeholder="(819) 000-0000"></div>
+      </div>
+      <div class="row">
+        <div class="f"><label for="mail">Courriel</label><input id="mail" type="email" placeholder="vous@exemple.com"></div>
+        <div class="f"><label for="soin">Service souhaité</label>
+          <select id="soin"><option>Toilettage complet</option><option>Tonte</option><option>Bain</option><option>Brossage &amp; Débourrage</option><option>Nettoyage des oreilles &amp; Hygiène</option><option>Coupe de griffes</option></select></div>
+      </div>
+      <div class="f"><label for="msg">Message</label><textarea id="msg" placeholder="Race, âge, tempérament, disponibilités…"></textarea></div>
+      <button class="btn btn-teal" type="submit">Envoyer ma demande <svg class="ar"><use href="#arr"/></svg></button>
+      <p class="note">Ou appelez-nous directement au (819) 852-6488.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <img src="img/logo-h-blanc.webp" alt="Griff’O Poil Toilettage" width="900" height="295" loading="lazy">
+        <p><b style="color:#fff">Salon de toilettage professionnel à Sherbrooke</b><br>Nous offrons des services complets de toiletteur professionnel à Sherbrooke</p>
+        <div class="soc"><a href="https://www.facebook.com/profile.php?id=61583438758132" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a></div>
+      </div>
+      <div>
+        <h4>Nos services</h4>
+        <ul><li><a href="#soins">Toilettage pour chien</a></li><li><a href="#soins">Toilettage pour chat</a></li><li><a href="#soins">Toilettage pour lapins</a></li><li><a href="#philosophie">Qui sommes-nous</a></li><li><a href="#contact">Contactez-nous</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+18198526488">(819) 852-6488</a></li><li><a href="mailto:katafred4@gmail.com">katafred4@gmail.com</a></li><li>779 rue King Est<br>J1G 1C6, Sherbrooke</li></ul>
+      </div>
+      <div>
+        <h4>Heures d’ouverture</h4>
+        <ul><li>Lun, Mar, Mer et Ven&nbsp;: 8 h à 16 h</li><li>Jeu&nbsp;: 8 h à 20 h</li><li>Sam&nbsp;: 8 h à 12 h 30</li><li>Dim&nbsp;: Fermé</li></ul>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Griff’O Poil · Tous droits réservés · <a href="#">Politique de confidentialité</a> · <a href="#">Conditions d’utilisation</a></span><span>Propulsé par <a href="https://lm-web.ca" target="_blank" rel="noopener">LM WEB</a></span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:+18198526488"><svg><use href="#tel"/></svg>Appeler</a><a href="#contact"><svg><use href="#paw"/></svg>Rendez-vous</a></div>
+<button class="totop" id="totop" aria-label="Retour en haut"><svg class="r" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="rgba(255,255,255,.15)"/><circle id="ring" cx="27" cy="27" r="24" stroke="#5ABFC1" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="a" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<script>
+(function(){
+  var top=document.getElementById('top'),hero=document.getElementById('accueil'),tt=document.getElementById('totop'),ring=document.getElementById('ring');
+  function onScroll(){
+    var y=window.scrollY;
+    top.classList.toggle('fixed',y>hero.offsetHeight-120);
+    tt.classList.toggle('show',y>600);
+    var h=document.documentElement.scrollHeight-innerHeight;ring.style.strokeDashoffset=150.8*(1-(h>0?y/h:0));
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  tt.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+  var b=document.getElementById('burger');
+  b.onclick=function(){var o=document.body.classList.toggle('menu-open');b.setAttribute('aria-expanded',o)};
+  document.querySelectorAll('.nav a').forEach(function(a){a.onclick=function(){document.body.classList.remove('menu-open');b.setAttribute('aria-expanded',false)}});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px'});
+  document.querySelectorAll('.rv-in').forEach(function(el){io.observe(el)});
+  var links=[].slice.call(document.querySelectorAll('.nav a.l'));
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50%'});
+  document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
