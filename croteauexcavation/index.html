@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Croteau Excavation & Transport | Excavation à Sherbrooke et en Estrie</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rouge:#de281a;
+  --rouge-f:#b72c3b;
+  --nuit:#14232d;
+  --ardoise:#152c40;
+  --ardoise-2:#152c40;
+  --gris:#eef1f4;
+  --blanc:#ffffff;
+  --texte:#3d434b;
+  --cond:'Oswald',system-ui,sans-serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--texte);background:#fff;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--cond);color:var(--ardoise);line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2.1rem,4.2vw,3.3rem);font-weight:700}
+h3{font-size:1.35rem;font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--cond);font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:.88rem;color:var(--rouge);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--rouge)}
+.center{text-align:center}.center .eyebrow{justify-content:center}
+.sec{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.sec-head{max-width:720px;margin-bottom:3rem}
+.sec-head.center{margin-inline:auto}
+.sec-head p{margin-top:1rem;font-size:1.08rem}
+
+/* ruban */
+.ribbon{background:var(--nuit);color:#cfd3d7;text-align:center;font-size:.82rem;padding:.55rem 1rem;position:relative;z-index:60;border-bottom:2px solid var(--rouge)}
+.ribbon b{color:#fff}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--cond);font-weight:600;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;padding:1rem 1.7rem;border-radius:4px;transition:.25s;cursor:pointer;border:0;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-rouge{background:var(--rouge);color:#fff;box-shadow:0 14px 30px -12px rgba(222,40,26,.75)}
+.btn-rouge:hover{background:var(--rouge-f);transform:translateY(-2px)}
+.btn-ligne{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:rgba(20,35,45,.35)}
+.btn-ligne:hover{background:#fff;color:var(--ardoise)}
+
+/* en-tête */
+header{position:fixed;left:0;right:0;top:36px;z-index:50;transition:.35s}
+header.solid{top:0;background:rgba(20,35,45,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -15px rgba(0,0,0,.6)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;transition:.35s;gap:1.5rem}
+header.solid .nav{height:68px}
+.logo img{height:40px;width:auto;transition:.35s}
+header.solid .logo img{height:32px}
+.menu{display:flex;gap:1.6rem}
+.menu a{white-space:nowrap}
+.menu a{font-family:var(--cond);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.98rem;color:#eef0f2;position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;width:0;background:var(--rouge);transition:.3s}
+.menu a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:1.1rem}
+.tel{display:flex;align-items:center;gap:.5rem;font-family:var(--cond);font-weight:600;font-size:1.15rem;color:#fff;white-space:nowrap}
+.tel svg{width:18px;color:var(--rouge)}
+.nav .btn{padding:.75rem 1.2rem;font-size:.95rem}
+.burger{display:none;width:46px;height:46px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:6px;position:relative;cursor:pointer}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+.burger.on span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:rgba(20,35,45,.98);z-index:45;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+.drawer.on{opacity:1;pointer-events:auto}
+.drawer a{font-family:var(--cond);font-size:1.7rem;text-transform:uppercase;letter-spacing:.08em;color:#fff}
+
+/* héros */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:170px 0 110px;color:#fff}
+.hero-bg{position:absolute;inset:-2%;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s2.webp) center 60%/cover;animation:kb 24s ease-in-out infinite alternate;z-index:-3;filter:saturate(1.05)}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(100deg,rgba(20,35,45,.96) 0%,rgba(20,35,45,.85) 38%,rgba(20,35,45,.35) 72%,rgba(20,35,45,.15) 100%),linear-gradient(0deg,rgba(20,35,45,.6),transparent 35%)}
+.roofline{position:absolute;left:0;right:0;bottom:0;z-index:-1;width:100%;height:auto;opacity:.95}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:center}
+.hero .eyebrow{color:#ff6b5e}
+.hero .eyebrow::before{background:#ff6b5e}
+.hero h1{color:#fff;font-size:clamp(2.7rem,6vw,5.2rem);font-weight:700;margin-bottom:1.3rem;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.hl{background-image:linear-gradient(transparent 64%,rgba(222,40,26,.9) 64%,rgba(222,40,26,.9) 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.lead{font-size:1.15rem;max-width:560px;color:#e3e6e9;margin-bottom:2rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .95rem;border-radius:40px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.chip svg{width:16px;color:#ff6b5e;flex:none}
+.card-flot{justify-self:end;width:100%;max-width:330px;background:rgba(20,35,45,.88);border:1px solid rgba(255,255,255,.14);border-top:4px solid var(--rouge);border-radius:8px;padding:1.8rem;box-shadow:0 30px 80px -25px rgba(0,0,0,.8);animation:flot 6s ease-in-out infinite}
+@keyframes flot{50%{transform:translateY(-10px)}}
+.card-flot small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#aeb4ba;font-size:.8rem}
+.card-flot .big{font-family:var(--cond);font-weight:700;font-size:4.4rem;line-height:1;color:#fff;margin:.3rem 0 .2rem}
+.card-flot .big span{color:var(--rouge);font-size:2rem;margin-left:.3rem}
+.card-flot p{color:#d5d9dd;font-size:.95rem}
+.card-flot hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:1.1rem 0}
+.card-flot .h24{display:flex;align-items:center;gap:.7rem;color:#fff;font-weight:600}
+.card-flot .h24 i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.scroll-ind{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.45);border-radius:14px}
+.scroll-ind::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--rouge);animation:sc 1.8s infinite}
+@keyframes sc{to{transform:translateY(14px);opacity:0}}
+
+/* forces */
+.forces{background:var(--gris)}
+.forces-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.force{background:#fff;border-radius:8px;padding:2.2rem 1.9rem;position:relative;overflow:hidden;box-shadow:0 20px 40px -30px rgba(21,44,64,.5);transition:.3s}
+.force:hover{transform:translateY(-6px)}
+.force .num{position:absolute;right:1.2rem;top:.4rem;font-family:var(--cond);font-weight:700;font-size:5.5rem;color:rgba(222,40,26,.1);line-height:1}
+.force .ico{width:58px;height:58px;border-radius:8px;background:var(--ardoise);display:grid;place-items:center;margin-bottom:1.3rem}
+.force .ico svg{width:28px;color:#fff}
+.force h3{margin-bottom:.5rem}
+.intro-txt{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.intro-txt blockquote{font-size:1.2rem;color:var(--ardoise);border-left:4px solid var(--rouge);padding-left:1.4rem;font-style:italic}
+
+/* services */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.serv{position:relative;border-radius:8px;overflow:hidden;min-height:330px;display:flex;align-items:flex-end;color:#fff;isolation:isolate;box-shadow:0 25px 50px -30px rgba(0,0,0,.6)}
+.serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}
+.serv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(20,35,45,.95) 10%,rgba(20,35,45,.25) 70%);transition:.4s}
+.serv:hover img{transform:scale(1.08)}
+.serv:hover::before{background:linear-gradient(0deg,rgba(183,44,59,.92) 10%,rgba(20,35,45,.3) 75%)}
+.serv-body{padding:1.7rem}
+.serv h3{color:#fff;margin-bottom:.4rem}
+.serv p{font-size:.95rem;color:#e3e6e9}
+.serv .tag{display:inline-block;font-family:var(--cond);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;background:var(--rouge);padding:.25rem .6rem;border-radius:3px;margin-bottom:.8rem}
+
+/* savoir-faire */
+.savoir{background:var(--ardoise);color:#cfd4d9;position:relative;overflow:hidden}
+.savoir h2{color:#fff}
+.savoir::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:60px solid rgba(222,40,26,.08);transform:rotate(45deg)}
+.savoir-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.savoir-img{position:relative}
+.savoir-img img{border-radius:8px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.savoir-img .badge{position:absolute;right:-18px;bottom:-18px;background:var(--rouge);color:#fff;border-radius:8px;padding:1.1rem 1.4rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;box-shadow:0 20px 40px -15px rgba(0,0,0,.6)}
+.savoir-img .badge b{display:block;font-size:2.2rem;line-height:1}
+.sf-list{display:grid;gap:1rem;margin-top:2rem}
+.sf{display:flex;gap:1.1rem;align-items:flex-start;padding:1.2rem 1.3rem;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.sf svg{width:26px;color:var(--rouge);flex:none;margin-top:.15rem}
+.sf small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#9aa1a8;font-size:.78rem}
+.sf strong{display:block;color:#fff;font-size:1.08rem}
+
+/* régions */
+.regions-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.villes{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.villes span{display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.05rem;border-radius:40px;background:var(--gris);color:var(--ardoise);font-weight:600;font-size:.95rem}
+.villes svg{width:15px;color:var(--rouge)}
+.certifs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.certif{background:#fff;border:1px solid #e3e7ea;border-radius:8px;padding:1.4rem;display:grid;place-items:center;gap:.6rem;text-align:center;font-size:.85rem;color:#6b7280}
+.certif img{height:56px;width:auto;object-fit:contain}
+
+/* faq */
+.faq{background:var(--gris)}
+.faq-list{max-width:860px;margin-inline:auto;display:grid;gap:.9rem}
+.faq details{background:#fff;border-radius:8px;box-shadow:0 15px 30px -25px rgba(21,44,64,.6)}
+.faq summary{list-style:none;cursor:pointer;padding:1.3rem 1.5rem;font-family:var(--cond);font-size:1.2rem;text-transform:uppercase;color:var(--ardoise);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.8rem;color:var(--rouge);transition:.3s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.5rem 1.4rem}
+
+/* contact */
+.contact{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.contact-bg{position:absolute;inset:0;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s3.webp) center/cover;z-index:-2}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(20,35,45,.97) 35%,rgba(183,44,59,.85))}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.coords{display:grid;gap:1rem;margin-top:2rem}
+.coord{display:flex;align-items:center;gap:1rem;font-size:1.05rem}
+.coord span.i{width:48px;height:48px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.coord svg{width:22px;color:#ff6b5e}
+.coord b{display:block;font-family:var(--cond);font-size:1.4rem;letter-spacing:.03em}
+form{background:#fff;color:var(--texte);border-radius:10px;padding:2.2rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+form h3{margin-bottom:.3rem}
+form .sub{font-size:.92rem;margin-bottom:1.4rem;color:var(--rouge);font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--ardoise);margin-bottom:.35rem}
+input,select,textarea{width:100%;font:inherit;font-size:.95rem;padding:.8rem .9rem;border:1.5px solid #d9dee2;border-radius:6px;margin-bottom:1rem;background:#fafbfc;color:var(--ardoise)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--rouge);background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;justify-content:center}
+
+/* pied */
+footer{background:var(--nuit);color:#9aa1a8;padding:4rem 0 2rem;font-size:.92rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+footer h4{font-family:var(--cond);color:#fff;text-transform:uppercase;letter-spacing:.1em;font-weight:500;margin-bottom:1rem}
+footer .logo img{height:34px;margin-bottom:1.1rem}
+footer a:hover{color:#fff}
+footer li{list-style:none;margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* mobile */
+.barre-mob{display:none}
+.top{position:fixed;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;background:var(--ardoise);z-index:40;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;cursor:pointer;border:0}
+.top.on{opacity:1;pointer-events:auto}
+.top svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.top svg.arrow{width:20px;color:#fff}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1180px){
+  .menu,.nav .btn{display:none}
+  .burger{display:block}
+}
+@media (max-width:980px){
+  .nav .tel span{display:none}
+  .hero-grid,.savoir-grid,.regions-grid,.contact-grid,.intro-txt{grid-template-columns:1fr}
+  .card-flot{justify-self:start}
+  .forces-grid,.serv-grid{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .savoir-img .badge{right:12px;bottom:12px}
+}
+@media (max-width:640px){
+  header{top:52px}
+  .forces-grid,.serv-grid,.certifs,.row,.foot{grid-template-columns:1fr}
+  .certifs{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:150px 0 90px}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .card-flot{display:none}
+  .barre-mob{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:44;box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+  .barre-mob a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ardoise)}
+  .barre-mob a:last-child{background:var(--rouge)}
+  .barre-mob svg{width:18px}
+  .top{bottom:82px}
+  footer{padding-bottom:5.5rem}
+  .scroll-ind{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+
+.logo.pill{background:#fff;border-radius:10px;padding:.45rem .8rem;box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+.logo img{height:56px}header.solid .logo img{height:44px}footer .logo img{height:56px}
+footer .logo.pill{display:inline-block;margin-bottom:1.1rem}footer .logo.pill img{margin:0}
+@media (min-width:641px){.serv-grid.n4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:981px){.serv-grid.n4 .serv{min-height:300px}}
+.quote-card{background:#fff;border-radius:8px;padding:2rem;box-shadow:0 20px 40px -30px rgba(0,0,0,.5);border-top:4px solid var(--rouge)}
+.quote-card p{font-style:italic;color:var(--ardoise)}.quote-card b{display:block;margin-top:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;color:var(--rouge)}
+@media (max-width:640px){.hero-btns .btn,.drawer .btn{white-space:normal;text-align:center}.eyebrow{flex-wrap:wrap}}
+.villes span{max-width:100%}.certif{min-width:0}
+.temoins{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>Croteau Excavation & Transport</b></div>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#accueil" class="logo pill"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/logo.png" alt="Croteau Excavation &amp; Transport"></a>
+    <nav class="menu"><a href="#entreprise">L'entreprise</a><a href="#services">Services</a><a href="#equipe">Notre équipe</a><a href="#regions">Solutions</a><a href="#contact">Contact</a></nav>
+    <div class="nav-cta">
+      <a href="tel:8193469490" class="tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>819 346-9490</span></a>
+      <a href="#contact" class="btn btn-rouge">Parlez-nous de vos travaux</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer"><a href="#entreprise">L'entreprise</a><a href="#services">Services</a><a href="#equipe">Notre équipe</a><a href="#regions">Solutions</a><a href="#contact">Contact</a><a href="tel:8193469490" class="btn btn-rouge">819 346-9490</a></div>
+
+<section class="hero" id="accueil">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Excavation, drainage et terrassement en Estrie</span>
+      <h1>Croteau Excavation &amp; Transport, <span class="hl">la référence à Sherbrooke</span> pour tous vos projets</h1>
+      <p class="lead">Des solutions adaptées pour vos travaux de terrain, d'égout, de fondation et d'aménagement extérieur.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-rouge">Parlez-nous de vos travaux <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:8193469490" class="btn btn-ligne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>819 346-9490</a>
+      </div>
+      <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Entreprise familiale depuis 1973</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Résidentiel, commercial et industriel</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Licence RBQ 2750-9579-17</span></div>
+    </div>
+    <aside class="card-flot"><small>Entreprise familiale</small><div class="big">1973<span></span></div><p>Spécialisée en excavation depuis plus de 50 ans, à Sherbrooke et partout en Estrie.</p><hr><div class="h24"><i></i>Lun. au ven., 7 h à 17 h</div></aside>
+  </div>
+</section>
+
+<section class="sec forces" id="entreprise">
+  <div class="wrap">
+    <div class="intro-txt rv">
+      <div><span class="eyebrow">Des travaux d'excavation réalisés avec expérience</span><h2>Une entreprise familiale spécialisée en excavation depuis 1973</h2></div>
+      <blockquote>Notre approche est simple : offrir des solutions concrètes, bien exécutées et durables.</blockquote>
+    </div>
+    <div class="forces-grid"><div class="force rv"><span class="num">1</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V11l6-6 6 6v10"/><path d="M10 21v-5h4v5"/></svg></div><h3>Entreprise familiale</h3><p>Une entreprise familiale bien établie, présente dans le domaine de l'excavation depuis plusieurs décennies.</p></div><div class="force rv"><span class="num">2</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3>Équipements</h3><p>Des équipements pour les travaux d'excavation lourde, de mini-excavation, de transport et d'aménagement.</p></div><div class="force rv"><span class="num">3</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.3 8.7 15.3 2.7a1 1 0 0 0-1.4 0L2.7 13.9a1 1 0 0 0 0 1.4l6 6a1 1 0 0 0 1.4 0L21.3 10.1a1 1 0 0 0 0-1.4z"/><path d="m7.5 10.5 2 2M10.5 7.5l2 2M13.5 4.5l2 2M4.5 13.5l2 2"/></svg></div><h3>Chaque chantier évalué</h3><p>Chaque chantier est évalué selon ses contraintes, ses objectifs et le type de terrain.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Nos services</span><h2>Excavation pour les travaux résidentiels, commerciaux et industriels</h2><p>Excavation générale, mini-excavation, drainage, égouts, champ d'épuration, aménagement extérieur, transport de matériaux et location de conteneurs.</p></div>
+    <div class="serv-grid"><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s2.webp" alt="Excavation" loading="lazy"><div class="serv-body"><span class="tag">Excavation</span><h3>Excavation</h3><p>Nous avons l'équipement nécessaire pour préparer les terrains, creuser, niveler, déplacer les matériaux et réaliser les travaux de base essentiels à votre projet.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s1.webp" alt="Drainage et égouts" loading="lazy"><div class="serv-body"><span class="tag">Drains</span><h3>Drainage et égouts</h3><p>Drains, égouts, débouchage : nous corrigeons les situations et protégeons les bâtiments contre les infiltrations ou les refoulements.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/p1.webp" alt="Champ d&#x27;épuration" loading="lazy"><div class="serv-body"><span class="tag">Septique</span><h3>Champ d'épuration</h3><p>Installations septiques et champs d'épuration, réalisés avec rigueur et adaptés au terrain.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s3.webp" alt="Aménagement extérieur" loading="lazy"><div class="serv-body"><span class="tag">Extérieur</span><h3>Aménagement extérieur</h3><p>Terrassement, préparation de terrain, murs de pierres, plates-bandes, nivellement et travaux de finition.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/s4.webp" alt="Vente et transport" loading="lazy"><div class="serv-body"><span class="tag">Matériaux</span><h3>Vente et transport</h3><p>Sable, gravier, concassé, terre tamisée, compost : venez chercher vos matériaux ou demandez une livraison.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/p2.webp" alt="Location de conteneurs" loading="lazy"><div class="serv-body"><span class="tag">Location</span><h3>Location de conteneurs</h3><p>Nos conteneurs répondront à vos besoins pour tous les types de projets. Vous êtes assurés de trouver la taille qu'il vous faut.</p></div></article></div>
+  </div>
+</section>
+
+<section class="sec savoir" id="equipe">
+  <div class="wrap savoir-grid">
+    <div class="savoir-img rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/p1.webp" alt="Croteau Excavation &amp; Transport" loading="lazy"><div class="badge"><b>50 ans</b>d'expérience</div></div>
+    <div class="rv"><span class="eyebrow">Une équipe locale</span><h2>Une équipe locale pour vos travaux d'excavation à Sherbrooke</h2><p style="margin-top:1rem">Faire appel à Croteau Excavation, c'est choisir une entreprise locale qui connaît bien les réalités des terrains de Sherbrooke et de l'Estrie.</p><div class="sf-list"><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><div><small>Réputation</small><strong>Savoir-faire, disponibilité et qualité des travaux</strong></div></div><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V11l6-6 6 6v10"/><path d="M10 21v-5h4v5"/></svg><div><small>Pour qui</small><strong>Propriétaires, entrepreneurs, commerces et institutions</strong></div></div><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg><div><small>Heures</small><strong>7 h à 17 h (en après-midi selon la température)</strong></div></div></div></div>
+  </div>
+</section>
+
+<section class="sec" id="regions">
+  <div class="wrap regions-grid">
+    <div class="rv"><span class="eyebrow">Des solutions pour tous vos travaux</span><h2>À chaque étape de votre projet</h2><div class="villes"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Excavation pour fondation ou agrandissement</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Drain français et drainage de terrain</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Travaux d'égouts et d'entrée de service</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Champ d'épuration et installation septique</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Préparation d'entrée, stationnement ou cour</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Aménagement paysager et terrassement</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Transport de terre, sable, pierre ou gravier</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Location de conteneur</span></div></div>
+    <div class="certifs rv"><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">2750-9579-17</b>Licence RBQ</div><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">1973</b>Entreprise familiale</div><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">Sherbrooke</b>Estrie</div></div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv"><span class="eyebrow">Questions fréquentes</span><h2>Avant de nous appeler</h2></div>
+    <div class="faq-list rv"><details><summary>Travaillez-vous pour les particuliers&nbsp;?</summary><p>Oui. Croteau Excavation accompagne les particuliers, les entrepreneurs et les entreprises dans leurs travaux d'excavation à Sherbrooke et partout en Estrie.</p></details><details><summary>Pouvez-vous livrer les matériaux&nbsp;?</summary><p>Oui. Selon vos besoins, vous pouvez venir chercher vos matériaux ou demander une livraison.</p></details><details><summary>Quels formats de conteneurs offrez-vous&nbsp;?</summary><p>Nos conteneurs répondent à tous les types de projets : vous êtes assurés de trouver la taille qu'il vous faut.</p></details><details><summary>Quelles sont vos heures&nbsp;?</summary><p>De 7 h à 17 h, en après-midi selon la température.</p></details></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="contact-bg"></div>
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <span class="eyebrow" style="color:var(--rouge)">Vous avez un projet d'excavation&nbsp;?</span>
+      <h2>Parlez-nous de vos travaux</h2>
+      <p style="margin-top:1rem;color:#d5d9dd;max-width:460px">Que votre projet soit résidentiel, commercial ou institutionnel, notre équipe peut vous orienter vers la bonne solution.</p>
+      <div class="coords"><a class="coord" href="tel:8193469490"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Du lundi au vendredi, 7 h à 17 h<b>819 346-9490</b></span></a><a class="coord" href="mailto:info@croteauexcavation.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></span><span>Courriel<b>info@croteauexcavation.com</b></span></a></div>
+    </div>
+    <form class="rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, on vous rappelle rapidement';">
+      <h3>Parlez-nous de vos travaux</h3>
+      <p class="sub">Réponse rapide</p>
+      <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
+      <label for="c">Courriel</label><input id="c" type="email">
+      <label for="s">Type de travaux</label><select id="s"><option>Excavation</option><option>Drainage et égouts</option><option>Champ d'épuration</option><option>Aménagement extérieur</option><option>Matériaux en vrac</option><option>Location de conteneur</option></select>
+      <label for="m">Votre projet</label><textarea id="m"></textarea>
+      <button class="btn btn-rouge" type="submit">Envoyer ma demande</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#accueil" class="logo pill"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/croteauexcavation/logo.png" alt="Croteau Excavation &amp; Transport"></a><p>Croteau Excavation accompagne les particuliers, les entrepreneurs et les entreprises dans leurs travaux d'excavation à Sherbrooke et partout en Estrie.</p></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Excavation</a></li><li><a href="#services">Drainage et égouts</a></li><li><a href="#services">Champ d'épuration</a></li><li><a href="#services">Aménagement extérieur</a></li><li><a href="#services">Vente et transport</a></li></ul></div>
+      <div><h4>Nous joindre</h4><p><a href="tel:8193469490" style="color:#fff;font-weight:600">819 346-9490</a><br><a href="mailto:info@croteauexcavation.com">info@croteauexcavation.com</a></p></div>
+    </div>
+    <div class="copy"><span>© Croteau Excavation & Transport · Licence RBQ 2750-9579-17</span><span>Maquette préparée par LM Web</span></div>
+  </div>
+</footer>
+
+<div class="barre-mob">
+  <a href="tel:8193469490"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg>Soumission</a>
+</div>
+<button class="top" id="top" aria-label="Retour en haut"><svg class="ring" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="prog" cx="26" cy="26" r="24" fill="none" stroke="#de281a" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),top_=document.getElementById('top'),prog=document.getElementById('prog');
+function onS(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('solid',y>40);top_.classList.toggle('on',y>500);prog.style.strokeDashoffset=150.8*(1-(h>0?y/h:0));}
+addEventListener('scroll',onS,{passive:true});onS();
+top_.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const b=document.getElementById('burger'),d=document.getElementById('drawer');
+b.onclick=()=>{b.classList.toggle('on');d.classList.toggle('on');};
+d.querySelectorAll('a').forEach(a=>a.onclick=()=>{b.classList.remove('on');d.classList.remove('on');});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
