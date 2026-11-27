@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toitures RL | Couvreur à Sherbrooke et en Estrie</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rouge:#e31e2d;
+  --rouge-f:#b71723;
+  --nuit:#1a1c1e;
+  --ardoise:#262a2f;
+  --ardoise-2:#2f3237;
+  --gris:#dadfe2;
+  --blanc:#ffffff;
+  --texte:#3d434b;
+  --cond:'Oswald',system-ui,sans-serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--texte);background:#fff;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--cond);color:var(--ardoise);line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2.1rem,4.2vw,3.3rem);font-weight:700}
+h3{font-size:1.35rem;font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--cond);font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:.88rem;color:var(--rouge);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--rouge)}
+.center{text-align:center}.center .eyebrow{justify-content:center}
+.sec{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.sec-head{max-width:720px;margin-bottom:3rem}
+.sec-head.center{margin-inline:auto}
+.sec-head p{margin-top:1rem;font-size:1.08rem}
+
+/* ruban */
+.ribbon{background:var(--nuit);color:#cfd3d7;text-align:center;font-size:.82rem;padding:.55rem 1rem;position:relative;z-index:60;border-bottom:2px solid var(--rouge)}
+.ribbon b{color:#fff}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--cond);font-weight:600;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;padding:1rem 1.7rem;border-radius:4px;transition:.25s;cursor:pointer;border:0;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-rouge{background:var(--rouge);color:#fff;box-shadow:0 14px 30px -12px rgba(227,30,45,.75)}
+.btn-rouge:hover{background:var(--rouge-f);transform:translateY(-2px)}
+.btn-ligne{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ligne:hover{background:#fff;color:var(--ardoise)}
+
+/* en-tête */
+header{position:fixed;left:0;right:0;top:36px;z-index:50;transition:.35s}
+header.solid{top:0;background:rgba(26,28,30,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -15px rgba(0,0,0,.6)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;transition:.35s;gap:1.5rem}
+header.solid .nav{height:68px}
+.logo img{height:40px;width:auto;transition:.35s}
+header.solid .logo img{height:32px}
+.menu{display:flex;gap:2rem}
+.menu a{font-family:var(--cond);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.98rem;color:#eef0f2;position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;width:0;background:var(--rouge);transition:.3s}
+.menu a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:1.1rem}
+.tel{display:flex;align-items:center;gap:.5rem;font-family:var(--cond);font-weight:600;font-size:1.15rem;color:#fff;white-space:nowrap}
+.tel svg{width:18px;color:var(--rouge)}
+.nav .btn{padding:.75rem 1.2rem;font-size:.95rem}
+.burger{display:none;width:46px;height:46px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:6px;position:relative;cursor:pointer}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+.burger.on span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:rgba(26,28,30,.98);z-index:45;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+.drawer.on{opacity:1;pointer-events:auto}
+.drawer a{font-family:var(--cond);font-size:1.7rem;text-transform:uppercase;letter-spacing:.08em;color:#fff}
+
+/* héros */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:170px 0 110px;color:#fff}
+.hero-bg{position:absolute;inset:-2%;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/hero.webp) center 45%/cover;animation:kb 24s ease-in-out infinite alternate;z-index:-3;filter:saturate(1.05)}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(100deg,rgba(26,28,30,.96) 0%,rgba(26,28,30,.85) 38%,rgba(26,28,30,.35) 72%,rgba(26,28,30,.15) 100%),linear-gradient(0deg,rgba(26,28,30,.6),transparent 35%)}
+.roofline{position:absolute;left:0;right:0;bottom:0;z-index:-1;width:100%;height:auto;opacity:.95}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:center}
+.hero .eyebrow{color:#ff5a64}
+.hero .eyebrow::before{background:#ff5a64}
+.hero h1{color:#fff;font-size:clamp(2.7rem,6vw,5.2rem);font-weight:700;margin-bottom:1.3rem;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.hl{background-image:linear-gradient(transparent 64%,rgba(227,30,45,.9) 64%,rgba(227,30,45,.9) 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.lead{font-size:1.15rem;max-width:560px;color:#e3e6e9;margin-bottom:2rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .95rem;border-radius:40px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:.88rem;backdrop-filter:blur(6px)}
+.chip svg{width:16px;color:#ff5a64;flex:none}
+.card-flot{justify-self:end;width:100%;max-width:330px;background:rgba(26,28,30,.72);border:1px solid rgba(255,255,255,.14);border-top:4px solid var(--rouge);backdrop-filter:blur(14px);border-radius:8px;padding:1.8rem;box-shadow:0 30px 80px -25px rgba(0,0,0,.8);animation:flot 6s ease-in-out infinite}
+@keyframes flot{50%{transform:translateY(-10px)}}
+.card-flot small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#aeb4ba;font-size:.8rem}
+.card-flot .big{font-family:var(--cond);font-weight:700;font-size:4.4rem;line-height:1;color:#fff;margin:.3rem 0 .2rem}
+.card-flot .big span{color:var(--rouge);font-size:2rem;margin-left:.3rem}
+.card-flot p{color:#d5d9dd;font-size:.95rem}
+.card-flot hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:1.1rem 0}
+.card-flot .h24{display:flex;align-items:center;gap:.7rem;color:#fff;font-weight:600}
+.card-flot .h24 i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.scroll-ind{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.45);border-radius:14px}
+.scroll-ind::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--rouge);animation:sc 1.8s infinite}
+@keyframes sc{to{transform:translateY(14px);opacity:0}}
+
+/* forces */
+.forces{background:var(--gris)}
+.forces-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.force{background:#fff;border-radius:8px;padding:2.2rem 1.9rem;position:relative;overflow:hidden;box-shadow:0 20px 40px -30px rgba(38,42,47,.5);transition:.3s}
+.force:hover{transform:translateY(-6px)}
+.force .num{position:absolute;right:1.2rem;top:.4rem;font-family:var(--cond);font-weight:700;font-size:5.5rem;color:rgba(227,30,45,.1);line-height:1}
+.force .ico{width:58px;height:58px;border-radius:8px;background:var(--ardoise);display:grid;place-items:center;margin-bottom:1.3rem}
+.force .ico svg{width:28px;color:#fff}
+.force h3{margin-bottom:.5rem}
+.intro-txt{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.intro-txt blockquote{font-size:1.2rem;color:var(--ardoise);border-left:4px solid var(--rouge);padding-left:1.4rem;font-style:italic}
+
+/* services */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.serv{position:relative;border-radius:8px;overflow:hidden;min-height:330px;display:flex;align-items:flex-end;color:#fff;isolation:isolate;box-shadow:0 25px 50px -30px rgba(0,0,0,.6)}
+.serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}
+.serv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(26,28,30,.95) 10%,rgba(26,28,30,.25) 70%);transition:.4s}
+.serv:hover img{transform:scale(1.08)}
+.serv:hover::before{background:linear-gradient(0deg,rgba(183,23,35,.92) 10%,rgba(26,28,30,.3) 75%)}
+.serv-body{padding:1.7rem}
+.serv h3{color:#fff;margin-bottom:.4rem}
+.serv p{font-size:.95rem;color:#e3e6e9}
+.serv .tag{display:inline-block;font-family:var(--cond);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;background:var(--rouge);padding:.25rem .6rem;border-radius:3px;margin-bottom:.8rem}
+
+/* savoir-faire */
+.savoir{background:var(--ardoise);color:#cfd4d9;position:relative;overflow:hidden}
+.savoir h2{color:#fff}
+.savoir::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:60px solid rgba(227,30,45,.08);transform:rotate(45deg)}
+.savoir-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.savoir-img{position:relative}
+.savoir-img img{border-radius:8px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.savoir-img .badge{position:absolute;right:-18px;bottom:-18px;background:var(--rouge);color:#fff;border-radius:8px;padding:1.1rem 1.4rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;box-shadow:0 20px 40px -15px rgba(0,0,0,.6)}
+.savoir-img .badge b{display:block;font-size:2.2rem;line-height:1}
+.sf-list{display:grid;gap:1rem;margin-top:2rem}
+.sf{display:flex;gap:1.1rem;align-items:flex-start;padding:1.2rem 1.3rem;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.sf svg{width:26px;color:var(--rouge);flex:none;margin-top:.15rem}
+.sf small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#9aa1a8;font-size:.78rem}
+.sf strong{display:block;color:#fff;font-size:1.08rem}
+
+/* régions */
+.regions-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.villes{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.villes span{display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.05rem;border-radius:40px;background:var(--gris);color:var(--ardoise);font-weight:600;font-size:.95rem}
+.villes svg{width:15px;color:var(--rouge)}
+.certifs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.certif{background:#fff;border:1px solid #e3e7ea;border-radius:8px;padding:1.4rem;display:grid;place-items:center;gap:.6rem;text-align:center;font-size:.85rem;color:#6b7280}
+.certif img{height:56px;width:auto;object-fit:contain}
+
+/* faq */
+.faq{background:var(--gris)}
+.faq-list{max-width:860px;margin-inline:auto;display:grid;gap:.9rem}
+.faq details{background:#fff;border-radius:8px;box-shadow:0 15px 30px -25px rgba(38,42,47,.6)}
+.faq summary{list-style:none;cursor:pointer;padding:1.3rem 1.5rem;font-family:var(--cond);font-size:1.2rem;text-transform:uppercase;color:var(--ardoise);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.8rem;color:var(--rouge);transition:.3s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.5rem 1.4rem}
+
+/* contact */
+.contact{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.contact-bg{position:absolute;inset:0;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/bardeau.webp) center/cover;z-index:-2}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(26,28,30,.97) 35%,rgba(183,23,35,.85))}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.coords{display:grid;gap:1rem;margin-top:2rem}
+.coord{display:flex;align-items:center;gap:1rem;font-size:1.05rem}
+.coord span.i{width:48px;height:48px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.coord svg{width:22px;color:#ff5a64}
+.coord b{display:block;font-family:var(--cond);font-size:1.4rem;letter-spacing:.03em}
+form{background:#fff;color:var(--texte);border-radius:10px;padding:2.2rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+form h3{margin-bottom:.3rem}
+form .sub{font-size:.92rem;margin-bottom:1.4rem;color:var(--rouge);font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--ardoise);margin-bottom:.35rem}
+input,select,textarea{width:100%;font:inherit;font-size:.95rem;padding:.8rem .9rem;border:1.5px solid #d9dee2;border-radius:6px;margin-bottom:1rem;background:#fafbfc;color:var(--ardoise)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--rouge);background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;justify-content:center}
+
+/* pied */
+footer{background:var(--nuit);color:#9aa1a8;padding:4rem 0 2rem;font-size:.92rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+footer h4{font-family:var(--cond);color:#fff;text-transform:uppercase;letter-spacing:.1em;font-weight:500;margin-bottom:1rem}
+footer .logo img{height:34px;margin-bottom:1.1rem}
+footer a:hover{color:#fff}
+footer li{list-style:none;margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* mobile */
+.barre-mob{display:none}
+.top{position:fixed;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;background:var(--ardoise);z-index:40;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;cursor:pointer;border:0}
+.top.on{opacity:1;pointer-events:auto}
+.top svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.top svg.arrow{width:20px;color:#fff}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .menu,.nav .btn,.nav .tel span{display:none}
+  .burger{display:block}
+  .hero-grid,.savoir-grid,.regions-grid,.contact-grid,.intro-txt{grid-template-columns:1fr}
+  .card-flot{justify-self:start}
+  .forces-grid,.serv-grid{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .savoir-img .badge{right:12px;bottom:12px}
+}
+@media (max-width:640px){
+  header{top:52px}
+  .forces-grid,.serv-grid,.certifs,.row,.foot{grid-template-columns:1fr}
+  .certifs{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:150px 0 90px}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .card-flot{display:none}
+  .barre-mob{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:44;box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+  .barre-mob a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ardoise)}
+  .barre-mob a:last-child{background:var(--rouge)}
+  .barre-mob svg{width:18px}
+  .top{bottom:82px}
+  footer{padding-bottom:5.5rem}
+  .scroll-ind{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>Toitures RL</b></div>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#accueil" class="logo"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/logo.png" alt="Les Toitures RL"></a>
+    <nav class="menu">
+      <a href="#forces">Nos forces</a>
+      <a href="#services">Services</a>
+      <a href="#savoir-faire">Savoir-faire</a>
+      <a href="#regions">Régions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:8196749805" class="tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>819-674-9805</span></a>
+      <a href="#contact" class="btn btn-rouge">Soumission gratuite</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <a href="#forces">Nos forces</a><a href="#services">Services</a><a href="#savoir-faire">Savoir-faire</a><a href="#regions">Régions</a><a href="#contact">Contact</a>
+  <a href="tel:8196749805" class="btn btn-rouge">819-674-9805</a>
+</div>
+
+<section class="hero" id="accueil">
+  <div class="hero-bg"></div>
+  <svg class="roofline" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 95 L520 95 L720 20 L920 95 L1440 95 L1440 120 Z" fill="#dadfe2"/><path d="M500 102 L720 20 L940 102" fill="none" stroke="#e31e2d" stroke-width="6"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Spécialiste en toiture · Sherbrooke et Estrie</span>
+      <h1>La meilleure place pour <span class="hl">votre toiture&nbsp;!</span></h1>
+      <p class="lead">Toitures RL offre un service professionnel et courtois. Notre engagement et la rapidité d'exécution de nos travaux sont nos forces.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-rouge">Demandez une soumission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:8196749805" class="btn btn-ligne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>819-674-9805</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Résidentiel, commercial &amp; industriel</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Soumission gratuite</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>RBQ 5684-6272-01</span>
+      </div>
+    </div>
+    <aside class="card-flot">
+      <small>Garantie</small>
+      <div class="big">5<span>ans</span></div>
+      <p>Travaux garantis 5 ans, exécutés par les experts eux-mêmes.</p>
+      <hr>
+      <div class="h24"><i></i>Contactez-nous 7 jrs/7, 24 h/24</div>
+    </aside>
+  </div>
+  <div class="scroll-ind" aria-hidden="true"></div>
+</section>
+
+<section class="sec forces" id="forces">
+  <div class="wrap">
+    <div class="intro-txt rv">
+      <div>
+        <span class="eyebrow">Expert couvreur</span>
+        <h2>Petits ou grands travaux, on s'en occupe</h2>
+      </div>
+      <blockquote>Toitures RL, entrepreneur spécialisé en toiture. Également entrepreneur général. N'hésitez pas à nous confier petits ou grands travaux&nbsp;!</blockquote>
+    </div>
+    <div class="forces-grid">
+      <div class="force rv"><span class="num">1</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3>Experts</h3><p>Travaux exécutés par les experts eux-mêmes.</p></div>
+      <div class="force rv"><span class="num">2</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V11l6-6 6 6v10"/><path d="M10 21v-5h4v5"/></svg></div><h3>Propreté</h3><p>Propreté des lieux pendant et après les travaux.</p></div>
+      <div class="force rv"><span class="num">3</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><h3>Rapidité</h3><p>Travaux effectués rapidement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Nos services</span>
+      <h2>Résidentiel, commercial &amp; industriel</h2>
+      <p>De la pose de bardeaux à la réfection de toits plats, en passant par la réparation d'infiltrations et le déneigement.</p>
+    </div>
+    <div class="serv-grid">
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/bardeau.webp" alt="Pose de bardeaux d'asphalte" loading="lazy"><div class="serv-body"><span class="tag">Résidentiel</span><h3>Toitures en bardeau</h3><p>Installation et réfection de toitures en bardeaux d'asphalte.</p></div></article>
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/commercial.webp" alt="Toit plat commercial" loading="lazy"><div class="serv-body"><span class="tag">Commercial</span><h3>Toits plats</h3><p>Toitures commerciales et industrielles.</p></div></article>
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/reparation.webp" alt="Réparation de toiture" loading="lazy"><div class="serv-body"><span class="tag">Entretien</span><h3>Réparation / Infiltration</h3><p>Entretien et réparation de votre toiture.</p></div></article>
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/neige.webp" alt="Déneigement de toiture" loading="lazy"><div class="serv-body"><span class="tag">Hiver</span><h3>Déneigement de toitures</h3><p>Un service de déneigement pour protéger votre toit.</p></div></article>
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/residentiel.webp" alt="Maison avec toiture neuve" loading="lazy"><div class="serv-body"><span class="tag">Travaux connexes</span><h3>Entrepreneur général</h3><p>N'hésitez pas à nous confier petits ou grands travaux.</p></div></article>
+      <article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/hero.webp" alt="Toiture en bardeaux d'asphalte" loading="lazy"><div class="serv-body"><span class="tag">Matériaux</span><h3>Les bardeaux d'asphalte</h3><p>Des conseils pour choisir le bon bardeau.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec savoir" id="savoir-faire">
+  <div class="wrap savoir-grid">
+    <div class="savoir-img rv">
+      <img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/reparation.webp" alt="Couvreur de Toitures RL au travail" loading="lazy">
+      <div class="badge"><b>5 ans</b>de garantie</div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Savoir-faire</span>
+      <h2>Les entrepreneurs font un travail de qualité</h2>
+      <div class="sf-list">
+        <div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><div><small>Garantie</small><strong>Travaux garantis 5 ans</strong></div></div>
+        <div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12 12 4l9 8"/><path d="M6 10v9h12v-9"/><path d="M9 15h6"/></svg><div><small>Isolation</small><strong>Laine, laine soufflée</strong></div></div>
+        <div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg><div><small>Travaux connexes</small><strong>Entrepreneur général</strong></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="regions">
+  <div class="wrap regions-grid">
+    <div class="rv">
+      <span class="eyebrow">Régions desservies</span>
+      <h2>Partout en Estrie</h2>
+      <div class="villes">
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Sherbrooke</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Magog</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Coaticook</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Bromptonville</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>North Hatley</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Fitch Bay</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Orford</span>
+        <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Compton</span>
+      </div>
+    </div>
+    <div class="certifs rv">
+      <div class="certif"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/apchq.webp" alt="APCHQ" loading="lazy">Membre APCHQ</div>
+      <div class="certif"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/rbq.webp" alt="RBQ" loading="lazy">RBQ 5684-6272-01</div>
+      <div class="certif"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/ccq.webp" alt="CCQ" loading="lazy">CCQ</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv"><span class="eyebrow">Questions fréquentes</span><h2>Avant de nous appeler</h2></div>
+    <div class="faq-list rv">
+      <details><summary>La soumission est-elle gratuite&nbsp;?</summary><p>Oui. Contactez-nous pour une soumission, c'est gratuit&nbsp;!</p></details>
+      <details><summary>Vos travaux sont-ils garantis&nbsp;?</summary><p>Oui, nos travaux sont garantis 5 ans. Ils sont exécutés par les experts eux-mêmes.</p></details>
+      <details><summary>Faites-vous aussi les toits plats et le commercial&nbsp;?</summary><p>Oui. Nous intervenons en résidentiel, commercial et industriel, sur les toitures en bardeau comme sur les toits plats.</p></details>
+      <details><summary>Quand peut-on vous joindre&nbsp;?</summary><p>Contactez-nous 7 jrs/7, 24 h/24 au 819-674-9805.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="contact-bg"></div>
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <span class="eyebrow" style="color:#ff5a64">Demandez une soumission</span>
+      <h2>C'est gratuit&nbsp;!</h2>
+      <p style="margin-top:1rem;color:#d5d9dd;max-width:460px">Toitures, toits plats, entretien, réparation ou déneigement&nbsp;: décrivez votre projet, on vous rappelle rapidement.</p>
+      <div class="coords">
+        <a class="coord" href="tel:8196749805"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span>7 jrs/7, 24 h/24<b>819-674-9805</b></span></a>
+        <a class="coord" href="mailto:info@toituresrl.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></span><span>Courriel<b>info@toituresrl.com</b></span></a>
+      </div>
+    </div>
+    <form class="rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, on vous rappelle rapidement';">
+      <h3>Demandez une soumission</h3>
+      <p class="sub">C'est gratuit&nbsp;!</p>
+      <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
+      <label for="c">Courriel</label><input id="c" type="email">
+      <label for="s">Type de travaux</label>
+      <select id="s"><option>Toiture en bardeau</option><option>Toit plat</option><option>Réparation / Infiltration</option><option>Déneigement de toiture</option><option>Entrepreneur général</option></select>
+      <label for="m">Votre projet</label><textarea id="m"></textarea>
+      <button class="btn btn-rouge" type="submit">Envoyer ma demande</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#accueil" class="logo"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/toituresrl/logo-pied.png" alt="Les Toitures RL"></a><p>Toitures RL, entrepreneur spécialisé en toiture. Également entrepreneur général. N'hésitez pas à nous confier petits ou grands travaux&nbsp;!</p></div>
+      <div><h4>Expert couvreur</h4><ul><li><a href="#services">Toitures en bardeau</a></li><li><a href="#services">Toits plats</a></li><li><a href="#services">Réparation / Infiltration</a></li><li><a href="#services">Déneigement</a></li></ul></div>
+      <div><h4>Heures d'ouverture</h4><p>Contactez-nous 7 jrs/7, 24 h/24</p><p style="margin-top:.6rem"><a href="tel:8196749805" style="color:#fff;font-weight:600">819-674-9805</a><br><a href="mailto:info@toituresrl.com">info@toituresrl.com</a></p></div>
+    </div>
+    <div class="copy"><span>© Les Toitures RL · RBQ 5684-6272-01</span><span>Maquette préparée par LM Web</span></div>
+  </div>
+</footer>
+
+<div class="barre-mob">
+  <a href="tel:8196749805"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg>Soumission</a>
+</div>
+<button class="top" id="top" aria-label="Retour en haut"><svg class="ring" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="prog" cx="26" cy="26" r="24" fill="none" stroke="#e31e2d" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),top_=document.getElementById('top'),prog=document.getElementById('prog');
+function onS(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('solid',y>40);top_.classList.toggle('on',y>500);prog.style.strokeDashoffset=150.8*(1-(h>0?y/h:0));}
+addEventListener('scroll',onS,{passive:true});onS();
+top_.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const b=document.getElementById('burger'),d=document.getElementById('drawer');
+b.onclick=()=>{b.classList.toggle('on');d.classList.toggle('on');};
+d.querySelectorAll('a').forEach(a=>a.onclick=()=>{b.classList.remove('on');d.classList.remove('on');});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
