@@ -78,7 +78,7 @@ header.solid .logo img{height:32px}
 
 /* héros */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:170px 0 110px;color:#fff}
-.hero-bg{position:absolute;inset:-2%;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/toitureshoule/travailleur.webp) center 40%/cover;animation:kb 24s ease-in-out infinite alternate;z-index:-3;filter:saturate(1.05)}
+.hero-bg{position:absolute;inset:-2%;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/toitureshoule/travailleur.webp) 18% center/cover;animation:kb 24s ease-in-out infinite alternate;z-index:-3;filter:saturate(1.05)}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(100deg,rgba(18,18,18,.96) 0%,rgba(18,18,18,.85) 38%,rgba(18,18,18,.35) 72%,rgba(18,18,18,.15) 100%),linear-gradient(0deg,rgba(18,18,18,.6),transparent 35%)}
 .roofline{position:absolute;left:0;right:0;bottom:0;z-index:-1;width:100%;height:auto;opacity:.95}
@@ -242,8 +242,10 @@ footer .logo.pill{display:inline-block;margin-bottom:1.1rem}footer .logo.pill im
 .quote-card p{font-style:italic;color:var(--ardoise)}.quote-card b{display:block;margin-top:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;color:var(--rouge)}
 @media (max-width:640px){.hero-btns .btn,.drawer .btn{white-space:normal;text-align:center}.eyebrow{flex-wrap:wrap}}
 .villes span{max-width:100%}.certif{min-width:0}
+.logo-txt{font-family:'Dancing Script',cursive;font-size:1.9rem;line-height:1;color:#fff;white-space:nowrap;transition:.35s}header.solid .logo-txt{font-size:1.6rem}footer .logo-txt{display:inline-block;margin-bottom:1rem}
+@media (max-width:640px){.logo-txt{font-size:1.45rem}}
 .temoins{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
-</style>
+.hero::before{background:linear-gradient(100deg,rgba(18,18,18,.88) 0%,rgba(18,18,18,.55) 45%,rgba(18,18,18,.05) 80%),linear-gradient(0deg,rgba(18,18,18,.55),transparent 35%)}</style>
 </head>
 <body>
 
