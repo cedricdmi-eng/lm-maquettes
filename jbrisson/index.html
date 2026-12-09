@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J. Brisson électrique | Entrepreneur électricien à Montmagny, service 24 h sur 24</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rouge:#f5d63d;
+  --rouge-f:#e0bd1c;
+  --nuit:#141414;
+  --ardoise:#3a3a3a;
+  --ardoise-2:#3a3a3a;
+  --gris:#f6f6f3;
+  --blanc:#ffffff;
+  --texte:#3d434b;
+  --cond:'Saira Condensed',system-ui,sans-serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--texte);background:#fff;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--cond);color:var(--ardoise);line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2.1rem,4.2vw,3.3rem);font-weight:700}
+h3{font-size:1.35rem;font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--cond);font-weight:500;letter-spacing:.18em;text-transform:uppercase;font-size:.88rem;color:var(--rouge);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--rouge)}
+.center{text-align:center}.center .eyebrow{justify-content:center}
+.sec{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.sec-head{max-width:720px;margin-bottom:3rem}
+.sec-head.center{margin-inline:auto}
+.sec-head p{margin-top:1rem;font-size:1.08rem}
+
+/* ruban */
+.ribbon{background:var(--nuit);color:#cfd3d7;text-align:center;font-size:.82rem;padding:.55rem 1rem;position:relative;z-index:60;border-bottom:2px solid var(--rouge)}
+.ribbon b{color:#fff}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--cond);font-weight:600;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;padding:1rem 1.7rem;border-radius:4px;transition:.25s;cursor:pointer;border:0;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-rouge{background:var(--rouge);color:#fff;box-shadow:0 14px 30px -12px rgba(245,214,61,.75)}
+.btn-rouge:hover{background:var(--rouge-f);transform:translateY(-2px)}
+.btn-ligne{border:1.5px solid rgba(255,255,255,.55);color:#fff;background:rgba(20,20,20,.35)}
+.btn-ligne:hover{background:#fff;color:var(--ardoise)}
+
+/* en-tête */
+header{position:fixed;left:0;right:0;top:36px;z-index:50;transition:.35s}
+header.solid{top:0;background:rgba(20,20,20,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -15px rgba(0,0,0,.6)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;transition:.35s;gap:1.5rem}
+header.solid .nav{height:68px}
+.logo img{height:40px;width:auto;transition:.35s}
+header.solid .logo img{height:32px}
+.menu{display:flex;gap:1.6rem}
+.menu a{white-space:nowrap}
+.menu a{font-family:var(--cond);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.98rem;color:#eef0f2;position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;width:0;background:var(--rouge);transition:.3s}
+.menu a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:1.1rem}
+.tel{display:flex;align-items:center;gap:.5rem;font-family:var(--cond);font-weight:600;font-size:1.15rem;color:#fff;white-space:nowrap}
+.tel svg{width:18px;color:var(--rouge)}
+.nav .btn{padding:.75rem 1.2rem;font-size:.95rem}
+.burger{display:none;width:46px;height:46px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);border-radius:6px;position:relative;cursor:pointer}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+.burger.on span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:rgba(20,20,20,.98);z-index:45;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+.drawer.on{opacity:1;pointer-events:auto}
+.drawer a{font-family:var(--cond);font-size:1.7rem;text-transform:uppercase;letter-spacing:.08em;color:#fff}
+
+/* héros */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:170px 0 110px;color:#fff}
+.hero-bg{position:absolute;inset:-2%;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/hero.webp) center/cover;animation:kb 24s ease-in-out infinite alternate;z-index:-3;filter:saturate(1.05)}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(100deg,rgba(20,20,20,.96) 0%,rgba(20,20,20,.85) 38%,rgba(20,20,20,.35) 72%,rgba(20,20,20,.15) 100%),linear-gradient(0deg,rgba(20,20,20,.6),transparent 35%)}
+.roofline{position:absolute;left:0;right:0;bottom:0;z-index:-1;width:100%;height:auto;opacity:.95}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:center}
+.hero .eyebrow{color:#fdf4c8}
+.hero .eyebrow::before{background:#fdf4c8}
+.hero h1{color:#fff;font-size:clamp(2.7rem,6vw,5.2rem);font-weight:700;margin-bottom:1.3rem;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.hl{background-image:linear-gradient(transparent 64%,rgba(245,214,61,.9) 64%,rgba(245,214,61,.9) 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.lead{font-size:1.15rem;max-width:560px;color:#e3e6e9;margin-bottom:2rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .95rem;border-radius:40px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:.88rem}
+.chip svg{width:16px;color:#fdf4c8;flex:none}
+.card-flot{justify-self:end;width:100%;max-width:330px;background:rgba(20,20,20,.88);border:1px solid rgba(255,255,255,.14);border-top:4px solid var(--rouge);border-radius:8px;padding:1.8rem;box-shadow:0 30px 80px -25px rgba(0,0,0,.8);animation:flot 6s ease-in-out infinite}
+@keyframes flot{50%{transform:translateY(-10px)}}
+.card-flot small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#aeb4ba;font-size:.8rem}
+.card-flot .big{font-family:var(--cond);font-weight:700;font-size:4.4rem;line-height:1;color:#fff;margin:.3rem 0 .2rem}
+.card-flot .big span{color:var(--rouge);font-size:2rem;margin-left:.3rem}
+.card-flot p{color:#d5d9dd;font-size:.95rem}
+.card-flot hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:1.1rem 0}
+.card-flot .h24{display:flex;align-items:center;gap:.7rem;color:#fff;font-weight:600}
+.card-flot .h24 i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.scroll-ind{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.45);border-radius:14px}
+.scroll-ind::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--rouge);animation:sc 1.8s infinite}
+@keyframes sc{to{transform:translateY(14px);opacity:0}}
+
+/* forces */
+.forces{background:var(--gris)}
+.forces-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.force{background:#fff;border-radius:8px;padding:2.2rem 1.9rem;position:relative;overflow:hidden;box-shadow:0 20px 40px -30px rgba(58,58,58,.5);transition:.3s}
+.force:hover{transform:translateY(-6px)}
+.force .num{position:absolute;right:1.2rem;top:.4rem;font-family:var(--cond);font-weight:700;font-size:5.5rem;color:rgba(245,214,61,.1);line-height:1}
+.force .ico{width:58px;height:58px;border-radius:8px;background:var(--ardoise);display:grid;place-items:center;margin-bottom:1.3rem}
+.force .ico svg{width:28px;color:#fff}
+.force h3{margin-bottom:.5rem}
+.intro-txt{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.intro-txt blockquote{font-size:1.2rem;color:var(--ardoise);border-left:4px solid var(--rouge);padding-left:1.4rem;font-style:italic}
+
+/* services */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.serv{position:relative;border-radius:8px;overflow:hidden;min-height:330px;display:flex;align-items:flex-end;color:#fff;isolation:isolate;box-shadow:0 25px 50px -30px rgba(0,0,0,.6)}
+.serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}
+.serv::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(20,20,20,.95) 10%,rgba(20,20,20,.25) 70%);transition:.4s}
+.serv:hover img{transform:scale(1.08)}
+.serv:hover::before{background:linear-gradient(0deg,rgba(224,189,28,.92) 10%,rgba(20,20,20,.3) 75%)}
+.serv-body{padding:1.7rem}
+.serv h3{color:#fff;margin-bottom:.4rem}
+.serv p{font-size:.95rem;color:#e3e6e9}
+.serv .tag{display:inline-block;font-family:var(--cond);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;background:var(--rouge);padding:.25rem .6rem;border-radius:3px;margin-bottom:.8rem}
+
+/* savoir-faire */
+.savoir{background:var(--ardoise);color:#cfd4d9;position:relative;overflow:hidden}
+.savoir h2{color:#fff}
+.savoir::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:60px solid rgba(245,214,61,.08);transform:rotate(45deg)}
+.savoir-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.savoir-img{position:relative}
+.savoir-img img{border-radius:8px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.savoir-img .badge{position:absolute;right:-18px;bottom:-18px;background:var(--rouge);color:#fff;border-radius:8px;padding:1.1rem 1.4rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;box-shadow:0 20px 40px -15px rgba(0,0,0,.6)}
+.savoir-img .badge b{display:block;font-size:2.2rem;line-height:1}
+.sf-list{display:grid;gap:1rem;margin-top:2rem}
+.sf{display:flex;gap:1.1rem;align-items:flex-start;padding:1.2rem 1.3rem;border-radius:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.sf svg{width:26px;color:var(--rouge);flex:none;margin-top:.15rem}
+.sf small{font-family:var(--cond);letter-spacing:.16em;text-transform:uppercase;color:#9aa1a8;font-size:.78rem}
+.sf strong{display:block;color:#fff;font-size:1.08rem}
+
+/* régions */
+.regions-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.villes{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.villes span{display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.05rem;border-radius:40px;background:var(--gris);color:var(--ardoise);font-weight:600;font-size:.95rem}
+.villes svg{width:15px;color:var(--rouge)}
+.certifs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.certif{background:#fff;border:1px solid #e3e7ea;border-radius:8px;padding:1.4rem;display:grid;place-items:center;gap:.6rem;text-align:center;font-size:.85rem;color:#6b7280}
+.certif img{height:56px;width:auto;object-fit:contain}
+
+/* faq */
+.faq{background:var(--gris)}
+.faq-list{max-width:860px;margin-inline:auto;display:grid;gap:.9rem}
+.faq details{background:#fff;border-radius:8px;box-shadow:0 15px 30px -25px rgba(58,58,58,.6)}
+.faq summary{list-style:none;cursor:pointer;padding:1.3rem 1.5rem;font-family:var(--cond);font-size:1.2rem;text-transform:uppercase;color:var(--ardoise);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.8rem;color:var(--rouge);transition:.3s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1.5rem 1.4rem}
+
+/* contact */
+.contact{position:relative;color:#fff;isolation:isolate;overflow:hidden}
+.contact-bg{position:absolute;inset:0;background:url(https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/generatrice.webp) center/cover;z-index:-2}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(20,20,20,.97) 35%,rgba(224,189,28,.85))}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.coords{display:grid;gap:1rem;margin-top:2rem}
+.coord{display:flex;align-items:center;gap:1rem;font-size:1.05rem}
+.coord span.i{width:48px;height:48px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.coord svg{width:22px;color:#fdf4c8}
+.coord b{display:block;font-family:var(--cond);font-size:1.4rem;letter-spacing:.03em}
+form{background:#fff;color:var(--texte);border-radius:10px;padding:2.2rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+form h3{margin-bottom:.3rem}
+form .sub{font-size:.92rem;margin-bottom:1.4rem;color:var(--rouge);font-weight:600}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--ardoise);margin-bottom:.35rem}
+input,select,textarea{width:100%;font:inherit;font-size:.95rem;padding:.8rem .9rem;border:1.5px solid #d9dee2;border-radius:6px;margin-bottom:1rem;background:#fafbfc;color:var(--ardoise)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--rouge);background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;justify-content:center}
+
+/* pied */
+footer{background:var(--nuit);color:#9aa1a8;padding:4rem 0 2rem;font-size:.92rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
+footer h4{font-family:var(--cond);color:#fff;text-transform:uppercase;letter-spacing:.1em;font-weight:500;margin-bottom:1rem}
+footer .logo img{height:34px;margin-bottom:1.1rem}
+footer a:hover{color:#fff}
+footer li{list-style:none;margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+/* mobile */
+.barre-mob{display:none}
+.top{position:fixed;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;background:var(--ardoise);z-index:40;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;cursor:pointer;border:0}
+.top.on{opacity:1;pointer-events:auto}
+.top svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.top svg.arrow{width:20px;color:#fff}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1180px){
+  .menu,.nav .btn{display:none}
+  .burger{display:block}
+}
+@media (max-width:980px){
+  .nav .tel span{display:none}
+  .hero-grid,.savoir-grid,.regions-grid,.contact-grid,.intro-txt{grid-template-columns:1fr}
+  .card-flot{justify-self:start}
+  .forces-grid,.serv-grid{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .savoir-img .badge{right:12px;bottom:12px}
+}
+@media (max-width:640px){
+  header{top:52px}
+  .forces-grid,.serv-grid,.certifs,.row,.foot{grid-template-columns:1fr}
+  .certifs{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:150px 0 90px}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .card-flot{display:none}
+  .barre-mob{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:44;box-shadow:0 -10px 30px -10px rgba(0,0,0,.4)}
+  .barre-mob a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--ardoise)}
+  .barre-mob a:last-child{background:var(--rouge)}
+  .barre-mob svg{width:18px}
+  .top{bottom:82px}
+  footer{padding-bottom:5.5rem}
+  .scroll-ind{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+
+.logo.pill{background:#fff;border-radius:10px;padding:.45rem .8rem;box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+.logo img{height:52px}header.solid .logo img{height:44px}footer .logo img{height:60px}
+footer .logo.pill{display:inline-block;margin-bottom:1.1rem}footer .logo.pill img{margin:0}
+@media (min-width:641px){.serv-grid.n4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:981px){.serv-grid.n4 .serv{min-height:300px}}
+.quote-card{background:#fff;border-radius:8px;padding:2rem;box-shadow:0 20px 40px -30px rgba(0,0,0,.5);border-top:4px solid var(--rouge)}
+.quote-card p{font-style:italic;color:var(--ardoise)}.quote-card b{display:block;margin-top:1rem;font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;color:var(--rouge)}
+@media (max-width:640px){.hero-btns .btn,.drawer .btn{white-space:normal;text-align:center}.eyebrow{flex-wrap:wrap}}
+.villes span{max-width:100%}.certif{min-width:0}
+.logo-txt{font-family:'Dancing Script',cursive;font-size:1.9rem;line-height:1;color:#fff;white-space:nowrap;transition:.35s}header.solid .logo-txt{font-size:1.6rem}footer .logo-txt{display:inline-block;margin-bottom:1rem}
+@media (max-width:640px){.logo-txt{font-size:1.12rem;white-space:normal;max-width:170px}}
+.logo{flex-shrink:0}.logo img{max-width:none}
+.temoins{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+@media (max-width:1100px){.menu,.nav .btn{display:none}.burger{display:block}}.btn-rouge,.btn-rouge:hover,.serv .tag,.savoir-img .badge,.savoir-img .badge b,.barre-mob a:last-child{color:#141414}.btn-rouge svg{color:#141414}</style>
+</head>
+<body>
+
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>J. Brisson électrique inc.</b></div>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#accueil" class="logo pill"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/logo.png" alt="J. Brisson électrique inc."></a>
+    <nav class="menu"><a href="#entreprise">L'entreprise</a><a href="#services">Services</a><a href="#mission">Notre mission</a><a href="#contact">Nous joindre</a></nav>
+    <div class="nav-cta">
+      <a href="tel:4188040675" class="tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>418 804-0675</span></a>
+      <a href="#contact" class="btn btn-rouge">Estimation</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer"><a href="#entreprise">L'entreprise</a><a href="#services">Services</a><a href="#mission">Notre mission</a><a href="#contact">Nous joindre</a><a href="tel:4188040675" class="btn btn-rouge">418 804-0675</a></div>
+
+<section class="hero" id="accueil">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Entrepreneur électricien · Montmagny</span>
+      <h1>Résidentiel, commercial, industriel <span class="hl">et agricole</span></h1>
+      <p class="lead">Faites confiance à l'expertise de J. Brisson électrique inc. pour vos travaux en électricité. Peu importe le projet envisagé, notre équipe de professionnels hautement qualifiés saura satisfaire à tous vos besoins.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-rouge">Demandez votre estimation gratuite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:4188040675" class="btn btn-ligne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>418 804-0675</a>
+      </div>
+      <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Service 24 heures sur 24, 7 jours sur 7</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Estimation gratuite</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Membre CMEQ</span></div>
+    </div>
+    <aside class="card-flot"><small>Service d'urgence</small><div class="big">24/7<span></span></div><p>24 heures sur 24, 7 jours sur 7.</p><hr><div class="h24"><i></i>418 670-8241 (cellulaire)</div></aside>
+  </div>
+</section>
+
+<section class="sec forces" id="entreprise">
+  <div class="wrap">
+    <div class="intro-txt rv">
+      <div><span class="eyebrow">Entrepreneur électricien</span><h2>Un service impeccable, du début à la fin</h2></div>
+      <blockquote>Notre mission est d'offrir à l'ensemble de nos clients un service à la clientèle rien de moins qu'impeccable. Nous nous engageons à vous offrir des prix des plus compétitifs, à réaliser vos projets de façon soignée et à assurer un suivi rigoureux et constant pendant toute la durée des travaux.</blockquote>
+    </div>
+    <div class="forces-grid"><div class="force rv"><span class="num">1</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div><h3>Prix compétitifs</h3><p>Des prix des plus compétitifs et une estimation gratuite.</p></div><div class="force rv"><span class="num">2</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.3 8.7 15.3 2.7a1 1 0 0 0-1.4 0L2.7 13.9a1 1 0 0 0 0 1.4l6 6a1 1 0 0 0 1.4 0L21.3 10.1a1 1 0 0 0 0-1.4z"/><path d="m7.5 10.5 2 2M10.5 7.5l2 2M13.5 4.5l2 2M4.5 13.5l2 2"/></svg></div><h3>Travail soigné</h3><p>Vos projets réalisés de façon soignée.</p></div><div class="force rv"><span class="num">3</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><h3>Suivi rigoureux</h3><p>Un suivi rigoureux et constant pendant toute la durée des travaux.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Nos services</span><h2>Tous vos travaux en électricité</h2><p>Résidentiel, commercial, industriel et agricole.</p></div>
+    <div class="serv-grid n4"><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/hero.webp" alt="Entrée électrique" loading="lazy"><div class="serv-body"><span class="tag">Entrée</span><h3>Entrée électrique</h3><p>Installation et mise à niveau de votre entrée électrique.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/plancher.webp" alt="Plancher chauffant" loading="lazy"><div class="serv-body"><span class="tag">Confort</span><h3>Plancher chauffant</h3><p>Installation de plancher chauffant électrique.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/generatrice.webp" alt="Génératrice" loading="lazy"><div class="serv-body"><span class="tag">Urgence</span><h3>Génératrice</h3><p>Installation de génératrice pour ne jamais manquer de courant.</p></div></article><article class="serv rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/hero.webp" alt="Thermographie et inspection" loading="lazy"><div class="serv-body"><span class="tag">Inspection</span><h3>Thermographie et inspection</h3><p>Thermographie et inspection pour les assurances.</p></div></article></div>
+  </div>
+</section>
+
+<section class="sec savoir" id="mission">
+  <div class="wrap savoir-grid">
+    <div class="savoir-img rv"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/plancher.webp" alt="J. Brisson électrique inc." loading="lazy"><div class="badge"><b>24/7</b>Service</div></div>
+    <div class="rv"><span class="eyebrow">Notre mission</span><h2>Des professionnels hautement qualifiés</h2><p style="margin-top:1rem">Peu importe le projet envisagé, notre équipe de professionnels hautement qualifiés saura satisfaire à tous vos besoins, au résidentiel comme au commercial, à l'industriel et à l'agricole.</p><div class="sf-list"><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg><div><small>Membre</small><strong>CMEQ</strong></div></div><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg><div><small>Partenaire</small><strong>Hydro-Québec</strong></div></div><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.3 8.7 15.3 2.7a1 1 0 0 0-1.4 0L2.7 13.9a1 1 0 0 0 0 1.4l6 6a1 1 0 0 0 1.4 0L21.3 10.1a1 1 0 0 0 0-1.4z"/><path d="m7.5 10.5 2 2M10.5 7.5l2 2M13.5 4.5l2 2M4.5 13.5l2 2"/></svg><div><small>Licence</small><strong>RBQ</strong></div></div><div class="sf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V11l6-6 6 6v10"/><path d="M10 21v-5h4v5"/></svg><div><small>Membre</small><strong>APCHQ</strong></div></div></div></div>
+  </div>
+</section>
+
+<section class="sec" id="regions">
+  <div class="wrap regions-grid">
+    <div class="rv"><span class="eyebrow">Nous desservons</span><h2>Montmagny et la région</h2><div class="villes"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Montmagny</span><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Et les environs</span></div></div>
+    <div class="certifs rv"><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">CMEQ</b>Membre</div><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">CCQ</b>Certifiés</div><div class="certif"><b style="font-family:var(--cond);font-size:clamp(1rem,3.4vw,1.6rem);color:var(--ardoise);overflow-wrap:anywhere">APCHQ</b>Membre</div></div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv"><span class="eyebrow">Questions fréquentes</span><h2>Avant de nous appeler</h2></div>
+    <div class="faq-list rv"><details><summary>L'estimation est-elle gratuite&nbsp;?</summary><p>Oui, appelez-nous au 418 804-0675 ou remplissez le formulaire ci-dessous.</p></details><details><summary>Offrez-vous un service d'urgence&nbsp;?</summary><p>Oui, 24 heures sur 24, 7 jours sur 7, au 418 670-8241.</p></details><details><summary>Faites-vous des inspections pour les assurances&nbsp;?</summary><p>Oui, nous faisons la thermographie et l'inspection pour les assurances.</p></details></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="contact-bg"></div>
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <span class="eyebrow" style="color:var(--rouge)">Un projet en électricité&nbsp;?</span>
+      <h2>Demandez votre estimation gratuite</h2>
+      <p style="margin-top:1rem;color:#d5d9dd;max-width:460px">Résidentiel, commercial, industriel ou agricole&nbsp;: décrivez-nous votre projet.</p>
+      <div class="coords"><a class="coord" href="tel:4188040675"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Bureau<b>418 804-0675</b></span></a><a class="coord" href="mailto:info@jbrissonelectrique.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></svg></span><span>Courriel<b>info@jbrissonelectrique.com</b></span></a><div class="coord"><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg></span><span>Adresse<b style="font-size:1.05rem">Montmagny et les environs</b></span></div></div>
+    </div>
+    <form class="rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, on vous rappelle rapidement';">
+      <h3>Estimation gratuite</h3>
+      <p class="sub">Service 24 h sur 24</p>
+      <div class="row"><div><label for="n">Nom</label><input id="n" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" required></div></div>
+      <label for="c">Courriel</label><input id="c" type="email">
+      <label for="s">Type de travaux</label><select id="s"><option>Entrée électrique</option><option>Plancher chauffant</option><option>Génératrice</option><option>Thermographie / inspection</option><option>Urgence</option><option>Autre</option></select>
+      <label for="m">Votre projet</label><textarea id="m"></textarea>
+      <button class="btn btn-rouge" type="submit">Envoyer ma demande</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#accueil" class="logo pill"><img src="https://lm-web.ca/wp-content/uploads/lm-maquettes/jbrisson/logo.png" alt="J. Brisson électrique inc."></a><p>J. Brisson électrique inc., entrepreneur électricien résidentiel, commercial, industriel et agricole à Montmagny.</p></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Entrée électrique</a></li><li><a href="#services">Plancher chauffant</a></li><li><a href="#services">Génératrice</a></li><li><a href="#services">Thermographie et inspection</a></li></ul></div>
+      <div><h4>Nous joindre</h4><p><a href="tel:4188040675" style="color:#fff;font-weight:600">418 804-0675</a><br><a href="mailto:info@jbrissonelectrique.com">info@jbrissonelectrique.com</a></p><p style="margin-top:.6rem">Montmagny et les environs</p></div>
+    </div>
+    <div class="copy"><span>© J. Brisson électrique inc.</span><span>Maquette préparée par LM Web</span></div>
+  </div>
+</footer>
+
+<div class="barre-mob">
+  <a href="tel:4188040675"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg>Soumission</a>
+</div>
+<button class="top" id="top" aria-label="Retour en haut"><svg class="ring" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="prog" cx="26" cy="26" r="24" fill="none" stroke="#f5d63d" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),top_=document.getElementById('top'),prog=document.getElementById('prog');
+function onS(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('solid',y>40);top_.classList.toggle('on',y>500);prog.style.strokeDashoffset=150.8*(1-(h>0?y/h:0));}
+addEventListener('scroll',onS,{passive:true});onS();
+top_.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const b=document.getElementById('burger'),d=document.getElementById('drawer');
+b.onclick=()=>{b.classList.toggle('on');d.classList.toggle('on');};
+d.querySelectorAll('a').forEach(a=>a.onclick=()=>{b.classList.remove('on');d.classList.remove('on');});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
