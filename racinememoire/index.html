@@ -42,7 +42,7 @@ nav.m a:hover::after{right:0}
 header .btn{min-height:46px;padding:8px 18px;font-size:14.5px}
 .hero{position:relative;min-height:min(100svh,940px);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--nuit)}
 .hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:72% 30%;animation:kb 26s ease-in-out infinite alternate}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 26s ease-in-out infinite alternate}
 .hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1c110bf5 0%,#24160ee6 34%,#2b1b1299 58%,#2b1b1222 100%),linear-gradient(0deg,#1c110bcc 0%,transparent 35%)}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translateX(-1.5%)}}
 .hero .w{position:relative;width:100%;padding-top:150px;padding-bottom:110px}
@@ -166,7 +166,7 @@ footer h4{font:600 12.5px Montserrat,sans-serif;letter-spacing:.14em;text-transf
 @media(max-width:600px){
  .logo img{height:44px}header{top:50px}
  .hero{min-height:auto}.hero .w{padding-top:130px;padding-bottom:84px}
- .hero .bg img{object-position:68% 20%}
+ .hero .bg img{object-position:62% 50%}
  .hero .bg::after{background:linear-gradient(180deg,#1c110b99 0%,#24160ed9 45%,#1c110bf7 100%)}
  .hero .ctas .btn{width:100%}
  .eng{margin-top:0}.eng .w{padding:0}.eng .grid{grid-template-columns:minmax(0,1fr)}.eng .grid div{border-right:0}
@@ -188,7 +188,7 @@ footer h4{font:600 12.5px Montserrat,sans-serif;letter-spacing:.14em;text-transf
 </div></header>
 
 <section class="hero" id="top">
- <div class="bg"><img src="img/hero.webp" alt="" fetchpriority="high"></div>
+ <div class="bg"><img id="hi" src="img/hero-bougies.webp" alt="" fetchpriority="high"></div>
  <div class="w"><div class="t">
   <div class="k" style="color:var(--or)">Joignables 24h/24 et 7j/7</div>
   <h1>Pompes funèbres <span>à Épinay-sur-Seine</span></h1>
@@ -321,6 +321,7 @@ bg.onclick=()=>{const o=h.classList.toggle('open');bg.setAttribute('aria-expande
 document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>h.classList.remove('open'));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv-in').forEach(el=>io.observe(el));
+const hs=['bougies','roses','fleurs','coffret'],sw=()=>{const k=location.hash.slice(1);if(hs.includes(k))document.getElementById('hi').src='img/hero-'+k+'.webp'};addEventListener('hashchange',sw);sw();
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});}
 </script>
 </body>
