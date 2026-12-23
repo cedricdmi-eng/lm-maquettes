@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UNICSOLS · Aperçu de la page d'accueil</title>
+<meta name="description" content="Gazon synthétique haut de gamme, moquette de pierre, galets de marbre et haies artificielles à Narbonne. UNICSOLS, spécialistes du sol depuis 2008.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#33A163;--green2:#2A8A54;--greenL:#E7F4EC;--navy:#1B2935;--navy2:#24384A;--sand:#F6F1E7;--sand2:#EDE4D3;--muted:#5D6B78;--line:rgba(27,41,53,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--navy);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:Outfit,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(2.1rem,4.2vw,3.5rem)}
+h2 em{font-style:normal;color:var(--green)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:Outfit,sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+.tag i{width:22px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 14'%3E%3Cg fill='none' stroke='%2333A163' stroke-width='2'%3E%3Cpath d='M1 0v14M21 0v14M1 7h20M5 0v4h12V0M5 14v-4h12v4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 30px;border-radius:6px;font-family:Outfit,sans-serif;font-weight:700;font-size:1.04rem;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-g{background:var(--green);color:#fff;box-shadow:0 14px 30px -12px rgba(51,161,99,.8)}
+.btn-g:hover{background:var(--green2)}
+.btn-w{background:#fff;color:var(--navy)}
+.btn-o{border:2px solid rgba(255,255,255,.6);color:#fff}
+.btn-o:hover{background:#fff;color:var(--navy)}
+
+.ribbon{background:var(--navy);color:#fff;font-size:.8rem;text-align:center;padding:8px 12px;position:relative;z-index:9}
+.ribbon b{color:#7FD3A1}
+
+.top{position:absolute;top:36px;left:0;right:0;z-index:8}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px;transition:padding .3s}
+.top.fixed{position:fixed;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(27,41,53,.5);animation:sd .35s}
+.top.fixed .wrap{padding-top:10px;padding-bottom:10px}
+@keyframes sd{from{transform:translateY(-100%)}to{transform:none}}
+.brand{position:relative;height:46px;width:202px}
+.brand img{position:absolute;left:0;top:0;height:46px;width:auto;transition:opacity .3s}
+.brand .c{opacity:0}
+.top.fixed .brand .c{opacity:1}.top.fixed .brand .w{opacity:0}
+.nav{display:flex;gap:28px}
+.nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:#fff;opacity:.9;position:relative}
+.top.fixed .nav a{color:var(--navy)}
+.nav a:after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:100%;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover:after{transform:scaleX(1)}
+.right{display:flex;gap:12px;align-items:center}
+.tel{display:flex;align-items:center;gap:8px;font-family:Outfit,sans-serif;font-weight:700;color:#fff;text-decoration:none}
+.top.fixed .tel{color:var(--navy)}
+.tel svg{width:18px;height:18px;color:var(--green)}
+.btn-sm{padding:12px 20px;font-size:.95rem}
+.burger{display:none;width:48px;height:48px;border-radius:8px;border:0;background:var(--green);position:relative;cursor:pointer;z-index:10}
+.burger i{position:absolute;left:14px;right:14px;height:2px;background:#fff;transition:.3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
+body.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.open .burger i:nth-child(2){opacity:0}
+body.open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:7;background:var(--navy);display:flex;flex-direction:column;justify-content:center;padding:100px 32px 40px;opacity:0;pointer-events:none;transition:opacity .35s}
+body.open{overflow:hidden}body.open .panel{opacity:1;pointer-events:auto}
+.panel a.l{color:#fff;font-family:Outfit,sans-serif;font-weight:800;font-size:2rem;text-decoration:none;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.panel .btn{margin-top:28px}
+
+/* héros */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:var(--navy)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 26s ease-out forwards;transform-origin:50% 70%}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(27,41,53,.7) 0%,rgba(27,41,53,.25) 35%,rgba(27,41,53,.35) 55%,rgba(27,41,53,.92) 88%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:170px}
+.hero h1{font-size:clamp(2.6rem,5.6vw,5rem);max-width:15ch;margin:20px 0 0;font-weight:900}
+.hero h1 span{background-image:linear-gradient(transparent 62%,rgba(51,161,99,.85) 62%,rgba(51,161,99,.85) 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.hero p.lead{font-size:1.15rem;max-width:620px;margin:22px 0 32px;color:rgba(255,255,255,.88)}
+.hero .tag{color:#9BE3B8}
+.hero .tag i{filter:brightness(1.6)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.mats{position:relative;z-index:2;margin-top:60px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18)}
+.mats a{display:flex;align-items:center;gap:14px;padding:26px 22px;text-decoration:none;border-right:1px solid rgba(255,255,255,.14);transition:background .3s}
+.mats a:last-child{border-right:0}
+.mats a:hover{background:rgba(51,161,99,.25)}
+.mats b{font-family:Outfit,sans-serif;font-size:1.15rem;display:block}
+.mats small{color:rgba(255,255,255,.65);font-size:.85rem}
+.mats i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:none}
+.mats svg{width:22px;height:22px;color:#9BE3B8}
+
+/* climat */
+section{position:relative}
+.pad{padding:120px 0}
+.climate{background:var(--sand)}
+.climate .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.climate p{font-size:1.08rem;color:var(--muted);margin:0 0 18px}
+.climate h2{margin:16px 0 24px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.kpi{background:#fff;border-radius:10px;padding:22px 18px;border-bottom:4px solid var(--green);transition:transform .3s}
+.kpi:hover{transform:translateY(-6px)}
+.kpi b{font-family:Outfit,sans-serif;font-size:2rem;font-weight:900;color:var(--green);display:block;line-height:1}
+.kpi span{font-size:.9rem;color:var(--muted);font-weight:500}
+.stack{position:relative;height:540px}
+.stack figure{position:absolute;margin:0;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(27,41,53,.55)}
+.stack img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.stack figure:hover img{transform:scale(1.06)}
+.stack .a{left:0;top:0;width:78%;height:62%}
+.stack .b{right:0;bottom:0;width:58%;height:52%;border:8px solid var(--sand)}
+.stack .deco{position:absolute;left:6%;bottom:6%;width:120px;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%2333A163' stroke-width='3'%3E%3Cpath d='M2 0v60M58 0v60M2 30h56M10 0v18h40V0M18 0v10h24V0M10 60V42h40v18M18 60v-10h24v10'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.9}
+
+/* matériaux */
+.mat{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;margin-bottom:34px;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -45px rgba(27,41,53,.5)}
+.mat:nth-child(even) .ph{order:2}
+.mat .ph{min-height:420px;position:relative;overflow:hidden}
+.mat .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.mat:hover .ph img{transform:scale(1.05)}
+.mat .ph .duo{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.mat .ph .duo img{position:static}
+.mat .tx{padding:56px 54px;display:flex;flex-direction:column;justify-content:center}
+.mat .num{font-family:Outfit,sans-serif;font-weight:900;font-size:4.5rem;line-height:.8;color:var(--greenL);margin-bottom:10px}
+.mat h3{font-size:2.1rem}
+.mat h4{font-size:1.15rem;color:var(--green);margin:8px 0 18px;font-weight:700}
+.mat p{color:var(--muted);margin:0 0 22px}
+.mat ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.mat li{background:var(--greenL);color:var(--green2);font-weight:600;font-size:.86rem;padding:7px 13px;border-radius:4px}
+
+/* engagements */
+.eng{background:var(--navy);color:#fff;overflow:hidden}
+.eng:before{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='2'%3E%3Cpath d='M2 0v60M58 0v60M2 30h56M10 0v18h40V0M18 0v10h24V0M10 60V42h40v18M18 60v-10h24v10'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.eng .head{max-width:760px;margin-bottom:56px}
+.eng .head p{color:rgba(255,255,255,.72);font-size:1.08rem;margin:18px 0 0}
+.eng h2{margin-top:16px}
+.egrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.ec{padding:36px 32px;border-radius:10px;background:var(--navy2);border:1px solid rgba(255,255,255,.08);transition:transform .35s,background .35s}
+.ec:hover{transform:translateY(-8px);background:var(--green)}
+.ec i{width:58px;height:58px;border-radius:10px;background:rgba(51,161,99,.18);display:grid;place-items:center;margin-bottom:20px;transition:.35s}
+.ec:hover i{background:rgba(255,255,255,.2)}
+.ec svg{width:28px;height:28px;color:#9BE3B8}
+.ec:hover svg{color:#fff}
+.ec h3{font-size:1.45rem;margin-bottom:10px}
+.ec p{margin:0;color:rgba(255,255,255,.75)}
+.ec:hover p{color:#fff}
+.zones{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px;position:relative}
+.zones span{padding:10px 18px;border:1px solid rgba(255,255,255,.2);border-radius:4px;font-family:Outfit,sans-serif;font-weight:600}
+.zones span:first-child{background:var(--green);border-color:var(--green)}
+
+/* vision */
+.vision .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.vision .ph{border-radius:12px;overflow:hidden;aspect-ratio:4/4.6;position:relative}
+.vision .ph img{width:100%;height:100%;object-fit:cover}
+.vision blockquote{margin:24px 0 0;font-family:Outfit,sans-serif;font-size:clamp(1.3rem,2vw,1.65rem);font-weight:500;line-height:1.45;position:relative;padding-left:34px;border-left:4px solid var(--green)}
+.vision cite{display:block;margin-top:24px;font-style:normal;font-weight:700;color:var(--green)}
+
+/* avis */
+.rev{background:var(--sand)}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.gbadge{display:flex;align-items:center;gap:14px;background:#fff;padding:14px 20px;border-radius:10px}
+.gbadge b{font-family:Outfit,sans-serif;font-size:1.6rem}
+.stars{color:#F5B301;letter-spacing:2px}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rc{background:#fff;border-radius:10px;padding:30px 28px;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.rc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(27,41,53,.5)}
+.rc p{flex:1;margin:12px 0 20px;font-size:1.02rem}
+.rc .by{display:flex;align-items:center;gap:12px;font-weight:700}
+.rc .by i{width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-style:normal;font-family:Outfit,sans-serif}
+
+/* faq */
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.faq h2{margin:16px 0 18px}
+.faq p.s{color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font-family:Outfit,sans-serif;font-weight:700;font-size:1.2rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";width:36px;height:36px;border-radius:6px;background:var(--greenL);color:var(--green);display:grid;place-items:center;font-size:1.4rem;flex:none;transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--green);color:#fff}
+details p{margin:0 0 20px;color:var(--muted)}
+
+/* contact */
+.contact{background:linear-gradient(90deg,var(--navy) 50%,var(--green) 50%);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr}
+.contact .l{padding:110px 60px 110px 0}
+.contact .r{padding:90px 0 90px 60px}
+.contact h2{margin:16px 0 18px}
+.contact p{color:rgba(255,255,255,.78);margin:0 0 30px;font-size:1.06rem}
+.contact .tag{color:#9BE3B8}
+.cl{display:grid;gap:14px}
+.cl a,.cl div{display:flex;gap:14px;align-items:center;text-decoration:none;font-weight:600;font-size:1.05rem}
+.cl i{width:46px;height:46px;border-radius:8px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex:none}
+.cl svg{width:20px;height:20px;color:#9BE3B8}
+form{background:#fff;color:var(--navy);border-radius:12px;padding:36px;display:grid;gap:14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+form h3{font-size:1.6rem;margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form input,form select,form textarea{width:100%;padding:15px 16px;border:1.5px solid var(--line);border-radius:6px;font:500 1rem Inter,sans-serif;background:var(--sand);outline:none;color:var(--navy)}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--green);background:#fff}
+form textarea{min-height:110px;resize:vertical}
+form .btn{width:100%}
+
+footer{background:#121D26;color:rgba(255,255,255,.7);padding:46px 0 100px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:40px}
+footer p{margin:0;font-size:.9rem}
+
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;border:0;background:#fff;box-shadow:0 10px 30px -10px rgba(27,41,53,.5);cursor:pointer;z-index:6;opacity:0;transform:translateY(20px);transition:.35s;display:grid;place-items:center;color:var(--navy)}
+.totop.on{opacity:1;transform:none}
+.totop svg.r{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.a{width:20px;height:20px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1080px){.nav{display:none}}
+@media(max-width:980px){
+ .right .btn,.tel{display:none}.burger{display:block}
+ .mats{grid-template-columns:1fr 1fr}
+ .mats a:nth-child(2){border-right:0}
+ .mats a:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+ .climate .grid,.vision .grid,.faq .grid{grid-template-columns:1fr;gap:50px}
+ .mat{grid-template-columns:1fr}.mat:nth-child(even) .ph{order:0}
+ .mat .ph{min-height:300px}
+ .egrid,.rgrid{grid-template-columns:1fr}
+ .contact{background:var(--navy)}
+ .contact .grid{grid-template-columns:1fr}
+ .contact .l{padding:84px 0 30px}.contact .r{padding:0 0 84px}
+ .vision .ph{max-width:480px}
+}
+@media(max-width:640px){
+ .pad{padding:80px 0}
+ .brand,.brand img{height:38px}.brand{width:168px}
+ .hero .wrap{padding-top:130px}
+ .hero:before{background:linear-gradient(180deg,rgba(27,41,53,.8),rgba(27,41,53,.6) 40%,rgba(27,41,53,.95) 85%)}
+ .mats a{padding:18px 14px;gap:10px}
+ .mats i{width:38px;height:38px}
+ .mats b{font-size:1rem}.mats small{display:none}
+ .kpis{grid-template-columns:1fr}
+ .stack{height:380px}
+ .mat .tx{padding:34px 24px}
+ .mat h3{font-size:1.7rem}
+ form{padding:24px 20px}.two{grid-template-columns:1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;box-shadow:0 -10px 30px -12px rgba(27,41,53,.4);padding:10px 12px;gap:10px}
+ .mbar a{flex:1;padding:14px 8px}
+ .mbar .call{background:var(--navy);color:#fff}
+ .totop{bottom:84px;right:14px;width:48px;height:48px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>UNICSOLS</b></div>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#accueil"><img class="w" src="img/logo-blanc.webp" alt="UNICSOLS, spécialistes du sol"><img class="c" src="img/logo-couleur.webp" alt=""></a>
+  <nav class="nav">
+   <a href="#materiaux">Nos sols</a>
+   <a href="#expertise">L'expertise</a>
+   <a href="#avis">Avis clients</a>
+   <a href="#faq">Questions</a>
+  </nav>
+  <div class="right">
+   <a class="tel" href="tel:+33642214700"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>06 42 21 47 00</a>
+   <a class="btn btn-g btn-sm" href="#contact">Devis gratuit</a>
+   <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<div class="panel">
+ <a class="l" href="#materiaux">Nos sols</a><a class="l" href="#expertise">L'expertise</a><a class="l" href="#avis">Avis clients</a><a class="l" href="#faq">Questions</a>
+ <a class="btn btn-g" href="#contact">Devis gratuit</a>
+</div>
+
+<section class="hero" id="accueil">
+ <img class="bg" src="img/hero.webp" alt="Plage de piscine en gazon synthétique posée par UNICSOLS">
+ <div class="wrap">
+  <span class="tag"><i></i>Aménagement extérieur en Occitanie</span>
+  <h1>Aménagez un jardin <span>adapté au climat</span> du Languedoc</h1>
+  <p class="lead">Gazon synthétique, moquette de pierre, galets de marbre et haies artificielles : des solutions qui répondent aux restrictions d'eau locales tout en garantissant un confort thermique optimal.</p>
+  <div class="cta">
+   <a class="btn btn-g" href="#contact">Mon devis gratuit et personnalisé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn btn-o" href="#materiaux">Découvrir nos sols</a>
+  </div>
+ </div>
+ <div class="wrap" style="padding-top:0">
+  <div class="mats">
+   <a href="#gazon"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20h18M6 20c0-5-2-8-2-8M9 20c0-6 1-10 1-10M12 20V8M15 20c0-6-1-10-1-10M18 20c0-5 2-8 2-8"/></svg></i><span><b>Gazon synthétique</b><small>Zéro goutte d'eau</small></span></a>
+   <a href="#pierre"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="8" r="2"/><circle cx="13" cy="6" r="1.5"/><circle cx="18" cy="10" r="2"/><circle cx="9" cy="14" r="1.6"/><circle cx="15" cy="16" r="2"/><path d="M3 21h18"/></svg></i><span><b>Moquette de pierre</b><small>Drainante, antidérapante</small></span></a>
+   <a href="#galets"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="8" cy="15" rx="5" ry="3.5"/><ellipse cx="16.5" cy="10" rx="4" ry="3"/></svg></i><span><b>Galets de marbre</b><small>Du 15/25 au 150/300 mm</small></span></a>
+   <a href="#galets"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M7 18v3M17 18v3"/></svg></i><span><b>Haies artificielles</b><small>Brise-vue réaliste</small></span></a>
+  </div>
+ </div>
+</section>
+
+<section class="pad climate">
+ <div class="wrap grid">
+  <div class="rv">
+   <span class="tag"><i></i>UNICSOLS, spécialistes du sol depuis 2008</span>
+   <h2>Le beau, <em>et la résilience.</em></h2>
+   <p>En 2026, l'aménagement extérieur en Occitanie ne se limite plus à l'esthétique : il s'agit de résilience climatique. Avec le durcissement des arrêtés préfectoraux limitant l'arrosage dans l'Aude et l'Hérault, maintenir une pelouse naturelle est devenu un défi coûteux et incertain.</p>
+   <p>UNICSOLS vous propose une alternative durable : le gazon synthétique. Nos produits offrent un rendu impeccable toute l'année, sans consommer une goutte d'eau. Conçus pour être entièrement recyclables et drainants, ils subliment votre propriété.</p>
+   <div class="kpis">
+    <div class="kpi"><b>0</b><span>goutte d'eau, engrais ni produit phytosanitaire</span></div>
+    <div class="kpi"><b>60 mm</b><span>d'eau évacués par heure et par m²</span></div>
+    <div class="kpi"><b>-30 %</b><span>de chaleur avec nos gazons nouvelle génération</span></div>
+   </div>
+  </div>
+  <div class="stack rv">
+   <figure class="a"><img src="img/piscine2.webp" alt="Jardin en gazon synthétique autour d'une piscine" loading="lazy"></figure>
+   <figure class="b"><img src="img/orangers.webp" alt="Gazon synthétique sous des orangers" loading="lazy"></figure>
+   <span class="deco"></span>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="materiaux">
+ <div class="wrap">
+  <div class="rv" style="max-width:720px;margin-bottom:56px">
+   <span class="tag"><i></i>Nos revêtements</span>
+   <h2 style="margin-top:16px">Gazon, pierre, galets et haies : <em>tout pour votre extérieur</em></h2>
+  </div>
+  <div class="mats-list">
+   <article class="mat rv" id="gazon">
+    <div class="ph"><img src="img/cour.webp" alt="Gazon synthétique et pas japonais dans une cour en pierre" loading="lazy"></div>
+    <div class="tx"><span class="num">01</span><h3>Gazon synthétique haut de gamme</h3><h4>Confort et douceur « Pieds Nus »</h4><p>Oubliez les pelouses artificielles qui brûlent les pieds en plein été. Notre sélection inclut des technologies de pointe comme le modèle Élégance, qui chauffe 20 à 30 % de moins que les standards du marché grâce à ses fibres.</p><ul><li>Garanti 10 ans</li><li>Mémoire de forme</li><li>Recyclable</li><li>Drainant</li></ul></div>
+   </article>
+   <article class="mat rv" id="pierre">
+    <div class="ph"><div class="duo"><img src="img/moquette-piscine.webp" alt="Plage de piscine en moquette de pierre" loading="lazy"><img src="img/moquette.webp" alt="Moquette de pierre en marbre naturel" loading="lazy"></div></div>
+    <div class="tx"><span class="num">02</span><h3>Moquette de pierre et marbre</h3><h4>L'esthétique drainante</h4><p>Composé de granulats de marbre naturel et de résine polyuréthane (anti-UV), ce revêtement est à la fois antidérapant et drainant. Fini les flaques d'eau stagnantes après un épisode cévenol ; le sol absorbe les précipitations instantanément.</p><ul><li>Marbre naturel</li><li>Résine anti-UV</li><li>Antidérapant</li><li>Plages de piscine</li></ul></div>
+   </article>
+   <article class="mat rv" id="galets">
+    <div class="ph"><img src="img/haie.webp" alt="Haie artificielle ultra-réaliste" loading="lazy" style="object-position:50% 40%"></div>
+    <div class="tx"><span class="num">03</span><h3>Galets et haies artificielles</h3><h4>Un duo décoratif sans contrainte</h4><p>Complétez votre aménagement avec nos galets de marbre de différentes granulométries (du 15/25 mm au 150/300 mm) ou nos haies artificielles ultra-réalistes. Nous sourçons nos matériaux directement en usine pour vous garantir des tarifs ultra-compétitifs sans intermédiaire.</p><ul><li>Direct usine</li><li>Sans intermédiaire</li><li>Brise-vue</li></ul></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="pad eng" id="expertise">
+ <div class="wrap">
+  <div class="head rv">
+   <span class="tag"><i></i>L'expertise UNICSOLS</span>
+   <h2>Un savoir-faire local depuis 2008</h2>
+   <p>Choisir UNICSOLS, c'est s'appuyer sur l'expérience d'une équipe technique qualifiée. Forts de plus de 15 ans d'existence, nous maîtrisons chaque étape, de la préparation du terrain à la pose soignée.</p>
+  </div>
+  <div class="egrid">
+   <div class="ec rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><h3>Réactivité</h3><p>Prise de rendez-vous rapide pour une étude personnalisée sur site.</p></div>
+   <div class="ec rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94z"/></svg></i><h3>SAV Universel</h3><p>Nous assurons le service après-vente, même sur des installations non réalisées par nos soins.</p></div>
+   <div class="ec rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></i><h3>Partenariats de confiance</h3><p>Nous collaborons étroitement avec des acteurs majeurs comme Union Piscines à Narbonne et Carcassonne.</p></div>
+  </div>
+  <div class="zones rv"><span>Villedaigne</span><span>Narbonne</span><span>Carcassonne</span><span>Béziers</span><span>Perpignan</span><span>Particuliers, entreprises et collectivités</span></div>
+ </div>
+</section>
+
+<section class="pad vision">
+ <div class="wrap grid">
+  <div class="ph rv"><img src="img/piscine3.webp" alt="Piscine entourée de gazon synthétique" loading="lazy" style="object-position:35% 50%"></div>
+  <div class="rv">
+   <span class="tag"><i></i>La vision UNICSOLS</span>
+   <h2 style="margin-top:16px">Une histoire de passion et de savoir-faire</h2>
+   <blockquote>L'aménagement extérieur en Occitanie a changé. On ne cherche plus seulement du beau, on cherche de la résilience. Mon engagement est de proposer des solutions qui supportent le soleil de l'Aude, qui ne demandent plus d'arrosage, mais qui gardent ce confort « pieds nus » essentiel à nos modes de vie méditerranéens.</blockquote>
+   <cite>UNICSOLS, c'est l'alliance entre la robustesse industrielle et la finition artisanale.</cite>
+  </div>
+ </div>
+</section>
+
+<section class="pad rev" id="avis">
+ <div class="wrap">
+  <div class="rhead rv">
+   <div><span class="tag"><i></i>Nos clients parlent de nous</span><h2 style="margin-top:16px">Ils ont fait appel à UNICSOLS</h2></div>
+   <div class="gbadge"><svg width="30" height="30" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><div><span class="stars">★★★★★</span><br><small style="color:var(--muted)">Avis Google</small></div></div>
+  </div>
+  <div class="rgrid">
+   <div class="rc rv"><span class="stars">★★★★★</span><p>Entreprise très sérieuse et personnes très agréables et tous très professionnels et rapides... nous sommes très satisfaits de la transformation de notre jardin. Je recommande sans hésitation.</p><div class="by"><i>A</i>Anne Lerouge</div></div>
+   <div class="rc rv"><span class="stars">★★★★★</span><p>Un professionnel très réactif et à l'écoute de nos projets. A su nous donner de très bons conseils. Un rendu superbe, notre jardin est transformé. Bravo à l'équipe Unic-sols.</p><div class="by"><i>S</i>Sandrine Lasserre</div></div>
+   <div class="rc rv"><span class="stars">★★★★★</span><p>Très bon accueil et très bons produits mais surtout de très bons conseils de la part de son dirigeant.</p><div class="by"><i>J</i>Jean-Michel Albouy</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad faq" id="faq">
+ <div class="wrap grid">
+  <div class="rv">
+   <span class="tag"><i></i>Questions fréquentes</span>
+   <h2>Vous avez encore des questions&nbsp;?</h2>
+   <p class="s">Notre équipe vous répond aussi par téléphone et se déplace pour une étude personnalisée sur site.</p>
+   <a class="btn btn-g" href="#contact" style="margin-top:14px">Poser ma question</a>
+  </div>
+  <div class="rv">
+   <details open><summary>Le gazon synthétique chauffe-t-il en plein été&nbsp;?</summary><p>Non, pas si vous choisissez le bon produit. Chez UNICSOLS, nous proposons un large choix de modèles exclusifs de gazons. Conçu pour la thermorégulation, il chauffe 20 à 30 % de moins que les gazons standards du marché.</p></details>
+   <details><summary>Que se passe-t-il quand il pleut fort&nbsp;?</summary><p>Nos gazons synthétiques haut de gamme disposent d'une capacité de drainage exceptionnelle, évacuant plus de 60 mm d'eau par heure au m². De son côté, notre moquette de pierre en marbre naturel est totalement poreuse.</p></details>
+   <details><summary>Intervenez-vous sur une pose que vous n'avez pas faite&nbsp;?</summary><p>Absolument. UNICSOLS propose un SAV Universel. Nos techniciens basés à Villedaigne interviennent, entretiennent ou réparent vos revêtements extérieurs (brossage, rajout de résine, réparation de joints), même si nous n'avons pas réalisé la pose initiale.</p></details>
+   <details><summary>Vos sols conviennent-ils autour d'une piscine&nbsp;?</summary><p>Oui, ils sont conçus pour cela ! Nos gazons synthétiques (comme le modèle Trévi) résistent aux éclaboussures d'eau chlorée ou salée, sans se décolorer. Notre moquette de pierre est naturellement antidérapante, avec une résine polyuréthane aliphatique qui ne jaunit jamais aux UV.</p></details>
+   <details><summary>Pourquoi vos prix sont-ils si compétitifs&nbsp;?</summary><p>Nous fonctionnons en sourcing Direct Usine. En supprimant les intermédiaires, nous proposons des matériaux de qualité professionnelle (gazon à mémoire de forme garanti 10 ans, résine allemande certifiée, galets de marbre pur) à des prix très avantageux.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap grid">
+  <div class="l rv">
+   <span class="tag"><i></i>Votre projet de A à Z</span>
+   <h2>Prêt à transformer votre extérieur&nbsp;?</h2>
+   <p>Contactez-nous dès aujourd'hui pour un devis gratuit et personnalisé. Que vous soyez un particulier souhaitant une plage de piscine impeccable ou une collectivité cherchant un urbanisme « Zéro Arrosage », UNICSOLS apporte la réponse technique adaptée.</p>
+   <div class="cl">
+    <a href="tel:+33642214700"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></i>06 42 21 47 00</a>
+    <a href="mailto:contact@unicsols.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></i>contact@unicsols.com</a>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></i>Siège à Villedaigne, près de Narbonne (Aude)</div>
+   </div>
+  </div>
+  <div class="r rv">
+   <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, nous vous rappelons rapidement'">
+    <h3>Devis gratuit et personnalisé</h3>
+    <div class="two"><input placeholder="Nom et prénom" required><input placeholder="Téléphone" required></div>
+    <div class="two"><input type="email" placeholder="Courriel"><input placeholder="Ville"></div>
+    <select><option>Votre projet</option><option>Gazon synthétique</option><option>Moquette de pierre</option><option>Galets de marbre</option><option>Haies artificielles</option><option>SAV / entretien</option></select>
+    <textarea placeholder="Surface approximative, piscine, accès…"></textarea>
+    <button class="btn btn-g" type="submit">Recevoir mon devis</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <img src="img/logo-blanc.webp" alt="UNICSOLS">
+  <p>UNICSOLS · Gazon synthétique, moquette de pierre, aires de jeux et équipements sportifs · Aude et Hérault</p>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn call" href="tel:+33642214700">Appeler</a><a class="btn btn-g" href="#contact">Devis gratuit</a></div>
+<button class="totop" aria-label="Haut de page"><svg class="r" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(27,41,53,.1)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#33A163" stroke-width="3" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script>
+const t=document.getElementById('top'),tt=document.querySelector('.totop'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY;t.classList.toggle('fixed',y>120);tt.classList.toggle('on',y>600);ring.style.strokeDashoffset=150.8*(1-y/(document.documentElement.scrollHeight-innerHeight))},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.querySelector('.burger').onclick=()=>document.body.classList.toggle('open');
+document.querySelectorAll('.panel a').forEach(a=>a.onclick=()=>document.body.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
