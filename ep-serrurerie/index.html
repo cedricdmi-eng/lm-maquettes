@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ets. Pinosa Serrurerie | Coffre-fort et serrurerie, Pampelonne, Carmaux, Albi</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--b:#74B7E7;--b2:#4a9bd6;--a:#2b2f35;--a2:#1b1e22;--a3:#3a3f46;--st:#c9ced4;--li:#eef1f4;--mut:#646b74}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--a);background:#fff;font-size:17px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:"Chakra Petch",sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(2rem,4vw,3.2rem)}
+h2 span,h1 span{color:var(--b)}
+.wrap{width:min(1220px,92vw);margin:auto}
+.tg{font-family:"Chakra Petch";font-weight:600;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;color:var(--b2);display:inline-flex;align-items:center;gap:.7em}
+.tg:before{content:"";width:22px;height:22px;border:2px solid currentColor;border-radius:50%;background:radial-gradient(currentColor 3px,transparent 4px)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.6em;font-family:"Chakra Petch";font-weight:600;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:.3s;border:2px solid transparent;cursor:pointer;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn svg{width:18px;height:18px}
+.b-b{background:var(--b);color:var(--a2)}.b-b:hover{background:#fff}
+.b-a{background:var(--a);color:#fff}.b-a:hover{background:var(--b);color:var(--a2)}
+.b-o{border-color:rgba(255,255,255,.45);color:#fff}.b-o:hover{border-color:var(--b);color:var(--b)}
+.ribbon{background:var(--b);color:var(--a2);text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60}
+header{position:fixed;left:0;right:0;top:37px;z-index:50;transition:.35s}
+header.s{top:0;background:rgba(27,30,34,.95);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:92px;transition:.35s}
+header.s .hd{height:72px}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:#fff}
+.logo svg{height:44px;width:auto;color:#fff;transition:.35s}
+header.s .logo svg{height:36px}
+.logo small{font-family:"Chakra Petch";font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--st);line-height:1.25;border-left:1px solid rgba(255,255,255,.25);padding-left:.8rem}
+nav.mn{display:flex;gap:2rem;align-items:center}
+nav.mn a{color:#fff;text-decoration:none;font-weight:500;font-size:.96rem}
+nav.mn a:not(.btn):hover{color:var(--b)}
+.burger{display:none;width:48px;height:48px;border:0;background:var(--b);cursor:pointer;position:relative;z-index:2}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:var(--a2);transition:.3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:23px;transform:rotate(-45deg)}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--a2);color:#fff;display:flex;align-items:center;overflow:hidden;padding:170px 0 100px}
+.hero .bg{position:absolute;inset:0;background:url(img/depannage.webp) 60% center/cover;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.14)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(27,30,34,.97) 0%,rgba(27,30,34,.88) 45%,rgba(27,30,34,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero .tg{color:var(--b)}
+.hero h1{font-size:clamp(2.5rem,5vw,4.3rem);margin:.4em 0 .4em}
+.hero .lead{font-size:1.15rem;color:#e1e5ea;margin:0 0 .8rem}
+.hero p.sm{color:#aab2bc;font-size:1rem;max-width:580px;margin:0 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.dial{position:relative;width:min(400px,80%);aspect-ratio:1;margin:auto}
+.dial svg{width:100%;height:100%;overflow:visible}
+.dial .rot{transform-origin:200px 200px;transition:transform .2s linear}
+.dial .lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;font-family:"Chakra Petch";text-transform:uppercase}
+.dial .lbl b{display:block;font-size:1.6rem;line-height:1}
+.dial .lbl span{font-size:.72rem;letter-spacing:.2em;color:var(--b)}
+.phones{display:flex;gap:1.6rem;margin-top:2.4rem;flex-wrap:wrap}
+.phones a{text-decoration:none;display:flex;flex-direction:column;border-left:2px solid var(--b);padding-left:.9rem;line-height:1.3}
+.phones small{font-size:.75rem;color:#98a1ab;letter-spacing:.08em;text-transform:uppercase}
+.phones b{font-family:"Chakra Petch";font-size:1.25rem}
+.phones a:hover b{color:var(--b)}
+/* services */
+.sec{padding:clamp(80px,10vw,130px) 0;position:relative}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:3rem}
+.sv{position:relative;min-height:540px;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:2.4rem;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%)}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:1.2s}
+.sv:hover img{transform:scale(1.06)}
+.sv:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,30,34,.1) 20%,rgba(27,30,34,.95))}
+.sv>*:not(img){position:relative;z-index:2}
+.sv .ic{width:64px;height:64px;background:var(--b);display:grid;place-items:center;margin-bottom:1.2rem;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.sv .ic svg{width:30px;height:30px;stroke:var(--a2)}
+.sv h3{font-size:2.1rem}
+.sv .k{font-family:"Chakra Petch";font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:var(--b);margin:.3rem 0 .9rem}
+.sv p{margin:0 0 1.2rem;color:#d6dbe0;max-width:480px}
+.sv a.more{font-family:"Chakra Petch";font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;color:#fff;text-decoration:none;display:inline-flex;gap:.5em;align-items:center}
+.sv a.more:hover{color:var(--b)}
+/* choisir */
+.ch{background:var(--li)}
+.ch .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.ch p{color:var(--mut)}
+.steps{display:grid;gap:.8rem;margin:2rem 0}
+.stp{display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:center;background:#fff;padding:1rem 1.2rem;cursor:pointer;border-left:4px solid transparent;transition:.3s}
+.stp.on,.stp:hover{border-color:var(--b)}
+.stp i{width:56px;height:56px;display:grid;place-items:center;background:var(--li);font-family:"Chakra Petch";font-style:normal;font-weight:700;font-size:1.3rem;transition:.3s}
+.stp.on i{background:var(--a);color:var(--b)}
+.stp b{font-family:"Chakra Petch";font-size:1.15rem;display:block}
+.stp span{font-size:.92rem;color:var(--mut)}
+.ch figure{margin:0;position:relative}
+.ch figure img{width:100%;aspect-ratio:1;object-fit:cover}
+.ch figure .badge{position:absolute;left:-24px;bottom:30px;background:var(--a);color:#fff;padding:1.2rem 1.4rem;max-width:280px;font-size:.95rem}
+.ch figure .badge b{font-family:"Chakra Petch";color:var(--b);display:block;font-size:1.1rem;margin-bottom:.2rem}
+/* accompagnement */
+.acc{background:var(--a2);color:#fff;overflow:hidden}
+.acc .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:4.5rem;align-items:center}
+.acc .tg{color:var(--b)}
+.acc p{color:#b7bec7}
+.acc p b{color:#fff}
+.sect{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0}
+.sect span{border:1px solid #3d434b;padding:.45em 1em;font-size:.9rem;transition:.25s}
+.sect span:hover{border-color:var(--b);color:var(--b)}
+.pics{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:240px 240px;gap:1rem}
+.pics img{width:100%;height:100%;object-fit:cover}
+.pics img:first-child{grid-row:1/3}
+.acc .wrap.fw{display:block}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#3a3f46;margin-top:4rem;border:1px solid #3a3f46}
+.ft{background:var(--a2);padding:1.8rem;display:flex;gap:1rem;align-items:flex-start}
+.ft svg{width:36px;height:36px;stroke:var(--b);flex:none}
+.ft b{font-family:"Chakra Petch";font-size:1.2rem;display:block;text-transform:uppercase}
+.ft span{font-size:.9rem;color:#98a1ab}
+/* partenaires */
+.part .wrap{text-align:center}
+.part p{color:var(--mut);max-width:640px;margin:1rem auto 2.4rem}
+.logos{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:1.4rem;align-items:stretch}
+.logos div{border:1px solid #e1e5ea;display:grid;place-items:center;padding:1.6rem;transition:.3s;background:#fff}
+.logos div:hover{border-color:var(--b);transform:translateY(-4px)}
+.logos img{max-height:80px;width:auto}
+.logos .ac img{max-height:160px}
+/* cta */
+.cta{position:relative;color:#fff;padding:90px 0;overflow:hidden}
+.cta .bg{position:absolute;inset:0;background:url(img/pose-serrure.webp) center/cover}
+.cta:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(74,155,214,.95),rgba(27,30,34,.85))}
+.cta .wrap{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta h2{font-size:clamp(1.7rem,3vw,2.5rem);max-width:720px}
+.cta p{margin:.6rem 0 0;color:#e6f2fb}
+/* contact */
+.ct .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:start}
+.ct p{color:var(--mut)}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2rem}
+.cl a,.cl div{background:var(--li);padding:1.1rem 1.2rem;text-decoration:none;display:block;transition:.25s;border-left:3px solid transparent}
+.cl a:hover{border-color:var(--b);background:#e6ebf0}
+.cl small{display:block;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.cl b{font-family:"Chakra Petch";font-size:1.2rem}
+.cl .w{grid-column:1/-1}
+.zone{margin-top:1.4rem;display:flex;gap:1rem;align-items:center;background:var(--a);color:#fff;padding:1.2rem 1.4rem}
+.zone svg{width:44px;height:44px;stroke:var(--b);flex:none}
+.zone b{font-family:"Chakra Petch";display:block;font-size:1.1rem}
+.zone span{color:#b7bec7;font-size:.92rem}
+form{background:var(--a2);color:#fff;padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}
+form h3{grid-column:1/-1;font-size:1.7rem}
+label{display:grid;gap:.35em;font-weight:500;font-size:.86rem;color:#c3c9d0}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:.85em 1em;border:1px solid #3a3f46;background:#24282d;color:#fff;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--b)}
+.who{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.who label{display:block}.who input{display:none}
+.who span{display:block;text-align:center;border:1px solid #3a3f46;padding:.8em;cursor:pointer;font-family:"Chakra Petch";font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#fff}
+.who input:checked+span{background:var(--b);border-color:var(--b);color:var(--a2)}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:var(--a2);color:#98a1ab;padding:2.6rem 0 6rem;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+footer svg{height:38px;width:auto;color:#fff}
+footer nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--b)}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;background:var(--a);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center;border-radius:50%}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:var(--b)}
+.rv{opacity:0;transform:translateY(30px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:var(--a2);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a{font-size:1.3rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .hero .wrap,.ch .wrap,.acc .wrap,.ct .wrap{grid-template-columns:1fr;gap:3rem}
+ .dial{width:300px}
+ .duo{grid-template-columns:1fr}
+ .feat{grid-template-columns:1fr}
+ .ch figure .badge{left:12px}
+}
+@media (max-width:680px){
+ body{font-size:16px}
+ header{top:52px}
+ .ribbon{font-size:.78rem}
+ .logo svg{height:36px}.logo small{display:none}
+ .hero{padding-top:190px}
+ .hero h1{font-size:2.3rem}
+ .hero:before{background:rgba(27,30,34,.88)}
+ .dial{display:none}
+ .sv{min-height:460px;padding:1.6rem}
+ .sv:after{background:linear-gradient(180deg,rgba(27,30,34,.25) 0%,rgba(27,30,34,.92) 45%)}
+ .sv h3{font-size:1.7rem}
+ .pics{grid-template-rows:180px 180px}
+ .logos{grid-template-columns:1fr 1fr}.logos .ac{grid-column:1/-1}
+ .cl{grid-template-columns:1fr}
+ form{grid-template-columns:1fr;padding:1.5rem}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--a2);padding:.6rem;gap:.6rem}
+ .mbar a{flex:1;justify-content:center;padding:.9em}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour les Établissements Pinosa Serrurerie</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo" aria-label="EPS, Établissements Pinosa Serrurerie"><svg role="img" aria-label="EPS" xmlns="http://www.w3.org/2000/svg" viewBox="60 140 2480 960"><g fill="currentColor"><path d="M2494.5,580.6c-56.4-56.6-113.4-112.5-169.2-169.7c-19.2-19.7-40.9-28-67.9-28c-180.2,0.2-561.8,0.2-742,0.2c0,0,0,0,0,0.1h-145.9c-40.6,0-72.4,9.6-95.4,28.9c-23,19.3-34.5,46.9-34.5,82.9v66.7c0,35.6,8.9,61,26.7,76.2c17.8,15.2,41.3,25,70.6,29.2l94.2,13.3c5.4,0.4,9.5,2.3,12.2,5.7c2.7,3.4,4.1,8.7,4.1,15.9c0,5.1-1.4,9.4-4.1,13c-2.7,3.6-6.8,5.4-12.2,5.4h-168.9c-8,0-13.7,1.8-17.3,5.4c-3.6,3.6-5.3,9.4-5.3,17.5v74.3c0,8,1.8,13.9,5.3,17.5c3.6,3.6,9.3,5.4,17.3,5.4h198.4c40.2,0,71.9-9.6,95.1-28.9c23.2-19.3,34.9-46.9,34.9-82.9v-66.7c0-35.6-9-61-27-76.2c-18-15.2-41.7-25-71-29.2l-93.6-12.7c-5.4-0.4-9.6-2.5-12.6-6.4c-2.9-3.8-4.4-8.5-4.4-14c0-5.5,1.5-10.1,4.4-13.7c2.9-3.6,7.1-5.4,12.6-5.4h138c0,0.1,0,0.2,0,0.2c163.2,0,527.9,0.1,691.2-0.3c14.5,0,24.9,3.7,35.2,14.3c36.4,37.6,73.8,74.1,109.6,109.7c-33.9,33.9-67.2,67.2-102.4,102.5c-14.8-15-31.1-30.5-46.1-47.2c-54.2-60.4-85.6-61.6-141.4,0.8c-14.5,16.2-30.7,31-49.2,49.6c-23.3-24.4-45.3-48.1-68.1-71c-33.6-33.8-65.1-33.4-99,0.4c-35.6,35.4-71.2,70.8-106.4,106.5c-28.1,28.5-29.7,65.3-4.4,90c24.7,24.2,60.8,22.5,88.7-4.7c23.3-22.7,46.2-45.7,69.3-68.6c0.4-0.4,1.2-0.5,5-2.1c21.7,22,44.2,45.2,67.1,68c33.3,33.2,65.6,33,99.3-0.3c21.6-21.4,43-42.9,64.6-64.4c0.9-0.9,2.4-1.4,6.4-3.6c22,22.3,44.5,45.5,67.3,68.3c32.9,32.8,70.5,32.5,103.6-0.5c55.5-55.4,111-110.9,166.5-166.5C2527.9,651.4,2528.3,614.4,2494.5,580.6z"/><path d="M704.4,505.1c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-74.9c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4h-297c-8.1,0-14,1.8-17.6,5.4c-3.6,3.6-5.4,9.5-5.4,17.6v414.7c0,8.1,1.8,14,5.4,17.6c3.6,3.6,9.5,5.4,17.6,5.4h297c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-74.9c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4H527.7v-55h124.8c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-68.5c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4H527.7v-49.3H704.4z"/><path d="M814.1,389.6c-3.6,3.6-5.4,9.5-5.4,17.6v414.7c0,8.1,1.8,14,5.4,17.6c3.6,3.6,9.5,5.4,17.6,5.4h99.2c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6V715.7h73.6c58,0,97.7-11.5,119-34.6c21.3-23,32-53.1,32-90.2V509c0-37.1-10.7-67.2-32-90.2c-21.3-23-61-34.6-119-34.6H831.7C823.6,384.2,817.7,386,814.1,389.6z M952.7,503.9h57.6c12.4,0,20.5,3.2,24.3,9.6c3.8,6.4,5.8,13.7,5.8,21.8v33.9c0,8.1-1.9,15.4-5.8,21.8s-12,9.6-24.3,9.6h-57.6V503.9z"/><path d="M917,980.2c14.4-23.3,22.6-49.7,31.4-77c1.7-5.2-2.2-10.5-7.7-10.5H822.8c-3.4,0-6.4,2.1-7.6,5.2c-16.9,43.6-36.9,70.5-95.6,70.5c-110.7,0-237.3-3.2-348.1-5.1c-45.9-0.8-79.9-24.6-99-65.2c-41.2-87.8-66-180.2-68.2-277.5c-0.1-3.1-0.1-6.2-0.1-9.3c0-3.1,0.1-6.2,0.1-9.3c2.2-97.3,27-189.7,68.2-277.5c19.1-40.6,53.1-64.4,99-65.2c110.7-1.8,237.3-5.1,348.1-5.1c58.8,0,78.8,26.9,95.6,70.5c1.2,3.1,4.2,5.2,7.6,5.2h117.9c5.5,0,9.4-5.3,7.7-10.5c-8.8-27.3-17-53.8-31.4-77c-43.7-70.6-112.5-104-194.6-105.4c-107.2-1.9-230.4,0.4-337.7,2.9c-108.1,2.5-185.1,53.6-228.2,154.2c-43.8,102-69.7,207.3-70.2,317.2h0c0.6,109.9,26.5,215.2,70.2,317.2c43.2,100.6,120.2,151.7,228.2,154.2c107.2,2.5,230.4,4.8,337.7,2.9C804.6,1084.1,873.3,1050.8,917,980.2z"/></g></svg><small>Ets. Pinosa<br>Serrurerie</small></a>
+ <nav class="mn" id="mn">
+  <a href="#services">Services</a><a href="#coffre-fort">Coffre-fort</a><a href="#accompagnement">L'accompagnement EPS</a><a href="#contact">Contact</a>
+  <a href="tel:+33784972465" class="btn b-b">07 84 97 24 65</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg"></div>
+ <div class="wrap">
+  <div>
+   <span class="tg">Tarn · Aveyron</span>
+   <h1>Votre expert en <span>coffre-fort</span> et serrure de porte</h1>
+   <p class="lead">Etablissements Pinosa Serrurerie, à proximité d'Albi et de Carmaux dans les départements du Tarn et de l'Aveyron.</p>
+   <p class="sm">Que vous soyez propriétaire ou dirigeant d'entreprise dans le Tarn, aux alentours de Carmaux ou départements limitrophes, la sécurité est un enjeu fondamental pour vous. Faites-nous confiance pour renforcer la protection de vos biens et de vos bâtiments.</p>
+   <div class="ctas"><a href="#contact" class="btn b-b">Demande d'informations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#services" class="btn b-o">Nos services</a></div>
+   <div class="phones">
+    <a href="tel:+33784972465"><small>Mobile</small><b>07 84 97 24 65</b></a>
+    <a href="tel:+33610105584"><small>Mobile</small><b>06 10 10 55 84</b></a>
+    <a href="tel:+33563806845"><small>Bureau</small><b>05 63 80 68 45</b></a>
+   </div>
+  </div>
+  <div class="dial rv" aria-hidden="true">
+   <svg viewBox="0 0 400 400">
+    <circle cx="200" cy="200" r="196" fill="rgba(27,30,34,.6)" stroke="#3a3f46" stroke-width="2"/>
+    <circle cx="200" cy="200" r="178" fill="none" stroke="#74B7E7" stroke-width="1" stroke-opacity=".4"/>
+    <g class="rot" id="rot">
+     <g id="ticks"></g>
+     <circle cx="200" cy="200" r="118" fill="#24282d" stroke="#4a5058" stroke-width="2"/>
+    </g>
+    <path d="M200 6 l10 18 h-20z" fill="#74B7E7"/>
+    <circle cx="200" cy="200" r="84" fill="#1b1e22" stroke="#74B7E7" stroke-width="2"/>
+   </svg>
+   <div class="lbl"><b>EPS</b><span>Sécurité</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="services"><div class="wrap">
+ <div class="rv" style="max-width:760px"><span class="tg">Nos services</span><h2 style="margin-top:.4em">Protégez vos biens, <span>sécurisez vos accès</span></h2></div>
+ <div class="duo">
+  <article class="sv rv" id="coffre-fort"><img src="img/showroom.webp" alt="Showroom coffres-forts EPS à Pampelonne" loading="lazy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="12" cy="12" r="4"/><path d="M12 8v1M16 12h-1M12 16v-1M8 12h1M21 7h-2M21 17h-2"/></svg></div><h3>Solutions coffre-fort</h3><div class="k">Fourniture · Installation · Maintenance</div><p>EPS Pinosa vous assure la fourniture, l'installation, l'ouverture et la maintenance de votre coffre-fort sur-mesure selon les normes en vigueur.</p><a href="#choisir" class="more">Bien choisir son coffre-fort →</a></article>
+  <article class="sv rv"><img src="img/porte-blindee.webp" alt="Serrure multipoints sur porte blindée" loading="lazy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg></div><h3>Ouverture &amp; dépannage</h3><div class="k">Serrurerie · Entretien · Maintenance</div><p>Vous avez perdu ou cassé votre clé ? Nous mettons à votre service une solide expérience en serrurerie domiciliaire, pour le changement ou l'installation d'une serrure de manière rapide et efficace.</p><a href="#contact" class="more">Demander une intervention →</a></article>
+ </div>
+</div></section>
+
+<section class="sec ch" id="choisir"><div class="wrap">
+ <div class="rv">
+  <span class="tg">Fourniture et maintenance de coffre-fort</span>
+  <h2 style="margin:.4em 0 .6em">Comment bien choisir <span>son coffre-fort ?</span></h2>
+  <p>Notre rôle ne se limite pas à la mise en place de l'équipement. Chez EPS Pinosa, nous vous accompagnons dans le choix de votre coffre-fort et nous assurons son installation selon les normes en vigueur. Pour bien choisir cet équipement, voici les éléments à connaître :</p>
+  <div class="steps" id="steps">
+   <div class="stp on"><i>01</i><div><b>Le contenu</b><span>Ce que vous souhaitez y mettre : biens, documents importants…</span></div></div>
+   <div class="stp"><i>02</i><div><b>Le système de verrouillage</b><span>Code, clé, etc.</span></div></div>
+   <div class="stp"><i>03</i><div><b>L'emplacement</b><span>Maison ou locaux professionnels.</span></div></div>
+  </div>
+  <p>Nous prenons en compte vos besoins et vos exigences pour vous proposer des solutions qui vous offriront une satisfaction totale.</p>
+ </div>
+ <figure class="rv"><img src="img/coffres.webp" alt="Coffres-forts exposés dans le showroom EPS" loading="lazy"><div class="badge"><b>Coffre sur-mesure</b>Nous vous aidons à choisir les caractéristiques du coffre que vous utiliserez dans vos locaux.</div></figure>
+</div></section>
+
+<section class="sec acc" id="accompagnement"><div class="wrap">
+ <div class="pics rv"><img src="img/atelier.webp" alt="Locaux EPS, zone d'activité de Pampelonne" loading="lazy"><img src="img/showroom.webp" alt="" loading="lazy"><img src="img/pose-serrure.webp" alt="" loading="lazy"></div>
+ <div class="rv">
+  <span class="tg">L'accompagnement EPS</span>
+  <h2 style="margin:.4em 0 .6em">Particuliers <span>et professionnels</span></h2>
+  <p>Chez EPS Pinosa, nous vous offrons notre expertise en solutions coffre-fort, <b>ouverture</b> (crochetage, par effraction, tatage, décodage etc.), <b>entretien et dépannage multimarque</b> ainsi que l'entretien et l'installation ou dépannage de vos serrures.</p>
+  <p>Nous intervenons dans tous les milieux professionnels :</p>
+  <div class="sect"><span>Banque</span><span>Concession automobile</span><span>Bijouterie, joaillerie</span><span>Commerce</span><span>Tabac</span><span>Restaurant</span><span>Pharmacie</span><span>Administration publique</span></div>
+  <a href="#contact" class="btn b-b">Découvrir nos équipements</a>
+ </div>
+</div>
+<div class="wrap fw"><div class="feat">
+ <div class="ft rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Zone d'intervention</b><span>Tarn (81) et départements limitrophes</span></div></div>
+ <div class="ft rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg><div><b>Ouverture &amp; dépannage</b><span>Serrurerie · Entretien · Maintenance</span></div></div>
+ <div class="ft rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="12" cy="12" r="4"/></svg><div><b>Solutions coffre-fort</b><span>Fourniture · Installation · Maintenance</span></div></div>
+</div></div>
+</section>
+
+<section class="sec part"><div class="wrap">
+ <span class="tg rv">Nos partenaires</span>
+ <h2 class="rv" style="margin-top:.4em">Des marques <span>reconnues</span></h2>
+ <p class="rv">Notre équipe de techniciens spécialisés vous aidera à faire le meilleur choix parmi notre sélection de coffres-forts de marques reconnues.</p>
+ <div class="logos rv"><div><img src="img/chubbsafes.webp" alt="Chubbsafes" loading="lazy"></div><div><img src="img/ferrimax.webp" alt="Ferrimax" loading="lazy"></div><div class="ac"><img src="img/atout-cles.webp" alt="Atout Clés et Clé Mobil" loading="lazy"></div></div>
+</div></section>
+
+<section class="cta"><div class="bg"></div><div class="wrap">
+ <div><h2>Un projet d'installation de coffre-fort sur mesure ou de remplacement de vos serrures ?</h2><p>Contactez-nous dès maintenant pour découvrir nos solutions.</p></div>
+ <a href="#contact" class="btn b-a">Nous contacter</a>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv"><span class="tg">Contact</span><h2 style="margin:.4em 0 .5em">Parlons de <span>votre sécurité</span></h2>
+  <p>EPS Pinosa est à votre service dans le Tarn, vers Carmaux et les départements limitrophes.</p>
+  <div class="cl">
+   <a href="tel:+33784972465"><small>Mobile</small><b>07 84 97 24 65</b></a>
+   <a href="tel:+33610105584"><small>Mobile</small><b>06 10 10 55 84</b></a>
+   <a href="tel:+33563806845"><small>Bureau</small><b>05 63 80 68 45</b></a>
+   <a class="w" href="mailto:contact@ep-serrurerie.fr"><small>Courriel</small><b>contact@ep-serrurerie.fr</b></a>
+   <div class="w"><small>Showroom</small><b>Zone d'Activité, 140 rue du Camp Grand, 81190 Pampelonne</b></div>
+  </div>
+  <div class="zone"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg><div><b>Tarn et Aveyron</b><span>Albi, Carmaux et départements limitrophes</span></div></div>
+ </div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous vous recontactons rapidement'">
+  <h3>Demande d'informations</h3>
+  <div class="who"><label><input type="radio" name="w" checked><span>Particulier</span></label><label><input type="radio" name="w"><span>Professionnel</span></label></div>
+  <label>Nom<input required></label>
+  <label>Téléphone<input type="tel" required></label>
+  <label>Courriel<input type="email"></label>
+  <label>Commune<input></label>
+  <label class="f">Votre besoin<select><option>Coffre-fort : fourniture et installation</option><option>Coffre-fort : ouverture ou maintenance</option><option>Serrure : dépannage</option><option>Serrure : remplacement ou installation</option><option>Autre</option></select></label>
+  <label class="f">Message<textarea rows="3"></textarea></label>
+  <button class="btn b-b" type="submit">Envoyer</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <svg role="img" aria-label="EPS" xmlns="http://www.w3.org/2000/svg" viewBox="60 140 2480 960"><g fill="currentColor"><path d="M2494.5,580.6c-56.4-56.6-113.4-112.5-169.2-169.7c-19.2-19.7-40.9-28-67.9-28c-180.2,0.2-561.8,0.2-742,0.2c0,0,0,0,0,0.1h-145.9c-40.6,0-72.4,9.6-95.4,28.9c-23,19.3-34.5,46.9-34.5,82.9v66.7c0,35.6,8.9,61,26.7,76.2c17.8,15.2,41.3,25,70.6,29.2l94.2,13.3c5.4,0.4,9.5,2.3,12.2,5.7c2.7,3.4,4.1,8.7,4.1,15.9c0,5.1-1.4,9.4-4.1,13c-2.7,3.6-6.8,5.4-12.2,5.4h-168.9c-8,0-13.7,1.8-17.3,5.4c-3.6,3.6-5.3,9.4-5.3,17.5v74.3c0,8,1.8,13.9,5.3,17.5c3.6,3.6,9.3,5.4,17.3,5.4h198.4c40.2,0,71.9-9.6,95.1-28.9c23.2-19.3,34.9-46.9,34.9-82.9v-66.7c0-35.6-9-61-27-76.2c-18-15.2-41.7-25-71-29.2l-93.6-12.7c-5.4-0.4-9.6-2.5-12.6-6.4c-2.9-3.8-4.4-8.5-4.4-14c0-5.5,1.5-10.1,4.4-13.7c2.9-3.6,7.1-5.4,12.6-5.4h138c0,0.1,0,0.2,0,0.2c163.2,0,527.9,0.1,691.2-0.3c14.5,0,24.9,3.7,35.2,14.3c36.4,37.6,73.8,74.1,109.6,109.7c-33.9,33.9-67.2,67.2-102.4,102.5c-14.8-15-31.1-30.5-46.1-47.2c-54.2-60.4-85.6-61.6-141.4,0.8c-14.5,16.2-30.7,31-49.2,49.6c-23.3-24.4-45.3-48.1-68.1-71c-33.6-33.8-65.1-33.4-99,0.4c-35.6,35.4-71.2,70.8-106.4,106.5c-28.1,28.5-29.7,65.3-4.4,90c24.7,24.2,60.8,22.5,88.7-4.7c23.3-22.7,46.2-45.7,69.3-68.6c0.4-0.4,1.2-0.5,5-2.1c21.7,22,44.2,45.2,67.1,68c33.3,33.2,65.6,33,99.3-0.3c21.6-21.4,43-42.9,64.6-64.4c0.9-0.9,2.4-1.4,6.4-3.6c22,22.3,44.5,45.5,67.3,68.3c32.9,32.8,70.5,32.5,103.6-0.5c55.5-55.4,111-110.9,166.5-166.5C2527.9,651.4,2528.3,614.4,2494.5,580.6z"/><path d="M704.4,505.1c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-74.9c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4h-297c-8.1,0-14,1.8-17.6,5.4c-3.6,3.6-5.4,9.5-5.4,17.6v414.7c0,8.1,1.8,14,5.4,17.6c3.6,3.6,9.5,5.4,17.6,5.4h297c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-74.9c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4H527.7v-55h124.8c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6v-68.5c0-8.1-1.8-14-5.4-17.6c-3.6-3.6-9.5-5.4-17.6-5.4H527.7v-49.3H704.4z"/><path d="M814.1,389.6c-3.6,3.6-5.4,9.5-5.4,17.6v414.7c0,8.1,1.8,14,5.4,17.6c3.6,3.6,9.5,5.4,17.6,5.4h99.2c8.1,0,14-1.8,17.6-5.4c3.6-3.6,5.4-9.5,5.4-17.6V715.7h73.6c58,0,97.7-11.5,119-34.6c21.3-23,32-53.1,32-90.2V509c0-37.1-10.7-67.2-32-90.2c-21.3-23-61-34.6-119-34.6H831.7C823.6,384.2,817.7,386,814.1,389.6z M952.7,503.9h57.6c12.4,0,20.5,3.2,24.3,9.6c3.8,6.4,5.8,13.7,5.8,21.8v33.9c0,8.1-1.9,15.4-5.8,21.8s-12,9.6-24.3,9.6h-57.6V503.9z"/><path d="M917,980.2c14.4-23.3,22.6-49.7,31.4-77c1.7-5.2-2.2-10.5-7.7-10.5H822.8c-3.4,0-6.4,2.1-7.6,5.2c-16.9,43.6-36.9,70.5-95.6,70.5c-110.7,0-237.3-3.2-348.1-5.1c-45.9-0.8-79.9-24.6-99-65.2c-41.2-87.8-66-180.2-68.2-277.5c-0.1-3.1-0.1-6.2-0.1-9.3c0-3.1,0.1-6.2,0.1-9.3c2.2-97.3,27-189.7,68.2-277.5c19.1-40.6,53.1-64.4,99-65.2c110.7-1.8,237.3-5.1,348.1-5.1c58.8,0,78.8,26.9,95.6,70.5c1.2,3.1,4.2,5.2,7.6,5.2h117.9c5.5,0,9.4-5.3,7.7-10.5c-8.8-27.3-17-53.8-31.4-77c-43.7-70.6-112.5-104-194.6-105.4c-107.2-1.9-230.4,0.4-337.7,2.9c-108.1,2.5-185.1,53.6-228.2,154.2c-43.8,102-69.7,207.3-70.2,317.2h0c0.6,109.9,26.5,215.2,70.2,317.2c43.2,100.6,120.2,151.7,228.2,154.2c107.2,2.5,230.4,4.8,337.7,2.9C804.6,1084.1,873.3,1050.8,917,980.2z"/></g></svg>
+ <nav><a href="#services">Services</a><a href="#coffre-fort">Coffre-fort</a><a href="#accompagnement">L'accompagnement EPS</a><a href="#contact">Contact</a></nav>
+ <span>© 2026 Établissement Pinosa Serrurerie · Pampelonne</span>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33784972465" class="btn b-o">Appeler</a><a href="#contact" class="btn b-b">Contact</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#74B7E7" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const tk=document.getElementById('ticks');let s='';
+for(let i=0;i<100;i++){const a=i*3.6*Math.PI/180,l=i%10===0?22:i%5===0?14:8,r1=170,r2=r1-l,x1=200+r1*Math.sin(a),y1=200-r1*Math.cos(a),x2=200+r2*Math.sin(a),y2=200-r2*Math.cos(a);s+=`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${i%10===0?'#74B7E7':'#6b727b'}" stroke-width="${i%10===0?2.5:1.2}"/>`;if(i%10===0){const xr=200+132*Math.sin(a),yr=200-132*Math.cos(a)+5;s+=`<text x="${xr.toFixed(1)}" y="${yr.toFixed(1)}" fill="#c9ced4" font-family="Chakra Petch" font-size="14" text-anchor="middle">${i}</text>`}}
+tk.innerHTML=s;
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring'),rot=document.getElementById('rot');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>40);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h);rot.style.transform=`rotate(${y*.25}deg)`},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const st=document.querySelectorAll('#steps .stp');let si=0;
+const go=i=>{si=i;st.forEach((x,j)=>x.classList.toggle('on',i===j))};
+st.forEach((x,i)=>x.onclick=()=>go(i));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>go((si+1)%3),3500);
+</script>
+</body>
+</html>
