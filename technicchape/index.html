@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technic-Chape | Le pro de la chape liquide, Trèbes, Carcassonne, Toulouse</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#006600;--g2:#0a8a0a;--gd:#0b2a0b;--ink:#151715;--c:#ECEAE5;--c2:#DAD7D0;--mut:#5f625e;--las:#39d353}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17.5px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:Sora,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,3.8vw,3.1rem)}
+h2 em,h1 em{font-style:normal;color:var(--g2)}
+.wrap{width:min(1220px,92vw);margin:auto}
+.k{font-family:Sora;font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:.8em}
+.k:before{content:"";width:34px;height:2px;background:var(--las);box-shadow:0 0 8px var(--las)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.6em;border-radius:100px;font-family:Sora;font-weight:600;font-size:.92rem;text-decoration:none;transition:.3s;border:1.5px solid transparent;cursor:pointer}
+.btn svg{width:17px;height:17px}
+.b-g{background:var(--g);color:#fff}.b-g:hover{background:var(--g2);transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(0,102,0,.6)}
+.b-w{border-color:rgba(255,255,255,.55);color:#fff}.b-w:hover{background:#fff;color:var(--ink)}
+.ribbon{background:var(--gd);color:#dfe9df;text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60}
+.ribbon b{color:#fff}
+header{position:fixed;left:0;right:0;top:37px;z-index:50;transition:.35s}
+header.s{top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--c2)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:92px;transition:.35s}
+header.s .hd{height:72px}
+.logo{position:relative;height:46px;display:block}
+.logo img{height:46px;width:auto;transition:.35s}
+.logo .lc{position:absolute;inset:0;opacity:0}
+header.s .logo .lw{opacity:0}header.s .logo .lc{opacity:1}
+nav.mn{display:flex;gap:2rem;align-items:center}
+nav.mn a{color:#fff;text-decoration:none;font-weight:500;font-size:.98rem;transition:.25s}
+header.s nav.mn a:not(.btn){color:var(--ink)}
+nav.mn a:not(.btn):hover{color:var(--las)}
+header.s nav.mn a:not(.btn):hover{color:var(--g)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--g);cursor:pointer;position:relative;z-index:2}
+.burger span{position:absolute;left:14px;right:14px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:18px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:28px}
+.open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:23px;transform:rotate(-45deg)}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:180px 0 90px;background:#2a2c2a}
+.hero .bg{position:absolute;inset:0;background:url(img/hall.webp) center 60%/cover;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.15) translateY(-1.5%)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,20,11,.55) 0%,rgba(11,20,11,.15) 35%,rgba(11,20,11,.55) 65%,rgba(11,20,11,.92) 100%)}
+.laser{position:absolute;left:0;right:0;top:63%;height:2px;z-index:2;background:linear-gradient(90deg,transparent,var(--las) 15%,var(--las) 85%,transparent);box-shadow:0 0 14px 2px rgba(57,211,83,.8);transform-origin:left;animation:sweep 3.2s cubic-bezier(.6,0,.2,1) .4s both}
+@keyframes sweep{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:.85}}
+.laser i{position:absolute;right:6vw;top:-30px;font-family:Sora;font-style:normal;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--las);text-shadow:0 0 8px rgba(57,211,83,.6)}
+.hero .wrap{position:relative;z-index:3;display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:end}
+.hero .k{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero h1{font-size:clamp(2.6rem,6vw,5.2rem);margin:.35em 0 .35em;font-weight:800}
+.hero h1 em{color:var(--las)}
+.hero p{font-size:1.15rem;color:#e3e6e3;max-width:600px;margin:0 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.hcard{background:rgba(255,255,255,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:1.6rem}
+.hcard b{font-family:Sora;font-size:1.05rem;display:block;margin-bottom:.8rem}
+.hcard ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.hcard li{display:flex;gap:.7rem;align-items:center;font-size:.98rem}
+.hcard li:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--las);box-shadow:0 0 8px var(--las);flex:none}
+/* pourquoi */
+.sec{padding:clamp(80px,10vw,130px) 0;position:relative}
+.why{background:var(--c)}
+.why .top{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
+.why .top p{color:var(--mut);margin:0;font-size:1.08rem}
+.wcards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.wc{background:#fff;border-radius:24px;padding:2.2rem 2rem;position:relative;overflow:hidden;transition:.4s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(0,40,0,.35)}
+.wc .ic{width:58px;height:58px;border-radius:18px;background:var(--g);display:grid;place-items:center;margin-bottom:1.5rem}
+.wc .ic svg{width:28px;height:28px;stroke:#fff}
+.wc h3{font-size:1.25rem;margin-bottom:.6rem}
+.wc p{margin:0;color:var(--mut)}
+.wc p b{color:var(--ink)}
+.wc:after{content:"";position:absolute;left:2rem;right:2rem;bottom:0;height:3px;background:var(--las);box-shadow:0 0 10px var(--las);transform:scaleX(0);transform-origin:left;transition:.5s}
+.wc:hover:after{transform:none}
+/* services sticky */
+.svc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:5rem}
+.sv-media{position:sticky;top:110px;height:calc(100vh - 160px);max-height:640px;border-radius:28px;overflow:hidden;background:var(--c)}
+.sv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s,transform 1.2s}
+.sv-media img.on{opacity:1;transform:none}
+.sv-media .lab{position:absolute;left:1.2rem;bottom:1.2rem;background:#fff;border-radius:100px;padding:.55em 1.1em;font-family:Sora;font-weight:600;font-size:.85rem;display:flex;gap:.6em;align-items:center;z-index:2}
+.sv-media .lab:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g2)}
+.sv-list h2{margin:.4em 0 2.5rem}
+.sv{padding:2.2rem 0 2.4rem;border-top:1px solid var(--c2);min-height:34vh;transition:.4s;opacity:.5}
+.sv.on{opacity:1}
+.sv .n{font-family:Sora;font-weight:300;font-size:.95rem;color:var(--g)}
+.sv h3{font-size:1.7rem;margin:.3rem 0 .8rem}
+.sv p{color:var(--mut);margin:0 0 1rem}
+.sv img{display:none;border-radius:18px;aspect-ratio:4/3;object-fit:cover;margin-bottom:1rem}
+.sv a{font-family:Sora;font-weight:600;font-size:.9rem;color:var(--g);text-decoration:none}
+/* plancher chauffant */
+.pc{background:var(--ink);color:#fff;overflow:hidden}
+.pc .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:4.5rem;align-items:center}
+.pc .k{color:var(--las)}
+.pc h2 em{color:var(--las)}
+.pc p{color:#c3c7c3}
+.cmp{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;user-select:none;cursor:ew-resize;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .top{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .hdl{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--las);box-shadow:0 0 12px var(--las);transform:translateX(-1px)}
+.cmp .hdl:after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:var(--las);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(57,211,83,.25)}
+.cmp .t{position:absolute;top:1rem;font-family:Sora;font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.55);padding:.45em .9em;border-radius:100px;z-index:2}
+.cmp .t.l{left:1rem}.cmp .t.r{right:1rem}
+.pc .two{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2rem;padding-top:2rem;border-top:1px solid #2c302c}
+.pc .two h3{font-size:1.1rem;margin-bottom:.5rem}
+.pc .two p{font-size:.97rem;margin:0}
+/* exterieurs */
+.ext .head{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.ext .head p{color:var(--mut);margin:0;font-size:1.08rem}
+.ext .head p b{color:var(--ink)}
+.eg{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:260px 260px;gap:1.2rem}
+.eg figure{margin:0;border-radius:24px;overflow:hidden;position:relative}
+.eg figure:first-child{grid-row:1/3}
+.eg img{width:100%;height:100%;object-fit:cover;transition:1s}
+.eg figure:hover img{transform:scale(1.05)}
+.eg figcaption{position:absolute;left:1rem;bottom:1rem;background:#fff;border-radius:100px;padding:.5em 1em;font-family:Sora;font-weight:600;font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.chips span{border:1.5px solid var(--c2);border-radius:100px;padding:.45em 1.1em;font-weight:500}
+/* realisations marquee */
+.real{background:var(--c);overflow:hidden}
+.real .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.8rem;flex-wrap:wrap}
+.track{display:flex;gap:1.2rem;width:max-content;animation:mq 50s linear infinite}
+.real:hover .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.track figure{margin:0;width:340px;flex:none}
+.track img{width:340px;height:255px;object-fit:cover;border-radius:20px}
+.track figcaption{font-family:Sora;font-weight:600;font-size:.9rem;margin-top:.7rem;display:flex;gap:.6em;align-items:center}
+.track figcaption:before{content:"";width:18px;height:2px;background:var(--g2)}
+/* zone */
+.zone .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.zone p{color:var(--mut)}
+.depts{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0}
+.depts span{background:var(--g);color:#fff;border-radius:100px;padding:.4em 1em;font-weight:500;font-size:.95rem}
+.radar{position:relative;aspect-ratio:1;max-width:520px;margin:auto;width:100%}
+.radar svg{width:100%;height:100%;overflow:visible}
+.radar .ring{fill:none;stroke:var(--c2);stroke-dasharray:4 6}
+.radar .r150{stroke:var(--g2);stroke-dasharray:none;stroke-width:1.5}
+.radar .sweep{transform-origin:260px 260px;animation:rot 6s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.radar text{font-family:Karla;font-size:13px;fill:var(--ink);font-weight:700}
+.radar .home text{font-family:Sora;font-size:14px;fill:#fff}
+@media (prefers-reduced-motion:reduce){.radar .sweep{animation:none}}
+/* contact */
+.ct{background:linear-gradient(180deg,#fff 0,#fff 30%,var(--c) 30%)}
+.ctbox{background:var(--gd);color:#fff;border-radius:34px;padding:clamp(2rem,5vw,4rem);display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;position:relative;overflow:hidden}
+.ctbox:before{content:"";position:absolute;left:0;right:0;top:58%;height:2px;background:linear-gradient(90deg,transparent,var(--las),transparent);opacity:.35}
+.ctbox>*{position:relative}
+.ctbox .k{color:var(--las)}
+.ctbox h2{margin:.4em 0 .6em}.ctbox h2 em{color:var(--las)}
+.ctbox p{color:#c9d6c9}
+.cl{display:grid;gap:.8rem;margin-top:2rem}
+.cl a,.cl div{display:flex;gap:1rem;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:1rem 1.2rem;transition:.3s}
+.cl a:hover{background:rgba(255,255,255,.12)}
+.cl i{width:42px;height:42px;border-radius:12px;background:var(--g);display:grid;place-items:center;flex:none}
+.cl i svg{width:20px;height:20px;stroke:#fff}
+.cl small{display:block;color:#9fb29f;font-size:.8rem}
+.cl b{font-weight:700}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form h3{grid-column:1/-1;font-size:1.45rem}
+label{display:grid;gap:.35em;font-weight:700;font-size:.85rem}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-weight:400;padding:.85em 1em;border:1.5px solid var(--c2);border-radius:12px;background:#fafaf8;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g2);background:#fff}
+.types{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.5rem}
+.types label{display:block}
+.types input{display:none}
+.types span{display:block;border:1.5px solid var(--c2);border-radius:100px;padding:.5em 1em;cursor:pointer;font-weight:500;font-size:.88rem;transition:.2s}
+.types input:checked+span{background:var(--g);border-color:var(--g);color:#fff}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:var(--c);padding:2rem 0 5.5rem;color:var(--mut);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;border-top:1px solid var(--c2);padding-top:2rem}
+footer img{height:40px;width:auto}
+footer nav{display:flex;gap:1.5rem;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--g)}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:#fff;border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:var(--g)}
+.rv{opacity:0;transform:translateY(30px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:var(--gd);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a,header.s nav.mn a:not(.btn){font-size:1.4rem;color:#fff}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .hero .wrap,.why .top,.pc .wrap,.ext .head,.zone .wrap,.ctbox{grid-template-columns:1fr;gap:2.5rem}
+ .svc .wrap{grid-template-columns:1fr;gap:0}
+ .sv-media{display:none}
+ .sv{opacity:1;min-height:0}.sv img{display:block}
+ .wcards{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+ body{font-size:16.5px}
+ header{top:52px}
+ .ribbon{font-size:.78rem}
+ .logo,.logo img{height:36px}
+ .hero{padding-top:200px}
+ .hero h1{font-size:2.5rem}
+ .laser{top:44%}
+ .hero:before{background:linear-gradient(180deg,rgba(11,20,11,.7),rgba(11,20,11,.6) 40%,rgba(11,20,11,.92))}
+ .cl b{font-size:.92rem;word-break:break-all}
+ .wcards{grid-template-columns:1fr}
+ .eg{grid-template-columns:1fr;grid-template-rows:260px 200px 200px}
+ .eg figure:first-child{grid-row:auto}
+ .pc .two{grid-template-columns:1fr}
+ .track figure,.track img{width:260px}.track img{height:195px}
+ form{grid-template-columns:1fr;padding:1.4rem}
+ .ctbox{border-radius:24px;padding:1.6rem}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;padding:.6rem;gap:.6rem;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .mbar a{flex:1;justify-content:center;padding:.9em}
+ .mbar .b-o{border-color:var(--g);color:var(--g)}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour Technic-Chape</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo"><img class="lw" src="img/logo-blanc.png" alt="Technic-Chape, le pro de la chape liquide"><img class="lc" src="img/logo.png" alt=""></a>
+ <nav class="mn" id="mn">
+  <a href="#pourquoi">Pourquoi nous</a><a href="#chapes">Nos chapes</a><a href="#plancher">Plancher chauffant</a><a href="#realisations">Réalisations</a><a href="#zone">Zone</a>
+  <a href="#contact" class="btn b-g">Devis gratuit</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg"></div>
+ <div class="laser"><i>Planéité parfaite</i></div>
+ <div class="wrap">
+  <div>
+   <span class="k">Expert en chape ciment à Toulouse</span>
+   <h1>Le pro de la <em>chape liquide</em></h1>
+   <p>Forts de notre expertise et de notre engagement envers l'excellence, nous sommes fiers de vous offrir une gamme complète de services répondant à vos exigences les plus élevées.</p>
+   <div class="ctas"><a href="#contact" class="btn b-g">Contactez-nous <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="tel:+33468775116" class="btn b-w">04 68 77 51 16</a></div>
+  </div>
+  <div class="hcard rv">
+   <b>Nos chapes</b>
+   <ul><li>Chape liquide anhydrite</li><li>Chape ciment</li><li>Chape de ravoirage</li><li>Plancher chauffant</li><li>Terrasses, allées, piscines</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec why" id="pourquoi"><div class="wrap">
+ <div class="top rv"><div><span class="k">Pourquoi nous choisir ?</span><h2 style="margin-top:.4em">Un travail soigné, <em>un rendu impeccable</em></h2></div>
+ <p>Nous nous distinguons par la qualité de nos prestations. Notre devise, c'est de réaliser un travail soigné et un rendu impeccable grâce à une technicité efficace qui a fait ses preuves.</p></div>
+ <div class="wcards">
+  <div class="wc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div><h3>Premier sur le Carcassonnais</h3><p><b>TECHNIC-CHAPE</b> est le premier applicateur de chape liquide sur le réseau Carcassonnais. Nous nous déplaçons sur un rayon de <b>150 km</b> afin de vous faire profiter de la qualité de notre service.</p></div>
+  <div class="wc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 20h18M5 20V10l7-5 7 5v10"/><path d="M9 20v-5h6v5"/></svg></div><h3>Aussi vos extérieurs</h3><p><b>TECHNIC-CHAPE</b> c'est aussi vos <b>terrasses</b>, vos <b>allées</b> et vos <b>contours de piscines</b>, grâce à la diversification de notre entreprise avec de nouvelles techniques.</p></div>
+  <div class="wc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Applicateur agréé</h3><p><b>TECHNIC-CHAPE</b> fait partie d'un réseau d'applicateur agréé <b>Lafarge</b> et <b>Cemex</b> pour être toujours plus proche d'une qualité optimale.</p></div>
+ </div>
+</div></section>
+
+<section class="sec svc" id="chapes"><div class="wrap">
+ <div class="sv-media" id="svm">
+  <img src="img/coulage.webp" class="on" alt="Coulage d'une chape liquide anhydrite">
+  <img src="img/hall.webp" alt="Chape ciment fraîchement coulée dans un grand plateau" loading="lazy">
+  <img src="img/ravoirage.webp" alt="Préparation d'une chape de ravoirage au laser" loading="lazy">
+  <img src="img/tubes.webp" alt="Plancher chauffant avant coulage" loading="lazy">
+  <span class="lab" id="svl">Chape liquide anhydrite</span>
+ </div>
+ <div class="sv-list">
+  <span class="k rv">Nos services</span>
+  <h2 class="rv">Quatre savoir-faire, <em>un sol parfait</em></h2>
+  <div class="sv" data-i="0"><span class="n">01</span><h3>Chape liquide anhydrite</h3><img src="img/coulage.webp" alt="" loading="lazy"><p>Notre chape liquide anhydrite est conçue pour répondre à vos besoins spécifiques, offrant une surface lisse et uniforme pour tous vos projets.</p><a href="#contact">Demander un devis →</a></div>
+  <div class="sv" data-i="1"><span class="n">02</span><h3>Chape ciment</h3><img src="img/hall.webp" alt="" loading="lazy"><p>La chape en ciment, couche de mortier résistante, offre une base solide et lisse pour les revêtements de sol, jouant un rôle crucial dans la finition et la pérennité des surfaces intérieures.</p><a href="#contact">Demander un devis →</a></div>
+  <div class="sv" data-i="2"><span class="n">03</span><h3>Chape de ravoirage</h3><img src="img/ravoirage.webp" alt="" loading="lazy"><p>La chape de ravoirage sert à aplanir et à préparer les sols avant la pose de revêtements, garantissant une surface uniforme et solide. Elle est essentielle pour assurer la durabilité et l'esthétique des sols.</p><a href="#contact">Demander un devis →</a></div>
+  <div class="sv" data-i="3"><span class="n">04</span><h3>Plancher chauffant</h3><img src="img/tubes.webp" alt="" loading="lazy"><p>Le plancher chauffant offre une diffusion homogène de la chaleur pour un confort optimal, tout en se fondant discrètement dans le décor grâce à son absence d'équipements visibles.</p><a href="#plancher">En savoir plus →</a></div>
+ </div>
+</div></section>
+
+<section class="sec pc" id="plancher"><div class="wrap">
+ <div class="cmp rv" id="cmp" aria-label="Avant et après coulage">
+  <img src="img/tubes.webp" alt="Réseau de plancher chauffant avant coulage" loading="lazy">
+  <img class="top" src="img/bois.webp" alt="Chape liquide coulée et nivelée" loading="lazy">
+  <span class="t l">Avant</span><span class="t r">Après</span>
+  <div class="hdl"></div>
+ </div>
+ <div class="rv">
+  <span class="k">Notre spécialité</span>
+  <h2 style="margin:.4em 0 .6em">Réalisation des chapes liquides sur <em>plancher chauffant</em></h2>
+  <p>Cette technique consiste à couler une chape auto-nivelante spécialement conçue pour s'adapter aux exigences du chauffage au sol. Que ce soit pour une installation neuve ou une rénovation, nous travaillons en étroite collaboration avec vous pour comprendre vos besoins et vous fournir un sol parfaitement adapté à votre système de chauffage.</p>
+  <div class="two">
+   <div><h3>Prêt à carreler</h3><p>Lors de la préparation de votre sol, nous assurons une planéité parfaite, un nivellement précis et une adhérence optimale du revêtement.</p></div>
+   <div><h3>Durable et stable</h3><p>Une connaissance approfondie des matériaux, garantissant ainsi la durabilité et la stabilité de votre sol carrelé.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec ext"><div class="wrap">
+ <div class="head rv"><div><span class="k">Extérieurs</span><h2 style="margin-top:.4em">Terrasses, allées <em>et contours de piscines</em></h2></div>
+  <div><p><b>TECHNIC-CHAPE</b> c'est aussi vos terrasses, vos allées et vos contours de piscines, grâce à la diversification de notre entreprise avec de nouvelles techniques.</p><div class="chips"><span>Béton désactivé</span><span>Rénovation de sol</span><span>Isolation de sol</span><span>Ragréage</span></div></div></div>
+ <div class="eg">
+  <figure class="rv"><img src="img/allee-village.webp" alt="Allée en béton désactivé avec vue sur le village" loading="lazy"><figcaption>Allée en béton désactivé</figcaption></figure>
+  <figure class="rv"><img src="img/terrasse.webp" alt="Terrasse avec vue sur la campagne audoise" loading="lazy"><figcaption>Terrasse</figcaption></figure>
+  <figure class="rv"><img src="img/allee.webp" alt="Accès de maison en béton désactivé" loading="lazy"><figcaption>Accès et parking</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec real" id="realisations">
+ <div class="wrap head rv"><div><span class="k">Réalisations</span><h2 style="margin-top:.4em">Quelques-unes de <em>nos réalisations</em></h2></div><a href="#contact" class="btn b-g">Parlons de votre projet</a></div>
+ <div class="track" id="trk">
+  <figure><img src="img/coulage.webp" alt="" loading="lazy"><figcaption>Chape liquide anhydrite</figcaption></figure>
+  <figure><img src="img/plancher.webp" alt="" loading="lazy"><figcaption>Coulage sur plancher chauffant</figcaption></figure>
+  <figure><img src="img/hall.webp" alt="" loading="lazy"><figcaption>Chape ciment</figcaption></figure>
+  <figure><img src="img/laser.webp" alt="" loading="lazy"><figcaption>Réglage au laser</figcaption></figure>
+  <figure><img src="img/anhydrite.webp" alt="" loading="lazy"><figcaption>Chape liquide anhydrite</figcaption></figure>
+  <figure><img src="img/regle.webp" alt="" loading="lazy" style="object-position:center 70%"><figcaption>Débullage à la barre</figcaption></figure>
+  <figure><img src="img/bois.webp" alt="" loading="lazy"><figcaption>Chape liquide anhydrite</figcaption></figure>
+  <figure><img src="img/ravoirage.webp" alt="" loading="lazy"><figcaption>Chape de ravoirage</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec zone" id="zone"><div class="wrap">
+ <div class="rv"><span class="k">Notre zone d'intervention</span><h2 style="margin:.4em 0 .5em">Un rayon de <em>150 km</em> autour de Trèbes</h2>
+  <p>Nous intervenons dans les départements de l'Aude, de la Haute-Garonne, du Tarn-et-Garonne, du Tarn et de l'Hérault. Où que vous soyez dans la région, nous sommes là pour répondre à vos besoins en matière de chapes et de revêtements de sol.</p>
+  <div class="depts"><span>Aude</span><span>Haute-Garonne</span><span>Tarn-et-Garonne</span><span>Tarn</span><span>Hérault</span></div>
+  <a href="#contact" class="btn b-g">Vérifier mon secteur</a>
+ </div>
+ <div class="radar rv">
+  <svg viewBox="0 0 520 520" role="img" aria-label="Carte schématique de la zone d'intervention">
+   <defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#39d353" stop-opacity="0"/><stop offset="1" stop-color="#39d353" stop-opacity=".35"/></linearGradient></defs>
+   <circle class="ring" cx="260" cy="260" r="80"/><circle class="ring" cx="260" cy="260" r="160"/><circle class="ring r150" cx="260" cy="260" r="240"/>
+   <g class="sweep"><path d="M260 260 L500 260 A240 240 0 0 0 429.7 90.3 Z" fill="url(#sw)"/></g>
+   <text x="268" y="14" style="fill:#0a8a0a;font-size:12px">150 km</text>
+   <g fill="#006600">
+    <circle cx="212" cy="272" r="6"/><text x="204" y="300" text-anchor="end">Carcassonne</text>
+    <circle cx="188" cy="244" r="6"/><text x="120" y="236">Castelnaudary</text>
+    <circle cx="124" cy="180" r="6"/><text x="70" y="170">Toulouse</text>
+    <circle cx="116" cy="108" r="6"/><text x="60" y="98">Montauban</text>
+    <circle cx="236" cy="108" r="6"/><text x="248" y="104">Albi</text>
+    <circle cx="388" cy="244" r="6"/><text x="400" y="240">Béziers</text>
+    <circle cx="348" cy="268" r="6"/><text x="356" y="292">Narbonne</text>
+   </g>
+   <g class="home"><circle cx="260" cy="260" r="34" fill="#006600"/><circle cx="260" cy="260" r="44" fill="none" stroke="#006600" stroke-opacity=".3" stroke-width="6"/><text x="260" y="265" text-anchor="middle">Trèbes</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contact" style="padding-top:0"><div class="wrap">
+ <div class="ctbox rv">
+  <div><span class="k">Contact</span><h2>Un projet de chape ? <em style="white-space:nowrap">Parlons-en.</em></h2>
+   <p>Chez TECHNIC-CHAPE, nous sommes spécialisés dans la réalisation de chapes liquides sur plancher chauffant. Notre expertise dans ce domaine nous permet de vous offrir des solutions sur mesure pour un confort thermique optimal dans votre espace de vie.</p>
+   <div class="cl">
+    <a href="tel:+33468775116"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Téléphone</small><b>04 68 77 51 16</b></span></a>
+    <a href="mailto:ferchal-ravalement@orange.fr"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span><small>Courriel</small><b>ferchal-ravalement@orange.fr</b></span></a>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Adresse</small><b>Z.A. de Sautès, rue de l'artisanat, 11800 Trèbes</b></span></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous revenons vers vous rapidement'">
+   <h3>Demande de devis</h3>
+   <div class="types">
+    <label><input type="radio" name="t" checked><span>Chape liquide</span></label>
+    <label><input type="radio" name="t"><span>Chape ciment</span></label>
+    <label><input type="radio" name="t"><span>Ravoirage</span></label>
+    <label><input type="radio" name="t"><span>Plancher chauffant</span></label>
+    <label><input type="radio" name="t"><span>Extérieur</span></label>
+   </div>
+   <label>Nom<input required></label>
+   <label>Téléphone<input type="tel" required></label>
+   <label>Courriel<input type="email"></label>
+   <label>Commune du chantier<input></label>
+   <label class="f">Surface approximative et précisions<textarea rows="3"></textarea></label>
+   <button class="btn b-g" type="submit">Envoyer ma demande</button>
+  </form>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <img src="img/logo.png" alt="Technic-Chape">
+ <nav><a href="#chapes">Nos chapes</a><a href="#plancher">Plancher chauffant</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
+ <span>© 2026 Technic-Chape · Trèbes (11)</span>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33468775116" class="btn b-o">Appeler</a><a href="#contact" class="btn b-g">Devis</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="#e5e5e5" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#006600" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>40);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const mi=document.querySelectorAll('#svm img'),ml=document.getElementById('svl'),svs=document.querySelectorAll('.sv');
+const so=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){const i=+x.target.dataset.i;svs.forEach(s=>s.classList.toggle('on',s===x.target));mi.forEach((m,j)=>m.classList.toggle('on',i===j));ml.textContent=x.target.querySelector('h3').textContent}}),{rootMargin:'-45% 0px -45% 0px'});
+svs.forEach(s=>so.observe(s));svs[0].classList.add('on');
+const trk=document.getElementById('trk');trk.innerHTML+=trk.innerHTML;trk.querySelectorAll('figure').forEach((f,i)=>{if(i>7)f.setAttribute('aria-hidden','true')});
+const cmp=document.getElementById('cmp');let drag=false;
+const mv=e=>{const r=cmp.getBoundingClientRect(),cx=(e.touches?e.touches[0].clientX:e.clientX);cmp.style.setProperty('--x',Math.max(0,Math.min(100,(cx-r.left)/r.width*100))+'%')};
+cmp.addEventListener('pointerdown',e=>{drag=true;mv(e)});addEventListener('pointerup',()=>drag=false);cmp.addEventListener('pointermove',e=>{if(drag||e.pointerType==='mouse')mv(e)});
+</script>
+</body>
+</html>
