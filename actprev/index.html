@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actprev Formation | Prévention et sécurité au travail à Carcassonne</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--or:#D9832B;--or2:#F2A65A;--ink:#211C19;--char:#2D2824;--cream:#FBF6EF;--sand:#F2E7DA;--mut:#6E655E;--r:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:800}
+h3{font-size:1.35rem;font-weight:700}
+section{position:relative}
+.wrap{width:min(1220px,92vw);margin:auto}
+.kick{display:inline-flex;align-items:center;gap:.6em;font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}
+.kick:before{content:"";width:28px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.6em;border-radius:999px;font-weight:700;text-decoration:none;transition:.3s;border:2px solid transparent;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-or{background:var(--or);color:#fff}.btn-or:hover{background:#c06f1c;transform:translateY(-2px);box-shadow:0 12px 28px -10px rgba(217,131,43,.7)}
+.btn-gh{border-color:rgba(255,255,255,.55);color:#fff}.btn-gh:hover{background:#fff;color:var(--ink)}
+.btn svg{width:18px;height:18px}
+/* ruban */
+.ribbon{background:var(--ink);color:#f6e9da;text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60}
+.ribbon b{color:var(--or2)}
+/* header */
+header{position:fixed;top:36px;left:0;right:0;z-index:50;transition:.35s}
+header.s{top:0;background:rgba(33,28,25,.92);backdrop-filter:blur(12px);box-shadow:0 10px 30px -18px #000}
+.hd{display:flex;align-items:center;justify-content:space-between;height:84px;transition:.35s}
+header.s .hd{height:70px}
+.logo img{height:42px;width:auto}
+nav.mn{display:flex;gap:2rem;align-items:center}
+nav.mn a{color:#fff;text-decoration:none;font-weight:600;font-size:.97rem;position:relative}
+nav.mn a:not(.btn):after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--or2);transition:.3s}
+nav.mn a:not(.btn):hover:after{width:100%}
+.burger{display:none;width:46px;height:46px;border:0;background:rgba(255,255,255,.12);border-radius:12px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.open .burger span:nth-child(1){top:22px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:22px;transform:rotate(-45deg)}
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:150px 0 70px}
+.hero .bg{position:absolute;inset:0;background:url(img/carcassonne-hd.webp) center 40%/cover;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(33,28,25,.55) 0%,rgba(33,28,25,.15) 35%,rgba(33,28,25,.75) 72%,rgba(33,28,25,.95) 100%),linear-gradient(90deg,rgba(33,28,25,.55),transparent 65%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.35fr .9fr;gap:3rem;align-items:end}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.4rem);font-weight:800;margin:.35em 0 .3em}
+.hl{background:linear-gradient(transparent 62%,rgba(217,131,43,.85) 62%,rgba(217,131,43,.85) 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em}
+.tag{font-family:"Bricolage Grotesque";font-size:1.25rem;font-weight:500;color:#f8e3cc;letter-spacing:.02em}
+.hero p.lead{font-size:1.12rem;max-width:620px;color:#efe6dd;margin:0 0 1.8em}
+.ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.dom-pills{display:grid;gap:.8rem}
+.dp{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);text-decoration:none;transition:.3s}
+.dp:hover{background:rgba(255,255,255,.2);transform:translateX(-6px)}
+.dp i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--or);display:grid;place-items:center}
+.dp i svg{width:24px;height:24px;stroke:#fff}
+.dp b{display:block;font-size:1.05rem}.dp small{color:#e6d8ca;font-size:.86rem}
+.scroll{position:absolute;left:50%;bottom:18px;z-index:3;width:26px;height:42px;border:2px solid rgba(255,255,255,.6);border-radius:20px;transform:translateX(-50%)}
+.scroll:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+/* trust */
+.trust{background:var(--ink);color:#efe4d8;padding:2.2rem 0}
+.trust .wrap{display:flex;align-items:center;gap:2.5rem;flex-wrap:wrap;justify-content:space-between}
+.trust p{margin:0;max-width:560px;font-size:1.02rem}
+.badges{display:flex;gap:.7rem;flex-wrap:wrap}
+.badge{padding:.55em 1.1em;border:1px solid rgba(242,166,90,.45);border-radius:999px;font-weight:700;font-size:.9rem;color:var(--or2);display:flex;align-items:center;gap:.5em}
+.badge svg{width:16px;height:16px}
+/* domaines */
+.sec{padding:clamp(80px,10vw,130px) 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
+.head p{color:var(--mut);margin:0;font-size:1.08rem}
+.doms{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.dom{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -40px rgba(60,35,10,.45);display:flex;flex-direction:column;transition:.4s}
+.dom:hover{transform:translateY(-8px)}
+.dom figure{margin:0;aspect-ratio:4/3;overflow:hidden;position:relative}
+.dom figure img{width:100%;height:100%;object-fit:cover;transition:1s}
+.dom:hover figure img{transform:scale(1.06)}
+.dom .num{position:absolute;top:14px;left:14px;background:var(--cream);color:var(--or);font-family:"Bricolage Grotesque";font-weight:800;border-radius:12px;padding:.25em .7em}
+.dom .bd{padding:1.6rem 1.6rem 1.8rem;display:flex;flex-direction:column;flex:1}
+.dom p{color:var(--mut);margin:.7em 0 1.2em}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto}
+.chips span{background:var(--sand);border-radius:999px;padding:.3em .85em;font-size:.84rem;font-weight:600;color:#5b4632}
+/* catalogue */
+.cat{background:var(--sand)}
+.cat .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:start}
+.cat .stick{position:sticky;top:110px}
+.cat .stick p{color:var(--mut)}
+.cat .ph{margin-top:2rem;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;position:relative}
+.cat .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.filters button{font:inherit;font-weight:700;font-size:.92rem;border:2px solid var(--ink);background:transparent;border-radius:999px;padding:.55em 1.15em;cursor:pointer;transition:.25s}
+.filters button.on,.filters button:hover{background:var(--ink);color:#fff}
+.list{display:grid;gap:.6rem}
+.it{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:16px;padding:1rem 1.2rem;transition:.35s}
+.it:hover{box-shadow:0 14px 30px -20px rgba(60,35,10,.6);transform:translateX(6px)}
+.it .ic{flex:none;width:12px;height:12px;border-radius:50%;background:var(--or)}
+.it[data-d=incendie] .ic{background:#B9442B}.it[data-d=aidants] .ic{background:#7E9C7A}
+.it b{flex:1;font-weight:600}
+.it small{color:var(--mut);font-size:.82rem;white-space:nowrap}
+.it.hide{display:none}
+/* engagements */
+.eng{background:var(--char);color:#f3e9de;overflow:hidden}
+.eng:before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:80px solid rgba(217,131,43,.12)}
+.eng .head p{color:#cbbdb0}
+.egrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;position:relative}
+.eg{border-top:2px solid rgba(242,166,90,.5);padding-top:1.4rem}
+.eg em{font-style:normal;font-family:"Bricolage Grotesque";font-weight:800;font-size:2.6rem;color:var(--or2);display:block;line-height:1;margin-bottom:.4em}
+.eg p{color:#cbbdb0;font-size:.98rem}
+.eband{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:3.5rem}
+.eband figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9}
+.eband img{width:100%;height:100%;object-fit:cover}
+.qual{background:#fff;border-radius:var(--r);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:2rem;color:var(--ink)}
+.qual img{width:min(330px,100%)}
+.qual p{color:var(--mut);margin:1em 0 0;font-size:.95rem}
+/* avis */
+.avis{overflow:hidden}
+.marq{display:flex;gap:1.2rem;width:max-content;animation:mq 70s linear infinite}
+.marq.r{animation-direction:reverse;margin-top:1.2rem}
+.avis:hover .marq{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.q{width:360px;background:#fff;border-radius:20px;padding:1.5rem 1.6rem;box-shadow:0 20px 40px -32px rgba(60,35,10,.5);flex:none}
+.q .st{color:var(--or);letter-spacing:.15em;font-size:.95rem}
+.q p{margin:.6em 0 0;font-size:.98rem}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+details{border-bottom:1px solid #e3d6c7;padding:1.2rem 0}
+summary{list-style:none;cursor:pointer;font-family:"Bricolage Grotesque";font-weight:700;font-size:1.18rem;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--sand);display:grid;place-items:center;color:var(--or);font-size:1.3rem;transition:.3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--or);color:#fff}
+details p{color:var(--mut);margin:.8em 0 0}
+/* contact */
+.ct{background:var(--ink);color:#f3e9de;overflow:hidden}
+.ct .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.ct p{color:#cbbdb0}
+.coords{display:grid;gap:1rem;margin-top:2rem}
+.co{display:flex;gap:1rem;align-items:center;text-decoration:none;padding:1.1rem 1.3rem;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:.3s}
+.co:hover{background:rgba(217,131,43,.18)}
+.co i{width:46px;height:46px;border-radius:14px;background:var(--or);display:grid;place-items:center;flex:none}
+.co i svg{width:22px;height:22px;stroke:#fff}
+.co small{display:block;color:#b8a898;font-size:.82rem}.co b{font-size:1.08rem}
+form{background:var(--cream);color:var(--ink);border-radius:var(--r);padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form h3{grid-column:1/-1}
+label{display:grid;gap:.35em;font-weight:600;font-size:.9rem}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-weight:400;padding:.8em 1em;border:1.5px solid #e0d2c1;border-radius:12px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--or)}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:#171310;color:#b8a898;padding:3.5rem 0 6rem;font-size:.93rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+footer img{height:40px;width:auto;margin-bottom:1rem}
+footer h4{color:#fff;margin:0 0 .8em;font-family:"Bricolage Grotesque"}
+footer a{text-decoration:none;display:block;margin:.3em 0}footer a:hover{color:var(--or2)}
+.cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:1.4rem;font-size:.84rem}
+/* mbar & totop */
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--ink);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:var(--ink);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a{font-size:1.4rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .burger{z-index:2}
+ .hero .wrap,.head,.cat .wrap,.faq .wrap,.ct .wrap{grid-template-columns:1fr;gap:2rem}
+ .doms{grid-template-columns:1fr 1fr}.egrid{grid-template-columns:1fr 1fr}
+ .cat .stick{position:static}
+ footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+ body{font-size:16px}
+ header{top:52px}
+ .ribbon{font-size:.78rem}
+ .logo img{height:34px}
+ .hero{padding-top:170px}
+ .hero:after{background:linear-gradient(180deg,rgba(33,28,25,.6),rgba(33,28,25,.45) 30%,rgba(33,28,25,.92) 70%)}
+ .doms,.egrid,.eband,footer .wrap{grid-template-columns:1fr}
+ form{grid-template-columns:1fr;padding:1.4rem}
+ .q{width:290px}
+ .it small{display:none}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--ink);padding:.6rem;gap:.6rem;box-shadow:0 -8px 30px -12px #000}
+ .mbar a{flex:1;justify-content:center;padding:.85em}
+ .totop{bottom:86px;right:14px}
+ .scroll{display:none}
+ .hero{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour Actprev Formation</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo" aria-label="Actprev Formation"><img src="img/logo-blanc.svg" alt="Actprev Formation" width="158" height="42"></a>
+ <nav class="mn" id="mn">
+  <a href="#domaines">Formations</a><a href="#catalogue">Catalogue</a><a href="#engagements">Engagements</a><a href="#avis">Avis</a><a href="#faq">FAQ</a>
+  <a href="#contact" class="btn btn-or">Demander un devis</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg"></div>
+ <div class="wrap">
+  <div>
+   <span class="tag">Prévention, sécurité, humanité.</span>
+   <h1>Formation à <span class="hl">Carcassonne</span> et en Occitanie</h1>
+   <p class="lead">Actprev est un organisme de formation certifié, spécialisé en sécurité, secourisme et prévention des risques professionnels. Nous accompagnons les entreprises, les collectivités, les structures médico-sociales et les aidants à domicile partout en Occitanie.</p>
+   <div class="ctas">
+    <a href="#domaines" class="btn btn-or">Découvrir les formations <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a href="tel:+33787263723" class="btn btn-gh">07 87 26 37 23</a>
+   </div>
+  </div>
+  <div class="dom-pills">
+   <a href="#domaines" class="dp"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-4.4-7-10.2A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7 2.8C19 16.6 12 21 12 21z"/><path d="M12 11v5M9.5 13.5h5"/></svg></i><span><b>Prévention et secours</b><small>SST, gestes et postures, PRAP, DAE</small></span></a>
+   <a href="#domaines" class="dp"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22c4 0 7-2.7 7-6.8 0-4.5-4-6.7-4.6-11.2C11 6 9 9 9 11.5 7.6 10.8 7 9.6 7 8.3 5.7 9.8 5 11.6 5 15.2 5 19.3 8 22 12 22z"/></svg></i><span><b>Sécurité incendie</b><small>SSIAP, extincteurs, EPI, évacuation</small></span></a>
+   <a href="#domaines" class="dp"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M7 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM17 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 2.2-5 5-5s5 2 5 5M12 20c0-3 2.2-5 5-5s5 2 5 5"/></svg></i><span><b>Aidants et soignants</b><small>Alzheimer, fin de vie, bientraitance</small></span></a>
+  </div>
+ </div>
+ <span class="scroll" aria-hidden="true"></span>
+</section>
+
+<div class="trust"><div class="wrap">
+ <p>PME, collectivités, établissements médico-sociaux et entreprises locales choisissent Actprev pour des formations certifiées en sécurité, prévention et secourisme.</p>
+ <div class="badges">
+  <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Certifié Qualiopi</span>
+  <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>DREETS</span>
+  <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>INRS</span>
+ </div>
+</div></div>
+
+<section class="sec" id="domaines"><div class="wrap">
+ <div class="head rv">
+  <div><span class="kick">Nos domaines</span><h2 style="margin-top:.4em">Nos domaines de formation professionnelle certifiantes</h2></div>
+  <p>Découvrez nos formations spécialisées en prévention des risques, sécurité incendie et accompagnement des aidants à domicile. Toutes nos sessions sont dispensées par des formateurs certifiés, en présentiel ou en intra-entreprise.</p>
+ </div>
+ <div class="doms">
+  <article class="dom rv"><figure><img src="img/postures.webp" alt="Formation gestes et postures" loading="lazy"><span class="num">01</span></figure><div class="bd"><h3>Prévention et secours</h3><p>Formez vos équipes aux bons gestes avec nos formations SST, gestes et postures, PRAP, DAE, et plus encore. Prévenez les accidents et améliorez la sécurité au travail dès aujourd’hui.</p><div class="chips"><span>SST</span><span>PSC1</span><span>PRAP IBC</span><span>PRAP 2S</span><span>DAE</span></div></div></article>
+  <article class="dom rv" style="transition-delay:.12s"><figure><img src="img/incendie.webp" alt="Formation sécurité incendie" loading="lazy"><span class="num">02</span></figure><div class="bd"><h3>Sécurité incendie</h3><p>Maîtrisez les bons réflexes face au feu avec nos formations SSIAP, manipulation des extincteurs, EPI, et exercices d’évacuation. Pour des établissements plus sûrs, mieux préparés.</p><div class="chips"><span>SSIAP 1</span><span>SSIAP 2</span><span>EPI</span><span>Extincteurs</span><span>Évacuation</span></div></div></article>
+  <article class="dom rv" style="transition-delay:.24s"><figure><img src="img/aidants.webp" alt="Formation des aidants à domicile" loading="lazy"><span class="num">03</span></figure><div class="bd"><h3>Aidants et soignants</h3><p>Nos modules accompagnent les professionnels et proches aidants dans la prise en charge quotidienne : Alzheimer, fin de vie, bientraitance, hygiène, posture… avec empathie et rigueur.</p><div class="chips"><span>Alzheimer</span><span>Fin de vie</span><span>Bientraitance</span><span>Toilette</span></div></div></article>
+ </div>
+</div></section>
+
+<section class="sec cat" id="catalogue"><div class="wrap">
+ <div class="stick rv">
+  <span class="kick">Catalogue</span>
+  <h2 style="margin:.4em 0 .5em">Trouvez la formation qu'il faut à votre équipe</h2>
+  <p>Nos formations sont ajustables aux besoins de chaque structure : plannings, métiers, profils, contraintes spécifiques. En présentiel ou en intra dans toute l’Occitanie.</p>
+  <div class="ph"><img id="catimg" src="img/prevention.webp" alt="Session de formation Actprev" loading="lazy"></div>
+ </div>
+ <div class="rv">
+  <div class="filters" id="flt">
+   <button class="on" data-f="all">Toutes</button><button data-f="prevention">Prévention et secours</button><button data-f="incendie">Sécurité incendie</button><button data-f="aidants">Aidants et soignants</button>
+  </div>
+  <div class="list" id="lst">
+   <div class="it" data-d="prevention"><span class="ic"></span><b>Sauveteur secouriste du travail (SST)</b><small>Prévention et secours</small></div>
+   <div class="it" data-d="prevention"><span class="ic"></span><b>Prévention et secours civiques (PSC1)</b><small>Prévention et secours</small></div>
+   <div class="it" data-d="prevention"><span class="ic"></span><b>Gestes et postures</b><small>Prévention et secours</small></div>
+   <div class="it" data-d="prevention"><span class="ic"></span><b>PRAP IBC et PRAP 2S</b><small>Prévention et secours</small></div>
+   <div class="it" data-d="prevention"><span class="ic"></span><b>Défibrillateur automatisé externe (DAE)</b><small>Prévention et secours</small></div>
+   <div class="it" data-d="incendie"><span class="ic"></span><b>SSIAP 1 et SSIAP 2</b><small>Sécurité incendie</small></div>
+   <div class="it" data-d="incendie"><span class="ic"></span><b>Manipulation des extincteurs</b><small>Sécurité incendie</small></div>
+   <div class="it" data-d="incendie"><span class="ic"></span><b>Équipier de première intervention (EPI)</b><small>Sécurité incendie</small></div>
+   <div class="it" data-d="incendie"><span class="ic"></span><b>Guides et serre-files</b><small>Sécurité incendie</small></div>
+   <div class="it" data-d="incendie"><span class="ic"></span><b>Exercice d'évacuation incendie</b><small>Sécurité incendie</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Alzheimer</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Accompagner la fin de vie à domicile</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>La bientraitance dans l'accompagnement</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Aide à la toilette</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Accompagner la personne en situation de handicap</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Les pathologies fréquentes de la personne âgée</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Gérer les situations difficiles à domicile</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Notions de base : aide à domicile débutante</b><small>Aidants et soignants</small></div>
+   <div class="it" data-d="aidants"><span class="ic"></span><b>Les droits et devoirs de l'assistant de vie</b><small>Aidants et soignants</small></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec eng" id="engagements"><div class="wrap">
+ <div class="head rv">
+  <div><span class="kick">Nos engagements</span><h2 style="margin-top:.4em">Une formation utile, humaine et certifiée</h2></div>
+  <p>Actprev, c’est l’alliance d’un organisme certifié et d’un accompagnement adapté à chaque structure, à Carcassonne en Occitanie et partout en France.</p>
+ </div>
+ <div class="egrid">
+  <div class="eg rv"><em>01</em><h3>Certifications et conformité</h3><p>Actprev est reconnu par les autorités (DREETS, INRS, Qualiopi, etc.) et propose des formations conformes aux normes les plus strictes en matière de sécurité et de prévention.</p></div>
+  <div class="eg rv" style="transition-delay:.1s"><em>02</em><h3>Formateurs terrain</h3><p>Nos formations sont dispensées par des formateurs certifiés et habilités, avec une solide expérience en prévention des risques et en accompagnement médico-social.</p></div>
+  <div class="eg rv" style="transition-delay:.2s"><em>03</em><h3>Adaptabilité et personnalisation</h3><p>Nos formations sont ajustables aux besoins de chaque structure : plannings, métiers, profils, contraintes spécifiques.</p></div>
+  <div class="eg rv" style="transition-delay:.3s"><em>04</em><h3>Proximité humaine et ancrage local</h3><p>Actprev construit une relation de confiance avec les structures locales, avec un accompagnement humain et personnalisé avant, pendant et après la formation.</p></div>
+ </div>
+ <div class="eband rv">
+  <figure><img src="img/stagiaires.webp" alt="Stagiaires en formation" loading="lazy"></figure>
+  <div class="qual"><img src="img/qualiopi.webp" alt="Qualiopi, processus certifié, République française" loading="lazy"><p>Actprev est un organisme de formation certifié Qualiopi basé à Carcassonne. La certification qualité a été délivrée au titre de la catégorie : actions de formation.</p></div>
+ </div>
+</div></section>
+
+<section class="sec avis" id="avis">
+ <div class="wrap head rv">
+  <div><span class="kick">Avis</span><h2 style="margin-top:.4em">Les avis de nos clients parlent pour nous</h2></div>
+  <p>Collectivités, entreprises, établissements de santé et structures médico-sociales témoignent de l’impact concret de nos formations sur la sécurité, la prévention et l’accompagnement des personnes fragiles.</p>
+ </div>
+ <div class="marq" id="m1"></div>
+ <div class="marq r" id="m2"></div>
+</section>
+
+<section class="sec faq" id="faq" style="padding-top:0"><div class="wrap">
+ <div class="rv"><span class="kick">FAQ</span><h2 style="margin:.4em 0 .5em">Questions fréquentes sur nos formations</h2><p style="color:var(--mut)">Vous avez des questions ? Voici les réponses aux points les plus souvent abordés par nos stagiaires et partenaires.</p></div>
+ <div class="rv">
+  <details open><summary>Qui peut suivre une formation avec Actprev ?</summary><p>Toute personne souhaitant se former en sécurité, secourisme, prévention des risques ou accompagnement des aidants. Nos formations s’adressent aux entreprises, collectivités et professionnels de l’aide à domicile.</p></details>
+  <details><summary>Actprev est-il un organisme certifié ?</summary><p>Oui, Actprev est certifié Qualiopi et reconnu par les autorités compétentes (DREETS, INRS). Les formations proposées respectent les normes en vigueur.</p></details>
+  <details><summary>Proposez-vous des formations en intra-entreprise ?</summary><p>Oui, nous adaptons nos formations à vos besoins et pouvons intervenir directement dans vos locaux en Occitanie ou dans d’autres régions.</p></details>
+  <details><summary>Qui anime les formations chez Actprev ?</summary><p>Toutes nos formations sont dispensées par des formateurs certifiés et habilités, avec une approche concrète et adaptée au terrain.</p></details>
+  <details><summary>Quels types de formations proposez-vous ?</summary><p>Nous proposons des formations en sécurité, prévention des risques professionnels (PRAP IBC, PRAP 2S), secourisme (SST, PSC1), sécurité incendie (SSIAP, EPI, extincteurs) et accompagnement des aidants.</p></details>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv">
+  <span class="kick">Contact</span>
+  <h2 style="margin:.4em 0 .5em">Vous avez une question ou un besoin spécifique ?</h2>
+  <p>Contactez notre équipe pour concevoir une formation sur mesure, en sécurité, prévention ou accompagnement des aidants.</p>
+  <div class="coords">
+   <a class="co" href="tel:+33787263723"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Téléphone</small><b>07 87 26 37 23</b></span></a>
+   <a class="co" href="mailto:contact@actprev-formation.fr"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span><small>Courriel</small><b>contact@actprev-formation.fr</b></span></a>
+   <div class="co"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Basés à</small><b>Carcassonne, partout en Occitanie</b></span></div>
+  </div>
+ </div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous vous recontactons rapidement'">
+  <h3>Demander un devis</h3>
+  <label>Nom et prénom<input required></label>
+  <label>Structure<input></label>
+  <label>Courriel<input type="email" required></label>
+  <label>Téléphone<input type="tel"></label>
+  <label>Formation souhaitée<select><option>Prévention et secours</option><option>Sécurité incendie</option><option>Aidants et soignants</option><option>Je ne sais pas encore</option></select></label>
+  <label>Nombre de stagiaires<input type="number" min="1"></label>
+  <label class="f">Votre besoin<textarea rows="4"></textarea></label>
+  <button class="btn btn-or" type="submit">Envoyer ma demande</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><img src="img/logo-blanc.svg" alt="Actprev Formation" width="150" height="40"><p>Actprev est un organisme de formation certifié Qualiopi basé à Carcassonne, spécialisé en sécurité incendie, secourisme et accompagnement médico-social. Nos formations sont conçues pour les entreprises, collectivités et professionnels de l’aide à domicile.</p></div>
+ <div><h4>Formations</h4><a href="#domaines">Prévention et secours</a><a href="#domaines">Sécurité incendie</a><a href="#domaines">Aidants et soignants</a></div>
+ <div><h4>Contact</h4><a href="tel:+33787263723">07 87 26 37 23</a><a href="mailto:contact@actprev-formation.fr">contact@actprev-formation.fr</a><a href="#contact">Demander un devis</a></div>
+ <div class="cp">© 2025 ACTPREV, tous droits réservés</div>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33787263723" class="btn btn-gh">Appeler</a><a href="#contact" class="btn btn-or">Devis</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#D9832B" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8" stroke-linecap="round"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>40);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const imgs={all:'prevention',prevention:'leve-personne',incendie:'evacuation',aidants:'aidants'};
+document.querySelectorAll('#flt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#flt button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('#lst .it').forEach(i=>i.classList.toggle('hide',f!=='all'&&i.dataset.d!==f));const im=document.getElementById('catimg');im.style.opacity=0;setTimeout(()=>{im.src='img/'+imgs[f]+'.webp';im.style.opacity=1},250)});
+const av=["Formation complète et très agréable. Théorie et pratique bien équilibrées. Accueil chaleureux. Merci !","Objectifs atteints avec cette formation complète et pédagogique. Mises en situation parfaites. Merci !","Formation incendie très agréable, avec un formateur passionné et une mise en situation concrète pour dédramatiser l’utilisation des extincteurs.","Formatrice passionnée et passionnante. Je recommande vivement cette formation.","Très satisfaite de la formation. Formateur précis et clair dans les explications et les exercices.","Excellente formation SST. Contenu essentiel pour apprendre les gestes de premier secours. Merci à Gisèle.","Super formation, formateur pédagogue et professionnel. Très bonne expérience.","Formation complète et très instructive, avec des mises en situation concrètes. Formateur agréable et souriant.","J’ai suivi une formation PRAP et SST. Formation sérieuse et efficace. Je recommande Actprev.","Formation très intéressante, qui nous aide à travailler sans crainte. Formatrice au top, je recommande.","Formation SST de qualité. Gisèle est une excellente formatrice, pédagogue et très professionnelle. Je recommande pour former vos équipes.","Formation SST très enrichissante. J’ai appris des gestes essentiels pour aider mes proches en cas d’urgence. Je recommande fortement.","Formation SST très satisfaisante. Gisèle est compétente et pédagogue. Une formation complète et accessible, avec une super ambiance.","Une excellente formation au PSC1 ! Professionnelle, bienveillante et dynamique. Les mises en situation étaient très réalistes. Je recommande vivement."];
+const card=t=>`<div class="q"><div class="st">★★★★★</div><p>« ${t} »</p></div>`;
+const a=av.slice(0,7).map(card).join(''),b=av.slice(7).map(card).join('');
+document.getElementById('m1').innerHTML=a+a;document.getElementById('m2').innerHTML=b+b;
+</script>
+</body>
+</html>
