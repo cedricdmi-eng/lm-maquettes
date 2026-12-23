@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNSI | Sécurité incendie à Narbonne et dans l'Aude depuis 2002</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#da0625;--red2:#b0041d;--ink:#151615;--n:#121416;--n2:#1c1f22;--nl:#2e3237;--nm:#9aa0a6;--paper:#f6f4ef;--paper2:#edeae2;--green:#0b7d45;--glow:#1fd97a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--n);color:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:.98;font-weight:800;font-stretch:112%;letter-spacing:-.01em}
+h2{font-size:clamp(2.3rem,4.8vw,4rem);text-transform:uppercase}
+h2 em{font-style:normal;color:var(--red)}
+.mono{font-family:"JetBrains Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.wrap{width:min(1240px,92vw);margin:auto}
+.tag{display:inline-flex;gap:.6em;align-items:center;color:var(--red)}
+.tag:before{content:"";width:26px;height:2px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.5em;font-weight:700;text-decoration:none;border-radius:6px;transition:.25s;border:1px solid transparent;font-size:.98rem}
+.btn svg{width:18px;height:18px}
+.b-r{background:var(--red);color:#fff}.b-r:hover{background:var(--red2);transform:translateY(-2px)}
+.b-g{border-color:var(--nl);color:#fff}.b-g:hover{border-color:#fff}
+.b-k{background:var(--ink);color:#fff}.b-k:hover{background:#000}
+.ribbon{background:var(--red);text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60}
+header{position:sticky;top:0;z-index:50;background:rgba(18,20,22,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--nl)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:78px}
+.hd .logo img{height:56px;display:block}
+nav.mn{display:flex;gap:1.8rem;align-items:center}
+nav.mn a{text-decoration:none;font-weight:600;font-size:.95rem;color:#d6d9dd}
+nav.mn a:not(.btn):hover{color:#fff}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--nl);border-radius:6px;background:transparent;position:relative;cursor:pointer}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+.open .burger span:nth-child(1){top:22px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:22px;transform:rotate(-45deg)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--nl)}
+.hero .wrap{width:auto;margin-left:calc((100vw - min(1240px,92vw))/2);display:grid;grid-template-columns:1.15fr .85fr;min-height:calc(100vh - 115px);align-items:stretch}
+.hl{padding:clamp(60px,8vw,110px) 0;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(3rem,7.4vw,6.6rem);text-transform:uppercase;margin:1.2rem 0 1.6rem}
+.hero h1 .o{-webkit-text-stroke:2px #fff;color:transparent}
+.hero h1 .r{color:var(--red)}
+.hero p.lead{color:#c3c7cc;font-size:1.13rem;max-width:560px;margin:0 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(3,auto);gap:2.4rem;margin-top:3rem;justify-content:start}
+.kpis b{display:block;white-space:nowrap;font-size:2.4rem;font-stretch:125%;line-height:1}
+.kpis span{color:var(--nm);font-size:.88rem}
+.hr{position:relative}
+.hr img{position:absolute;inset:0;width:100%;height:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hr:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--n) 0%,rgba(18,20,22,.2) 35%,transparent 60%),linear-gradient(0deg,var(--n),transparent 30%);z-index:1}
+.exit{position:absolute;z-index:2;right:8%;top:12%;background:var(--green);border-radius:4px;padding:.5rem .8rem;display:flex;gap:.5rem;align-items:center;box-shadow:0 0 40px rgba(31,217,122,.5);animation:flick 5s infinite}
+.exit svg{width:34px;height:34px}
+.exit span{font-family:"JetBrains Mono";font-size:.72rem;font-weight:600;line-height:1.2}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.4}95%{opacity:1}96%{opacity:.6}}
+.cert{position:absolute;z-index:2;left:-40px;bottom:12%;background:var(--paper);color:var(--ink);border-radius:10px;padding:1rem 1.2rem;display:flex;gap:.9rem;align-items:center;box-shadow:0 24px 48px -20px rgba(0,0,0,.6)}
+.cert i{width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.cert i svg{width:22px;height:22px}
+.cert b{display:block;font-size:1rem}
+.cert span{font-family:"JetBrains Mono";font-size:.72rem;color:#676c73}
+/* marquee */
+.mq{background:var(--red);overflow:hidden;white-space:nowrap;padding:.9rem 0}
+.mq div{display:inline-flex;gap:2.5rem;animation:mq 32s linear infinite;font-weight:800;font-stretch:118%;text-transform:uppercase;font-size:1.05rem}
+.mq span:after{content:"✕";margin-left:2.5rem;opacity:.5;font-size:.8em}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* services */
+.sec{padding:clamp(80px,10vw,130px) 0}
+.light{background:var(--paper);color:var(--ink)}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
+.sh p{margin:0;color:#676c73;font-size:1.06rem}
+.fam{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.fc{background:#fff;border:1px solid #dcd7cc;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.35s}
+.fc:hover{transform:translateY(-6px);box-shadow:0 24px 48px -20px rgba(21,23,26,.3)}
+.fc figure{margin:0;aspect-ratio:16/10;overflow:hidden;position:relative}
+.fc figure img{width:100%;height:100%;object-fit:cover;transition:.8s}
+.fc:hover figure img{transform:scale(1.06)}
+.fc figure span{position:absolute;left:1rem;top:1rem;background:var(--ink);color:#fff;padding:.35em .7em;border-radius:4px}
+.fc .b{padding:1.6rem;flex:1;display:flex;flex-direction:column}
+.fc h3{font-size:1.45rem;text-transform:uppercase;margin-bottom:.5rem}
+.fc p{color:#676c73;margin:0 0 1.2rem;font-size:.97rem}
+.fc ul{list-style:none;padding:0;margin:0;border-top:1px solid #edeae2}
+.fc li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid #edeae2;font-weight:600;font-size:.95rem;cursor:default;transition:.2s}
+.fc li:after{content:"→";color:var(--red);transition:.2s}
+.fc li:hover{color:var(--red);padding-left:.3rem}
+/* registre */
+.reg .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.reg p{color:#c3c7cc}
+.book{background:var(--paper);color:var(--ink);border-radius:12px;padding:2rem;position:relative;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transform:rotate(-1.2deg)}
+.book:before{content:"";position:absolute;left:28px;top:-10px;bottom:-10px;width:4px;background:repeating-linear-gradient(var(--nl) 0 14px,transparent 14px 28px)}
+.book .t{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink);padding:0 0 .8rem 1.6rem;margin-bottom:1rem}
+.book .t b{font-size:1.4rem;font-stretch:118%;text-transform:uppercase}
+.tabs{display:flex;gap:.4rem;padding-left:1.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:700;font-size:.85rem;border:1px solid #c4bdae;background:transparent;border-radius:4px;padding:.45em .8em;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr auto;gap:1rem;padding:.9rem 0 .9rem 1.6rem;border-bottom:1px dashed #c4bdae;align-items:center}
+.row small{display:block;color:#676c73;font-family:"JetBrains Mono";font-size:.72rem}
+.row b{font-size:1.05rem}
+.stamp{font-family:"JetBrains Mono";font-weight:600;font-size:.72rem;color:var(--green);border:2px solid var(--green);border-radius:4px;padding:.3em .55em;transform:rotate(-6deg);opacity:0;transition:.4s}
+.row.ok .stamp{opacity:1;transform:rotate(-6deg) scale(1)}
+.book .note{padding-left:1.6rem;margin:1rem 0 0;color:#676c73;font-size:.88rem}
+/* methode */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #c4bdae;counter-reset:s}
+.st{padding:2rem 1.6rem 0 0;position:relative}
+.st:before{counter-increment:s;content:"0" counter(s);display:block;font-weight:900;font-stretch:125%;font-size:3.6rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink);margin-bottom:1rem;transition:.4s}
+.st:hover:before{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.st:after{content:"";position:absolute;left:0;top:-2px;height:3px;width:0;background:var(--red);transition:1s .2s}
+.st.in:after{width:85%}
+.st h3{font-size:1.2rem;text-transform:uppercase;margin-bottom:.4rem}
+.st p{color:#676c73;margin:0;font-size:.96rem}
+.method{display:grid;grid-template-columns:1fr 360px;gap:3rem;margin-top:4rem;align-items:center}
+.method img{width:100%;border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.apsad{background:var(--ink);color:#fff;border-radius:12px;padding:2rem}
+.apsad .mono{color:var(--nm)}
+.apsad h3{font-size:1.6rem;text-transform:uppercase;margin:.6rem 0 1rem}
+.apsad dl{margin:0;display:grid;gap:.7rem}
+.apsad dt{font-family:"JetBrains Mono";font-size:.7rem;color:var(--nm);text-transform:uppercase}
+.apsad dd{margin:0;font-weight:600}
+.apsad a{display:inline-block;margin-top:1.2rem;color:#fff;font-weight:700}
+/* secteurs */
+.sect{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--nl);border:1px solid var(--nl);border-radius:12px;overflow:hidden;margin-top:3rem}
+.sc{background:var(--n2);padding:1.6rem 1.2rem;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.sc:hover{background:var(--red)}
+.sc svg{width:34px;height:34px;stroke:var(--red);transition:.3s}
+.sc:hover svg{stroke:#fff}
+.sc b{font-size:1rem;line-height:1.25}
+/* zone */
+.zone .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.zone p{color:#c3c7cc}
+.map{position:relative;background:var(--n2);border:1px solid var(--nl);border-radius:12px;padding:1rem}
+.map svg{width:100%;height:auto;display:block}
+.pulse{transform-origin:center;transform-box:fill-box;animation:pz 2.4s ease-out infinite}
+@keyframes pz{from{transform:scale(.3);opacity:.9}to{transform:scale(3);opacity:0}}
+.towns{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+.towns span{border:1px solid var(--nl);border-radius:100px;padding:.35em .9em;font-size:.9rem}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+details{border-bottom:1px solid #dcd7cc}
+summary{list-style:none;cursor:pointer;padding:1.3rem 3rem 1.3rem 0;font-weight:700;font-size:1.1rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:.9rem;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:400;font-size:1.3rem;transition:.3s}
+details[open] summary:after{transform:rotate(45deg);background:var(--red)}
+details p{margin:0 0 1.3rem;color:#676c73}
+/* contact */
+.ct{position:relative;overflow:hidden}
+.ct:before{content:"";position:absolute;inset:0;background:url(img/stock.webp) center/cover;opacity:.18}
+.ct .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.ct h2{margin-bottom:1rem}
+.ct p{color:#c3c7cc}
+.cl{display:grid;gap:.7rem;margin-top:2rem}
+.cl a,.cl div{display:flex;gap:1rem;align-items:center;text-decoration:none;border:1px solid var(--nl);background:rgba(28,31,34,.8);border-radius:10px;padding:1rem 1.2rem;transition:.25s}
+.cl a:hover{border-color:var(--red)}
+.cl svg{width:22px;height:22px;stroke:var(--red);flex:none}
+.cl small{display:block;color:var(--nm);font-family:"JetBrains Mono";font-size:.7rem;text-transform:uppercase}
+.cl b{font-size:1.08rem}
+form{background:var(--paper);color:var(--ink);border-radius:12px;padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form h3{grid-column:1/-1;font-size:1.6rem;text-transform:uppercase}
+label{display:grid;gap:.3em;font-size:.82rem;font-weight:600;color:#33373d}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:.95rem;padding:.8em .9em;border:1px solid #c4bdae;border-radius:6px;background:#fffdf9;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);border-color:transparent}
+form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer}
+form small{grid-column:1/-1;color:#676c73;text-align:center}
+footer{border-top:1px solid var(--nl);padding:2.6rem 0 6rem;color:var(--nm);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+footer img{height:44px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--red);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:#fff}
+.rv{opacity:0;transform:translateY(28px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.st:after{width:85%}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;top:0;background:var(--n);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s;z-index:-1}
+ nav.mn a{font-size:1.3rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .hero .wrap,.sh,.reg .wrap,.zone .wrap,.faq .wrap,.ct .wrap,.method{grid-template-columns:1fr;gap:2.5rem}
+ .hero .wrap{min-height:0;width:92vw;margin:auto}
+ .hr{margin:0 -4vw;height:520px}.hr img{width:100%}
+ .hr:before{background:linear-gradient(0deg,var(--n),transparent 40%),linear-gradient(180deg,var(--n),transparent 25%)}
+ .cert{left:4vw}
+ .fam{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr;row-gap:2rem}
+ .sect{grid-template-columns:repeat(3,1fr)}
+ .book{transform:none}
+}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .hd{height:68px}.hd .logo img{height:38px}
+ .hero h1{font-size:2.9rem}
+ .kpis{grid-template-columns:repeat(3,1fr);gap:1rem}
+ .kpis b{font-size:1.45rem}
+ .kpis span{font-size:.78rem}
+ .hr{height:440px}
+ .exit{top:8%}
+ h2{font-size:2.2rem}
+ .steps{grid-template-columns:1fr}
+ .sect{grid-template-columns:1fr 1fr}
+ .sc{min-height:140px}
+ form{grid-template-columns:1fr;padding:1.4rem}
+ .book{padding:1.3rem}
+ .row{padding-left:1.3rem}.book .t,.tabs,.book .note{padding-left:1.3rem}
+ .book:before{left:16px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--n);border-top:1px solid var(--nl);padding:.6rem;gap:.6rem}
+ .mbar a{flex:1;justify-content:center;padding:.9em}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour SNSI</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo"><img src="img/logo-blanc.png" alt="SNSI, maintenance sécurité incendie"></a>
+ <nav class="mn" id="mn">
+  <a href="#prestations">Prestations</a><a href="#registre">Réglementation</a><a href="#methode">Notre méthode</a><a href="#zone">Zone</a><a href="#faq">FAQ</a>
+  <a href="#contact" class="btn b-r">Devis gratuit</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+ <div class="hl">
+  <span class="mono tag">Protection incendie · Aude &amp; Occitanie · depuis 2002</span>
+  <h1><span class="o">Sécurité</span><br>incendie<br><span class="r">à proximité.</span></h1>
+  <p class="lead">Extincteurs, désenfumage, éclairage de sécurité, alarmes, plans d'évacuation, formation : SNSI installe, vérifie et entretient vos équipements de sécurité incendie à Narbonne et dans toute l'Aude.</p>
+  <div class="ctas"><a href="#contact" class="btn b-r">Demander un devis gratuit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="tel:+33468417346" class="btn b-g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 68 41 73 46</a></div>
+  <div class="kpis"><div><b>24 ans</b><span>d'expérience, depuis 2002</span></div><div><b>APSAD</b><span>service certifié pour les extincteurs</span></div><div><b>1</b><span>interlocuteur pour tout votre site</span></div></div>
+ </div>
+ <div class="hr">
+  <img src="img/nuit.webp" alt="Technicien SNSI en vérification">
+  <div class="exit" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="13" cy="4" r="2"/><path d="M8 21l3-6 3 2v4M11 15l1-5 4 3h3M12 10l-4 1-2 3"/></svg><span>SORTIE<br>EXIT</span></div>
+  <div class="cert rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i><div><b>Certifié APSAD &amp; NF Service</b><span>n° 500/06/04-285</span></div></div>
+ </div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div>
+ <span>Extincteurs</span><span>Désenfumage</span><span>Éclairage de sécurité</span><span>Alarme incendie</span><span>RIA</span><span>Portes coupe-feu</span><span>Poteaux incendie</span><span>Plans d'évacuation</span><span>Formation</span>
+ <span>Extincteurs</span><span>Désenfumage</span><span>Éclairage de sécurité</span><span>Alarme incendie</span><span>RIA</span><span>Portes coupe-feu</span><span>Poteaux incendie</span><span>Plans d'évacuation</span><span>Formation</span>
+</div></div>
+
+<section class="sec light" id="prestations"><div class="wrap">
+ <div class="sh rv"><div><span class="mono tag">Nos prestations</span><h2 style="margin-top:.4em">Toute votre sécurité incendie, <em>un seul interlocuteur.</em></h2></div>
+ <p>Du premier extincteur à la mise en conformité complète d'un site industriel, nous fournissons le matériel, l'installons et en assurons la maintenance dans la durée.</p></div>
+ <div class="fam">
+  <article class="fc rv"><figure><img src="img/verif.webp" alt="Vérification d'un extincteur" loading="lazy"><span class="mono">01 · Installation</span></figure><div class="b">
+   <h3>Installation &amp; maintenance</h3><p>Équipements de lutte contre l'incendie installés, vérifiés et entretenus selon les normes.</p>
+   <ul><li>Extincteurs</li><li>Désenfumage</li><li>Éclairage de sécurité</li><li>Alarme incendie</li><li>RIA</li><li>Portes coupe-feu</li><li>Poteaux incendie</li></ul></div></article>
+  <article class="fc rv"><figure><img src="img/formation.webp" alt="Formation au maniement des extincteurs sur feu réel" loading="lazy"><span class="mono">02 · Prévention</span></figure><div class="b">
+   <h3>Prévention &amp; formation</h3><p>Plans, signalétique et formation : préparer vos équipes et vos locaux au jour J.</p>
+   <ul><li>Plans &amp; signalétique</li><li>Formation incendie</li></ul></div></article>
+  <article class="fc rv"><figure><img src="img/stock.webp" alt="Stock d'extincteurs" loading="lazy"><span class="mono">03 · Fournitures</span></figure><div class="b">
+   <h3>Fournitures &amp; services</h3><p>Matériel, location pour vos événements et fin de vie de vos appareils.</p>
+   <ul><li>Matériel incendie</li><li>Location d'extincteurs</li><li>Dénaturation</li></ul></div></article>
+ </div>
+</div></section>
+
+<section class="sec reg" id="registre"><div class="wrap">
+ <div class="rv"><span class="mono tag">Réglementation</span><h2 style="margin:.4em 0 .6em">Vos obligations, <em>on s'en occupe.</em></h2>
+  <p>En tant que chef d'établissement, vous êtes responsable du bon fonctionnement de vos moyens de secours. Nous planifions les vérifications, intervenons à la date convenue et tenons votre registre de sécurité à jour.</p>
+  <p>Les fréquences dépendent de la catégorie de votre établissement : nous vous précisons vos obligations lors de notre visite.</p>
+  <a href="#contact" class="btn b-r" style="margin-top:1rem">Faire le point sur mes obligations</a></div>
+ <div class="book rv" id="book">
+  <div class="t"><b>Registre de sécurité</b><span class="mono">SNSI</span></div>
+  <div class="tabs"><button class="on" data-k="0">Extincteurs</button><button data-k="1">Poteaux</button><button data-k="2">Formation</button></div>
+  <div id="rows"></div>
+  <p class="note">Registre de sécurité complété à chaque passage.</p>
+ </div>
+</div></section>
+
+<section class="sec light" id="methode"><div class="wrap">
+ <div class="sh rv"><div><span class="mono tag">Notre méthode</span><h2 style="margin-top:.4em">Simple pour vous, <em>rigoureux pour nous.</em></h2></div><p>Le devis est gratuit et sans engagement. Nous pouvons passer sur place pour évaluer précisément vos besoins.</p></div>
+ <div class="steps">
+  <div class="st rv"><h3>Visite et diagnostic</h3><p>Nous passons sur site pour évaluer vos risques, votre catégorie d'établissement et l'état de vos équipements.</p></div>
+  <div class="st rv"><h3>Devis détaillé</h3><p>Vous recevez une proposition claire, poste par poste, gratuite et sans engagement.</p></div>
+  <div class="st rv"><h3>Installation et mise en conformité</h3><p>Nos techniciens installent le matériel, posent les plans et la signalétique, forment vos équipes.</p></div>
+  <div class="st rv"><h3>Maintenance</h3><p>Tournée planifiée avec rendez-vous pris à l'avance, et registre de sécurité complété à chaque passage.</p></div>
+ </div>
+ <div class="method">
+  <img class="rv" src="img/formation.webp" alt="Exercice sur feu réel" loading="lazy" style="object-position:60% 50%">
+  <div class="apsad rv"><span class="mono">Certification</span><h3>Certifiés APSAD et NF Service.</h3>
+   <dl><div><dt>Service</dt><dd>Installation et maintenance des extincteurs</dd></div><div><dt>Référentiel</dt><dd>I4 – NF285</dd></div><div><dt>Organismes</dt><dd>CNPP Cert. &amp; AFNOR Certification</dd></div><div><dt>Validité</dt><dd>Jusqu'au 29 juin 2027</dd></div></dl>
+   <a href="https://www.cnpp.com" target="_blank" rel="noopener">Vérifier sur cnpp.com →</a></div>
+ </div>
+</div></section>
+
+<section class="sec" id="secteurs"><div class="wrap">
+ <div class="rv"><span class="mono tag">Pour qui ?</span><h2 style="margin-top:.4em">Des bureaux <em>au port de plaisance.</em></h2></div>
+ <div class="sect">
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 21V8l6 4V8l6 4V4h6v17z"/></svg><b>Entreprises &amp; industrie</b></div>
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5"/></svg><b>Établissements recevant du public</b></div>
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 18h18M5 18v-5a7 7 0 0 1 14 0v5M12 6V4"/></svg><b>Hôtels &amp; restaurants</b></div>
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 21h18M4 10h16L12 4zM6 10v8M10 10v8M14 10v8M18 10v8"/></svg><b>Collectivités</b></div>
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="4" y="3" width="16" height="18"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-4h4v4"/></svg><b>Copropriétés &amp; particuliers</b></div>
+  <div class="sc rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3v14M12 3l6 9H12M3 17h18l-2 4H5z"/></svg><b>Bateaux &amp; ports</b></div>
+ </div>
+</div></section>
+
+<section class="sec zone" id="zone" style="padding-top:0"><div class="wrap">
+ <div class="rv"><span class="mono tag">Zone d'intervention</span><h2 style="margin:.4em 0 .6em">Basés près de Narbonne, <em>présents dans toute l'Aude.</em></h2>
+  <p>Notre dépôt de Montredon-des-Corbières, à deux pas de Narbonne, nous permet d'intervenir rapidement dans tout le département et dans les départements voisins : Hérault et Pyrénées-Orientales.</p>
+  <div class="towns"><span>Narbonne</span><span>Carcassonne</span><span>Lézignan-Corbières</span><span>Port-la-Nouvelle</span><span>Hérault</span><span>Pyrénées-Orientales</span></div></div>
+ <div class="map rv">
+  <svg viewBox="0 0 500 380" aria-label="Zone d'intervention de SNSI autour de Montredon-des-Corbières">
+   <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#2e3237" stroke-width=".6"/></pattern></defs>
+   <rect width="500" height="380" fill="url(#g)"/>
+   <path d="M405 120 Q430 200 400 260 Q385 300 400 380 H500 V90 Q460 100 405 120z" fill="#16324a" opacity=".7"/>
+   <text x="455" y="250" fill="#5d86a8" font-family="JetBrains Mono" font-size="10" transform="rotate(-80 455 250)">MER MÉDITERRANÉE</text>
+   <path d="M90 80 L200 60 L300 75 L380 110 L405 125 L395 200 L385 260 L320 290 L240 300 L150 285 L80 240 L60 160z" fill="rgba(218,6,37,.08)" stroke="#da0625" stroke-width="2" stroke-dasharray="6 5"/>
+   <text x="110" y="120" fill="#9aa0a6" font-family="JetBrains Mono" font-size="11">AUDE</text>
+   <text x="300" y="45" fill="#676c73" font-family="JetBrains Mono" font-size="11">HÉRAULT</text>
+   <text x="210" y="345" fill="#676c73" font-family="JetBrains Mono" font-size="11">PYRÉNÉES-ORIENTALES</text>
+   <circle cx="160" cy="190" r="5" fill="#fff"/><text x="172" y="194" fill="#fff" font-size="13" font-family="Archivo">Carcassonne</text>
+   <circle cx="258" cy="175" r="5" fill="#fff"/><text x="200" y="160" fill="#fff" font-size="13" font-family="Archivo">Lézignan-C.</text>
+   <circle cx="345" cy="170" r="6" fill="#fff"/><text x="352" y="155" fill="#fff" font-size="13" font-family="Archivo" font-weight="700">Narbonne</text>
+   <circle cx="370" cy="245" r="5" fill="#fff"/><text x="360" y="249" text-anchor="end" fill="#fff" font-size="13" font-family="Archivo">Port-la-Nouvelle</text>
+   <circle class="pulse" cx="330" cy="182" r="14" fill="none" stroke="#da0625" stroke-width="3"/>
+   <circle cx="330" cy="182" r="8" fill="#da0625" stroke="#fff" stroke-width="2"/>
+   <g font-family="JetBrains Mono" font-size="10"><rect x="246" y="196" width="108" height="20" rx="3" fill="#da0625"/><text x="300" y="210" fill="#fff" text-anchor="middle">DÉPÔT SNSI</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="sec light faq" id="faq"><div class="wrap">
+ <div class="rv"><span class="mono tag">Questions fréquentes</span><h2 style="margin:.4em 0 .6em">Vous vous demandez <em style="white-space:nowrap">peut-être…</em></h2><p style="color:#676c73">Une autre question ? Appelez-nous au <a href="tel:+33468417346"><b>04 68 41 73 46</b></a>.</p></div>
+ <div class="rv">
+  <details open><summary>La vérification annuelle des extincteurs est-elle obligatoire ?</summary><p>Oui. Le Code du travail impose des extincteurs maintenus en bon état de fonctionnement, et la réglementation des établissements recevant du public prévoit leur vérification annuelle par un technicien compétent. Chaque passage est consigné dans votre registre de sécurité.</p></details>
+  <details><summary>Intervenez-vous sur du matériel d'une autre marque ou installé par un autre prestataire ?</summary><p>Oui. Nous reprenons la vérification et la maintenance des appareils de toutes marques, conformément aux normes en vigueur et à la règle APSAD R4.</p></details>
+  <details><summary>Le devis est-il payant ?</summary><p>Non. Le devis est gratuit et sans engagement. Nous pouvons passer sur place pour évaluer précisément vos besoins.</p></details>
+  <details><summary>Dans quelle zone intervenez-vous ?</summary><p>Nous sommes installés à Montredon-des-Corbières, à côté de Narbonne. Nous intervenons dans tout l'Aude et dans les départements voisins : Hérault et Pyrénées-Orientales.</p></details>
+  <details><summary>Que faites-vous des extincteurs usagés ?</summary><p>Nous les reprenons et les dénaturons : démontage, séparation de la cartouche de gaz et de l'agent extincteur, recyclage de la poudre par une société spécialisée.</p></details>
+  <details><summary>Pouvez-vous former mon personnel ?</summary><p>Oui : formation au maniement des extincteurs sur feu réel, avec un bac à feu, et initiation à l'évacuation (rôle de chacun, point de rassemblement).</p></details>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv"><span class="mono tag">Contact</span><h2>Un doute sur la conformité <em>de vos locaux ?</em></h2>
+  <p>Nous passons faire le point sur place et vous remettons un devis détaillé, gratuitement et sans engagement.</p>
+  <div class="cl">
+   <a href="tel:+33468417346"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Téléphone</small><b>04 68 41 73 46</b></span></a>
+   <a href="mailto:snsincendie@wanadoo.fr"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Courriel</small><b>snsincendie@wanadoo.fr</b></span></a>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Dépôt</small><b>ZI La Plaine, 12 rue du Pont Rouge, 11100 Montredon-des-Corbières</b></span></div>
+  </div></div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous revenons vers vous rapidement'">
+  <h3>Demander un devis gratuit</h3>
+  <label>Nom<input required></label><label>Société / établissement<input></label>
+  <label>Téléphone<input type="tel" required></label><label>Courriel<input type="email"></label>
+  <label class="f">Votre besoin<select><option>Extincteurs : installation ou vérification</option><option>Désenfumage</option><option>Éclairage de sécurité</option><option>Alarme incendie</option><option>RIA / poteaux incendie</option><option>Portes coupe-feu</option><option>Plans &amp; signalétique</option><option>Formation incendie</option><option>Location d'extincteurs</option><option>Autre</option></select></label>
+  <label class="f">Message<textarea rows="3"></textarea></label>
+  <button class="btn b-r" type="submit">Envoyer ma demande</button>
+  <small>Devis gratuit et sans engagement.</small>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <img src="img/logo-blanc.png" alt="SNSI">
+ <nav style="display:flex;gap:1.4rem;flex-wrap:wrap"><a href="#prestations">Prestations</a><a href="#registre">Réglementation</a><a href="#faq">FAQ</a><a href="https://espaceclient.snsi.eu/" target="_blank" rel="noopener">Espace client</a></nav>
+ <span>© 2026 Société Nouvelle de Sécurité Incendie, SAS</span>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33468417346" class="btn b-g">Appeler</a><a href="#contact" class="btn b-r">Devis gratuit</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const R=[
+ [["Extincteurs","Chaque année","Code du travail R4227-29 · NF S 61-919"],["Maintenance préventive","Chaque année","Toutes marques d'extincteurs"]],
+ [["Poteaux d'incendie","Au moins une fois par an","Débit et pression mesurés"],["Bouches d'incendie","Contrôle mécanique et hydraulique","Lieux de travail et ERP"]],
+ [["Formation & exercices","Maniement sur feu réel","Code du travail R4227-39"],["Exercices d'évacuation","Rôle de chacun, point de rassemblement","Lieux de travail et ERP"]]];
+const rows=document.getElementById('rows');
+function show(k){rows.innerHTML=R[k].map(r=>`<div class="row"><div><small>${r[2]}</small><b>${r[0]}</b><br><span style="color:#676c73;font-size:.9rem">${r[1]}</span></div><span class="stamp">VÉRIFIÉ</span></div>`).join('');
+ rows.querySelectorAll('.row').forEach((r,i)=>setTimeout(()=>r.classList.add('ok'),300+i*350))}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');show(+b.dataset.k)});
+show(0);
+</script>
+</body>
+</html>
