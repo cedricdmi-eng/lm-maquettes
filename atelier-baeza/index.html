@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Baeza Sécurité | Serrurier à Narbonne, 24h/24 et 7j/7</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#14213d;--nv2:#0c1529;--br:#c9a227;--br2:#e3c45a;--cr:#f7f3ea;--cr2:#ece5d6;--mut:#5b6170}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--nv);background:var(--cr);font-size:17px;line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(2.2rem,4.4vw,3.6rem)}
+h2 i,h1 i{color:var(--br)}
+.wrap{width:min(1200px,92vw);margin:auto}
+.ey{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#9a7a12;display:inline-flex;gap:.6em;align-items:center}
+.ey svg{width:18px;height:18px}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.6em;border-radius:100px;font-weight:700;font-size:.97rem;text-decoration:none;transition:.3s;border:2px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.b-br{background:var(--br);color:var(--nv2)}.b-br:hover{background:var(--br2);transform:translateY(-2px)}
+.b-nv{background:var(--nv);color:#fff}.b-nv:hover{background:var(--br);color:var(--nv2)}
+.b-o{border-color:rgba(255,255,255,.4);color:#fff}.b-o:hover{border-color:var(--br);color:var(--br)}
+.ribbon{background:var(--br);color:var(--nv2);text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60}
+header{position:fixed;left:0;right:0;top:37px;z-index:50;transition:.35s}
+header.s{top:0;background:rgba(12,21,41,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,162,39,.3)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:92px;transition:.35s}
+header.s .hd{height:72px}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none;color:#fff}
+.mark{width:52px;height:52px;border:2px solid var(--br);border-radius:50%;display:grid;place-items:center;font-family:"DM Serif Display";font-size:1.5rem;color:var(--br);transition:.35s}
+header.s .mark{width:44px;height:44px;font-size:1.25rem}
+.logo b{font-family:"DM Serif Display";font-weight:400;font-size:1.45rem;display:block;line-height:1}
+.logo small{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--br)}
+nav.mn{display:flex;gap:2rem;align-items:center}
+nav.mn a{color:#fff;text-decoration:none;font-weight:500}
+nav.mn a:not(.btn):hover{color:var(--br)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--br);cursor:pointer;position:relative;z-index:2}
+.burger span{position:absolute;left:14px;right:14px;height:2px;background:var(--nv2);transition:.3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:23px;transform:rotate(-45deg)}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at 75% 45%,#22335c 0%,var(--nv) 40%,var(--nv2) 100%);color:#fff;overflow:hidden;display:flex;align-items:center;padding:170px 0 100px}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(201,162,39,.12) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(90deg,transparent,#000 60%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.live{display:inline-flex;align-items:center;gap:.6rem;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.4);padding:.45em 1em;border-radius:100px;font-weight:600;font-size:.88rem;color:var(--br2)}
+.live i{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pu 2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.hero h1{font-size:clamp(2.8rem,6vw,5.2rem);margin:.4em 0 .35em}
+.hero p{color:#c6cde0;font-size:1.13rem;max-width:560px;margin:0 0 2rem}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.calls{display:flex;gap:2rem;margin-top:2.6rem;flex-wrap:wrap}
+.calls a{text-decoration:none;line-height:1.2}
+.calls small{display:block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#8e98b3}
+.calls b{font-family:"DM Serif Display";font-weight:400;font-size:1.7rem;color:#fff}
+.calls a:hover b{color:var(--br)}
+.lockart{position:relative;width:min(440px,100%);aspect-ratio:1;margin:auto}
+.lockart svg{width:100%;height:100%;overflow:visible}
+.key{transform-origin:236px 232px;animation:turn 6s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes turn{0%,20%{transform:translateX(120px)}35%,45%{transform:translateX(0)}60%,75%{transform:translateX(0) rotate(90deg)}90%,100%{transform:translateX(0) rotate(0)}}
+.shackle{animation:open 6s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes open{0%,62%{transform:translateY(0)}70%,82%{transform:translateY(-26px)}92%,100%{transform:translateY(0)}}
+/* urgences */
+.sec{padding:clamp(80px,10vw,130px) 0;position:relative}
+.urg .top{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.urg .top p{color:var(--mut);margin:0;font-size:1.06rem}
+.ucards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.uc{background:#fff;border-radius:22px;padding:2.2rem;position:relative;overflow:hidden;transition:.4s}
+.uc:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(20,33,61,.4)}
+.uc .ic{width:64px;height:64px;border-radius:18px;background:var(--nv);display:grid;place-items:center;margin-bottom:1.4rem;transition:.4s}
+.uc:hover .ic{background:var(--br);transform:rotate(-8deg)}
+.uc .ic svg{width:30px;height:30px;stroke:var(--br);transition:.4s}
+.uc:hover .ic svg{stroke:var(--nv)}
+.uc h3{font-size:1.65rem;margin-bottom:.5rem}
+.uc p{color:var(--mut);margin:0}
+.uc .num{position:absolute;right:1.4rem;top:1rem;font-family:"DM Serif Display";font-size:4rem;color:var(--cr2);line-height:1}
+/* prestations */
+.pre{background:var(--nv);color:#fff}
+.pre .wrap:not(.pw){display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+.pre .ey{color:var(--br)}
+.pre p{color:#b9c1d6}
+.pre .wrap>*{min-width:0}.plist{columns:2;column-gap:2rem;list-style:none;padding:0;margin:0}
+.plist li{break-inside:avoid;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.1);display:flex;gap:.8rem;align-items:center;transition:.25s}
+.plist li:hover{color:var(--br);padding-left:.4rem}
+.plist li svg{width:18px;height:18px;stroke:var(--br);flex:none}
+.prod{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.5rem}
+.pr{border:1px solid rgba(201,162,39,.35);border-radius:18px;padding:1.4rem;text-align:center}
+.pr svg{width:42px;height:42px;stroke:var(--br);margin:0 auto .7rem;display:block}
+.pr b{font-family:"DM Serif Display";font-weight:400;font-size:1.25rem}
+/* atelier */
+.at .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.at p{color:var(--mut)}
+.at p b{color:var(--nv)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.fa{background:#fff;border-radius:16px;padding:1.3rem}
+.fa b{font-family:"DM Serif Display";font-weight:400;font-size:2.1rem;color:var(--nv);display:block;line-height:1}
+.fa span{font-size:.9rem;color:var(--mut)}
+.street{background:var(--nv);border-radius:26px;padding:2rem;color:#fff;position:relative;overflow:hidden}
+.street svg{width:100%;height:auto;display:block}
+.street .cap{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;gap:1rem;flex-wrap:wrap}
+.street .cap b{font-family:"DM Serif Display";font-weight:400;font-size:1.5rem}
+.street .cap span{color:#b9c1d6;font-size:.92rem}
+/* avis */
+.avis{background:var(--cr2)}
+.avis .wrap{text-align:center}
+.stars{display:flex;justify-content:center;gap:.3rem;margin:1.2rem 0 .4rem}
+.stars svg{width:34px;height:34px;fill:var(--br)}
+.score{font-family:"DM Serif Display";font-size:4.5rem;line-height:1}
+.score small{font-size:1.6rem;color:var(--mut)}
+.avis p.src{color:var(--mut);margin:.2rem 0 2.6rem}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;text-align:left}
+.th{background:#fff;border-radius:20px;padding:1.8rem}
+.th b{font-family:"DM Serif Display";font-weight:400;font-size:1.5rem;display:block;margin-bottom:.4rem}
+.th span{color:var(--mut);font-size:.95rem}
+.bar{height:6px;border-radius:6px;background:var(--cr2);margin-top:1rem;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--br);width:0;transition:1.4s cubic-bezier(.2,.7,.2,1)}
+.th.in .bar i{width:var(--w)}
+/* contact */
+.ct .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+.ct p{color:var(--mut)}
+.cl{display:grid;gap:.8rem;margin-top:2rem}
+.cl a,.cl div{display:flex;gap:1rem;align-items:center;background:#fff;border-radius:16px;padding:1.1rem 1.3rem;text-decoration:none;transition:.25s}
+.cl a:hover{box-shadow:0 14px 30px -20px rgba(20,33,61,.5)}
+.cl i{width:46px;height:46px;border-radius:12px;background:var(--nv);display:grid;place-items:center;flex:none}
+.cl i svg{width:22px;height:22px;stroke:var(--br)}
+.cl small{display:block;font-size:.8rem;color:var(--mut)}
+.cl b{font-size:1.1rem}
+.cl .hot{background:var(--br)}.cl .hot i{background:var(--nv2)}.cl .hot small{color:#5a4600}
+form{background:var(--nv);color:#fff;border-radius:26px;padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form h3{grid-column:1/-1;font-size:1.9rem}
+label{display:grid;gap:.35em;font-weight:500;font-size:.88rem;color:#c6cde0}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:.85em 1em;border:1px solid #2c3a5e;border-radius:12px;background:#1a2a4d;color:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--br)}
+.urgency{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.urgency label{display:block}.urgency input{display:none}
+.urgency span{display:block;text-align:center;border:1px solid #2c3a5e;border-radius:12px;padding:.8em;cursor:pointer;font-weight:600;color:#fff}
+.urgency input:checked+span{background:var(--br);border-color:var(--br);color:var(--nv2)}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:var(--nv2);color:#8e98b3;padding:2.6rem 0 6rem;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:var(--br)}
+footer nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;background:var(--nv);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center;border-radius:50%}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:var(--br)}
+.rv{opacity:0;transform:translateY(30px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.th .bar i{width:var(--w)}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:var(--nv2);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a{font-size:1.3rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .hero .wrap,.urg .top,.pre .wrap:not(.pw),.at .wrap,.ct .wrap{grid-template-columns:1fr;gap:2.5rem}
+ .lockart{width:320px}
+ .ucards,.themes{grid-template-columns:1fr}
+ .prod{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+ body{font-size:16.5px}
+ header{top:52px}
+ .ribbon{font-size:.78rem}
+ .hero{padding-top:190px}
+ .hero h1{font-size:2.7rem}
+ .lockart{width:240px}
+ .plist{columns:1}
+ .facts{grid-template-columns:1fr 1fr}
+ form{grid-template-columns:1fr;padding:1.5rem}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--nv2);padding:.6rem;gap:.6rem}
+ .mbar a{flex:1;justify-content:center;padding:.9em}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour l'Atelier Baeza Sécurité</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo"><span class="mark">B</span><span><b>Atelier Baeza</b><small>Sécurité · Narbonne</small></span></a>
+ <nav class="mn" id="mn">
+  <a href="#urgences">Urgences</a><a href="#prestations">Prestations</a><a href="#atelier">L'atelier</a><a href="#avis">Avis</a>
+  <a href="tel:+33688172752" class="btn b-br">06 88 17 27 52</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="live"><i></i>Disponible 24h/24 et 7j/7</span>
+  <h1>Votre serrurier <i>à Narbonne</i></h1>
+  <p>Porte claquée, clé cassée, serrure forcée après une effraction : l'Atelier Baeza intervient rapidement, de jour comme de nuit, et sécurise votre habitation ou votre local.</p>
+  <div class="ctas"><a href="tel:+33688172752" class="btn b-br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler maintenant</a><a href="#contact" class="btn b-o">Demander un devis</a></div>
+  <div class="calls"><a href="tel:+33688172752"><small>Urgence, mobile</small><b>06 88 17 27 52</b></a><a href="tel:+33468652005"><small>Atelier</small><b>04 68 65 20 05</b></a></div>
+ </div>
+ <div class="lockart rv" aria-hidden="true">
+  <svg viewBox="0 0 480 480">
+   <circle cx="240" cy="240" r="220" fill="none" stroke="rgba(201,162,39,.18)" stroke-dasharray="3 9"/>
+   <circle cx="240" cy="240" r="180" fill="none" stroke="rgba(201,162,39,.25)"/>
+   <g class="shackle"><path d="M170 190 v-50 a70 70 0 0 1 140 0 v50" fill="none" stroke="#c9a227" stroke-width="26" stroke-linecap="round"/></g>
+   <rect x="130" y="180" width="220" height="190" rx="34" fill="#1d2d52" stroke="#c9a227" stroke-width="4"/>
+   <rect x="150" y="200" width="180" height="150" rx="22" fill="none" stroke="rgba(201,162,39,.35)" stroke-width="2"/>
+   <circle cx="240" cy="232" r="22" fill="#0c1529" stroke="#c9a227" stroke-width="3"/>
+   <path d="M232 248 h16 l6 46 h-28z" fill="#0c1529" stroke="#c9a227" stroke-width="3"/>
+   <g class="key"><g transform="translate(240 232)"><rect x="0" y="-5" width="150" height="10" rx="3" fill="#e3c45a"/><path d="M40 5 v10 h10 v-10 M64 5 v14 h10 v-14 M88 5 v8 h10 v-8" fill="#e3c45a"/><circle cx="178" cy="0" r="30" fill="none" stroke="#e3c45a" stroke-width="12"/></g></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="sec urg" id="urgences"><div class="wrap">
+ <div class="top rv"><div><span class="ey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Dépannage en urgence</span><h2 style="margin-top:.35em">Une urgence ? <i>On arrive.</i></h2></div>
+ <p>Le dépannage en urgence est notre spécialité. Nous ouvrons les portes bloquées, réparons les coffres-forts, reproduisons les clés anciennes et posons des serrures spéciales sur mesure.</p></div>
+ <div class="ucards">
+  <div class="uc rv"><span class="num">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="1"/><circle cx="15" cy="12" r="1.2"/></svg></div><h3>Ouverture de porte</h3><p>Porte claquée ou porte blindée fermée à clé : ouverture rapide, en préservant au maximum votre serrure.</p></div>
+  <div class="uc rv"><span class="num">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="7" cy="15" r="4"/><path d="M10 12l4-4M16 6l2-2M14 8l2 2"/></svg></div><h3>Clé cassée</h3><p>Extraction de clé cassée dans le cylindre et reproduction de vos clés, même anciennes.</p></div>
+  <div class="uc rv"><span class="num">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Après effraction</h3><p>Mise en sécurité après cambriolage, réparation de serrure cassée et remplacement immédiat.</p></div>
+ </div>
+</div></section>
+
+<section class="sec pre" id="prestations"><div class="wrap">
+ <div class="rv"><span class="ey">Nos prestations</span><h2 style="margin:.35em 0 .5em">Particuliers, commerces <i>et industrie</i></h2><p>De la simple serrure à la porte industrielle, l'atelier prend en charge l'installation, le remplacement et la réparation de tous vos dispositifs de fermeture. Devis sur demande.</p><a href="#contact" class="btn b-br" style="margin-top:1rem">Demander un devis</a></div>
+ <ul class="plist rv">
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Ouverture de porte</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Ouverture de porte blindée fermée à clé</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Pose et remplacement de serrures</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Serrures 3 et 5 points</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Blindage et renfort de porte</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Extraction de clé cassée</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Sécurisation après effraction</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Réparation de serrure cassée</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Réparation de coffre-fort</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Porte de garage automatique</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Serrure de portail</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Portes coupe-feu</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Portes et serrurerie industrielles</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Volets et rideaux métalliques</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Boîtes aux lettres</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Reproduction de clés anciennes</li>
+ </ul>
+</div>
+<div class="wrap pw"><div class="prod">
+ <div class="pr rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h2"/></svg><b>Serrures électroniques</b></div>
+ <div class="pr rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4z"/></svg><b>Serrures magnétiques</b></div>
+ <div class="pr rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="12" cy="12" r="4"/></svg><b>Serrures de coffre-fort</b></div>
+ <div class="pr rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="9" y="2" width="6" height="20" rx="1"/><circle cx="12" cy="6" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="18" r="1"/></svg><b>Serrures 3 points</b></div>
+</div></div>
+</section>
+
+<section class="sec at" id="atelier"><div class="wrap">
+ <div class="rv">
+  <span class="ey">L'atelier</span>
+  <h2 style="margin:.35em 0 .5em">Au cœur de Narbonne, <i>rue Droite</i></h2>
+  <p>Installé au <b>36 rue Droite</b>, en plein centre de Narbonne, l'<b>Atelier Baeza Sécurité</b> est une entreprise artisanale certifiée, au service des particuliers comme des professionnels.</p>
+  <p>Une équipe à taille humaine, que l'on joint directement, sans plateforme ni intermédiaire.</p>
+  <div class="facts"><div class="fa"><b>2008</b><span>Création de l'atelier</span></div><div class="fa"><b>24/7</b><span>Dépannage tous les jours</span></div><div class="fa"><b>5/5</b><span>Note moyenne des avis</span></div><div class="fa"><b>Artisan</b><span>Inscrit au répertoire des métiers</span></div></div>
+ </div>
+ <div class="street rv">
+  <svg viewBox="0 0 520 300" aria-label="Illustration de la rue Droite à Narbonne">
+   <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22335c"/><stop offset="1" stop-color="#14213d"/></linearGradient></defs>
+   <rect width="520" height="300" rx="18" fill="url(#sk)"/>
+   <g fill="#0c1529" stroke="#c9a227" stroke-opacity=".5">
+    <path d="M20 300V120h80v-20h40v200z"/><path d="M150 300V90h90v210z"/><path d="M330 300V100l45-30 45 30v200z"/><path d="M430 300V130h70v170z"/>
+   </g>
+   <g fill="#c9a227" opacity=".85"><rect x="40" y="140" width="14" height="22"/><rect x="70" y="140" width="14" height="22"/><rect x="40" y="190" width="14" height="22"/><rect x="170" y="110" width="16" height="24"/><rect x="205" y="110" width="16" height="24"/><rect x="170" y="160" width="16" height="24"/><rect x="350" y="120" width="14" height="22"/><rect x="386" y="120" width="14" height="22"/><rect x="450" y="150" width="12" height="20"/></g>
+   <g><rect x="250" y="120" width="70" height="180" fill="#1d2d52" stroke="#c9a227" stroke-width="2"/><path d="M262 300v-70a23 23 0 0 1 46 0v70" fill="#0c1529" stroke="#e3c45a" stroke-width="2"/><circle cx="298" cy="266" r="3" fill="#e3c45a"/><rect x="256" y="128" width="58" height="22" fill="#c9a227"/><text x="285" y="144" text-anchor="middle" font-family="DM Serif Display" font-size="13" fill="#0c1529">BAEZA</text><text x="285" y="190" text-anchor="middle" font-family="DM Sans" font-size="20" font-weight="700" fill="#e3c45a">36</text></g>
+   <circle cx="455" cy="55" r="18" fill="#e3c45a" opacity=".9"/>
+  </svg>
+  <div class="cap"><div><b>36 rue Droite</b><br><span>11100 Narbonne, centre historique</span></div><a href="https://www.google.com/maps/search/?api=1&query=36+rue+Droite+11100+Narbonne" target="_blank" rel="noopener" class="btn b-br">Itinéraire</a></div>
+ </div>
+</div></section>
+
+<section class="sec avis" id="avis"><div class="wrap">
+ <span class="ey rv">Avis clients</span>
+ <h2 class="rv" style="margin-top:.35em">Ils nous ont fait <i>confiance</i></h2>
+ <div class="stars rv"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div>
+ <div class="score rv">5<small>/5</small></div>
+ <p class="src rv">Note moyenne de vos avis clients sur PagesJaunes</p>
+ <div class="themes">
+  <div class="th rv" style="--w:100%"><b>Rapidité et disponibilité</b><span>Interventions rapides, y compris la nuit et le dimanche.</span><div class="bar"><i></i></div></div>
+  <div class="th rv" style="--w:100%"><b>Professionnalisme</b><span>Travail soigné, ouverture sans abîmer les serrures.</span><div class="bar"><i></i></div></div>
+  <div class="th rv" style="--w:100%"><b>Recommandé</b><span>Un accueil sympathique et un bon rapport qualité-prix.</span><div class="bar"><i></i></div></div>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv"><span class="ey">Contact</span><h2 style="margin:.35em 0 .5em">Besoin d'un serrurier ? <i style="white-space:nowrap">Appelez-nous.</i></h2>
+  <p>Pour une urgence, appelez directement. Pour un devis (serrure, blindage, porte de garage, coffre-fort), laissez-nous un message.</p>
+  <div class="cl">
+   <a href="tel:+33688172752" class="hot"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Urgence 24h/24 et 7j/7</small><b>06 88 17 27 52</b></span></a>
+   <a href="tel:+33468652005"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/></svg></i><span><small>Atelier</small><b>04 68 65 20 05</b></span></a>
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Adresse</small><b>36 rue Droite, 11100 Narbonne</b></span></div>
+  </div>
+ </div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous vous rappelons rapidement'">
+  <h3>Demande de devis</h3>
+  <div class="urgency"><label><input type="radio" name="u" checked><span>Devis</span></label><label><input type="radio" name="u"><span>Rappel rapide</span></label></div>
+  <label>Nom<input required></label>
+  <label>Téléphone<input type="tel" required></label>
+  <label>Courriel<input type="email"></label>
+  <label>Commune<input></label>
+  <label class="f">Votre besoin<select><option>Serrure : pose ou remplacement</option><option>Blindage de porte</option><option>Porte de garage</option><option>Coffre-fort</option><option>Sécurisation après effraction</option><option>Autre</option></select></label>
+  <label class="f">Message<textarea rows="3"></textarea></label>
+  <button class="btn b-br" type="submit">Envoyer ma demande</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <a href="#top" class="logo"><span class="mark">B</span><span><b>Atelier Baeza</b><small>Sécurité · Narbonne</small></span></a>
+ <nav><a href="#urgences">Urgences</a><a href="#prestations">Prestations</a><a href="#atelier">L'atelier</a><a href="#contact">Contact</a></nav>
+ <span>© 2026 Atelier Baeza Sécurité · 36 rue Droite, Narbonne</span>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33688172752" class="btn b-br">Appeler 24h/24</a><a href="#contact" class="btn b-o">Devis</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#c9a227" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>40);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
