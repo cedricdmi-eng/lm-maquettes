@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Établissements Enjalbert | Construction métallique et serrurerie dans le Tarn</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,500;62..125,600;62..125,800;62..125,900&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FBD700;--y2:#E5C300;--k:#141414;--k2:#1E1E1E;--st:#8A8F96;--st2:#D9DCE0;--bg:#F2F2EF;--mut:#5c5f64}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;font-stretch:100%;color:var(--k);background:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-stretch:125%;font-weight:900;line-height:.98;margin:0;text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.4vw,3.5rem)}
+.y{color:var(--y)}.hl{background:var(--y);color:var(--k);padding:0 .15em}
+section{position:relative}
+.wrap{width:min(1240px,92vw);margin:auto}
+.tag{display:inline-flex;align-items:center;gap:.7em;font-stretch:125%;font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+.tag:before{content:"";width:14px;height:16px;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.btn{display:inline-flex;align-items:center;gap:.7em;padding:1.05em 1.7em;font-stretch:125%;font-weight:800;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:.3s;border:2px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px;transition:.3s}.btn:hover svg{transform:translateX(4px)}
+.b-y{background:var(--y);color:var(--k)}.b-y:hover{background:#fff}
+.b-k{background:var(--k);color:#fff}.b-k:hover{background:var(--y);color:var(--k)}
+.b-o{border-color:rgba(255,255,255,.5);color:#fff}.b-o:hover{border-color:var(--y);color:var(--y)}
+.ribbon{background:var(--y);color:var(--k);text-align:center;font-size:.85rem;padding:.55em 1em;position:relative;z-index:60;font-weight:500}
+header{position:fixed;top:37px;left:0;right:0;z-index:50;transition:.35s}
+header.s{top:0;background:rgba(20,20,20,.96);backdrop-filter:blur(10px);border-bottom:3px solid var(--y)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:96px;transition:.35s}
+header.s .hd{height:74px}
+.logo img{height:62px;width:auto;transition:.35s}header.s .logo img{height:48px}
+nav.mn{display:flex;gap:2rem;align-items:center}
+nav.mn a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;font-stretch:110%}
+nav.mn a:not(.btn):hover{color:var(--y)}
+.burger{display:none;width:48px;height:48px;border:0;background:var(--y);cursor:pointer;position:relative;z-index:2;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.burger span{position:absolute;left:14px;right:14px;height:2.5px;background:var(--k);transition:.3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:23px;transform:rotate(-45deg)}
+/* hero */
+.hero{min-height:100vh;min-height:100svh;color:#fff;display:flex;align-items:center;overflow:hidden;padding:170px 0 110px;background:var(--k)}
+.hero .bg{position:absolute;inset:0;background:url(img/hangar-rouge.webp) 70% center/cover;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,20,20,.96) 0%,rgba(20,20,20,.85) 40%,rgba(20,20,20,.25) 75%,rgba(20,20,20,.35) 100%)}
+.hero .grid{position:absolute;inset:0;z-index:1;background-image:linear-gradient(rgba(251,215,0,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(251,215,0,.07) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000 30%,transparent 70%);-webkit-mask-image:linear-gradient(90deg,#000 30%,transparent 70%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .in{max-width:720px}
+.hero h1{font-size:clamp(2.4rem,5vw,4.3rem);margin:.45em 0 .45em;font-stretch:112%}
+.hero p{font-size:1.12rem;color:#d5d5d5;max-width:600px;margin:0 0 2rem}
+.hero p b{color:#fff}
+.ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.hexes{position:absolute;right:4vw;bottom:70px;z-index:2;display:flex;gap:10px}
+.hx{width:118px;height:136px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:rgba(20,20,20,.75);backdrop-filter:blur(6px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 10px;border:0}
+.hx.y{background:var(--y);color:var(--k)}
+.hx b{font-stretch:105%;font-weight:900;font-size:.95rem;line-height:1.05;text-transform:uppercase}
+.hx span{font-size:.74rem;line-height:1.25;margin-top:.3em;opacity:.85}
+.hx:nth-child(2){margin-top:68px}
+/* intro */
+.sec{padding:clamp(80px,10vw,130px) 0}
+.intro .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.intro p{color:var(--mut);font-size:1.05rem}
+.intro p b{color:var(--k)}
+.depts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.depts span{background:var(--bg);font-weight:600;font-size:.9rem;padding:.35em .85em;border-left:3px solid var(--y)}
+.stack{position:relative;padding:0 0 60px 60px}
+.stack .a{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stack .b{position:absolute;left:0;bottom:0;width:48%;aspect-ratio:4/3;object-fit:cover;border:8px solid #fff;box-shadow:0 30px 50px -30px rgba(0,0,0,.5)}
+.stack:before{content:"";position:absolute;right:-24px;top:-24px;width:140px;height:160px;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);z-index:-1}
+/* services */
+.svc{background:var(--k);color:#fff;overflow:hidden}
+.svc .top{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:end;margin-bottom:3.5rem}
+.svc .top p{color:#b4b4b4;margin:0}
+.svc .top p b{color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#2b2b2b;border:2px solid #2b2b2b}
+.card{background:var(--k);position:relative;overflow:hidden;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;transition:.4s}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.0;transition:.6s;transform:scale(1.08)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,.2),rgba(20,20,20,.92));opacity:0;transition:.5s}
+.card:hover img{opacity:1;transform:none}.card:hover:after{opacity:1}
+.card>*:not(img){position:relative;z-index:2}
+.card .n{position:absolute;top:1.6rem;right:1.8rem;font-stretch:125%;font-weight:900;font-size:3.4rem;color:#262626;transition:.4s;z-index:2}
+.card:hover .n{color:var(--y)}
+.card i{width:56px;height:64px;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;margin-bottom:auto}
+.card i svg{width:26px;height:26px;stroke:var(--k)}
+.card h3{font-size:1.5rem;margin:1.4rem 0 .5rem}
+.card p{color:#b9b9b9;margin:0;font-size:.98rem}
+.card p b{color:#fff}
+/* offre */
+.offre .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:4rem;align-items:center}
+.sw{display:inline-flex;background:var(--bg);padding:5px;margin:1.6rem 0 1.4rem}
+.sw button{font:inherit;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:.85rem;letter-spacing:.05em;border:0;background:none;padding:.85em 1.4em;cursor:pointer;transition:.3s}
+.sw button.on{background:var(--k);color:var(--y)}
+.pane{display:none;animation:fd .5s}
+.pane.on{display:block}
+@keyframes fd{from{opacity:0;transform:translateY(10px)}}
+.pane p{color:var(--mut);font-size:1.06rem}
+.pane p b{color:var(--k)}
+.pane ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.pane li{display:flex;gap:.6rem;align-items:center;font-weight:600}
+.pane li:before{content:"";width:12px;height:14px;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);flex:none}
+.offre figure{margin:0;position:relative}
+.offre figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:opacity .4s}
+.offre figure figcaption{position:absolute;left:0;bottom:0;background:var(--y);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:.85rem;padding:.6em 1em}
+/* process */
+.proc{background:var(--bg)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:3rem;counter-reset:s}
+.st{background:#fff;padding:2rem 1.6rem;position:relative;border-top:4px solid var(--k);transition:.3s}
+.st:hover{border-color:var(--y);transform:translateY(-6px)}
+.st:before{counter-increment:s;content:"0" counter(s);font-stretch:125%;font-weight:900;font-size:2.6rem;color:var(--st2);display:block;line-height:1;margin-bottom:.6rem}
+.st h3{font-size:1.15rem;margin-bottom:.5rem}
+.st p{color:var(--mut);margin:0;font-size:.96rem}
+.bar{height:6px;background:repeating-linear-gradient(-45deg,var(--y) 0 14px,var(--k) 14px 28px);margin-top:3.5rem}
+/* zone */
+.zone{background:var(--k);color:#fff}
+.zone .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.zone p{color:#b4b4b4}.zone p b{color:#fff}
+.hm{display:grid;grid-template-columns:repeat(4,110px);grid-auto-rows:96px;justify-content:center;margin:0 auto}
+.hm div{width:110px;height:126px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#262626;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transition:.3s;font-stretch:110%}
+.hm div:hover{background:#333}
+.hm div b{font-stretch:125%;font-weight:900;font-size:1.3rem}
+.hm div span{font-size:.72rem;color:#aaa;line-height:1.2;padding:0 8px}
+.hm .c{background:var(--y);color:var(--k)}.hm .c span{color:#3a3300}
+.hm .o{margin-left:55px}
+.zcta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.6rem}
+/* contact */
+.ct .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:4rem;align-items:start}
+.ct p{color:var(--mut)}.ct p b{color:var(--k)}
+.cl{display:grid;gap:0;margin-top:2rem;border-top:2px solid var(--k)}
+.cl a,.cl div{display:flex;gap:1rem;align-items:center;padding:1.1rem 0;border-bottom:1px solid var(--st2);text-decoration:none}
+.cl i{width:44px;height:50px;background:var(--k);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;flex:none}
+.cl i svg{width:20px;height:20px;stroke:var(--y)}
+.cl small{display:block;color:var(--mut);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.cl b{font-size:1.08rem}
+.cl a:hover b{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px}
+form{background:var(--k);color:#fff;padding:2.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;position:relative}
+form:before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:repeating-linear-gradient(-45deg,var(--y) 0 14px,var(--k) 14px 28px)}
+form h3{grid-column:1/-1;font-size:1.7rem}
+label{display:grid;gap:.35em;font-weight:600;font-size:.88rem;color:#ccc}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-weight:400;padding:.85em 1em;border:1px solid #3a3a3a;background:#1f1f1f;color:#fff;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--y)}
+.who{grid-column:1/-1;display:flex;gap:.5rem}
+.who label{display:block;flex:1}
+.who input{display:none}
+.who span{display:block;text-align:center;border:1px solid #3a3a3a;padding:.75em;cursor:pointer;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:.8rem;color:#fff}
+.who input:checked+span{background:var(--y);color:var(--k);border-color:var(--y)}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:#0c0c0c;color:#9a9a9a;padding:3.5rem 0 6rem;font-size:.92rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+footer img{height:64px;width:auto;margin-bottom:1rem}
+footer h4{font-stretch:125%;text-transform:uppercase;color:#fff;margin:0 0 .9em;font-size:.95rem}
+footer a{display:block;text-decoration:none;margin:.3em 0}footer a:hover{color:var(--y)}
+.cp{grid-column:1/-1;border-top:1px solid #222;padding-top:1.3rem;font-size:.84rem}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;background:var(--k);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center;border-radius:50%}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:var(--y)}
+.rv{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:1280px){.hexes{display:none}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:var(--k);flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a{font-size:1.4rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .hexes{display:none}
+ .intro .wrap,.svc .top,.offre .wrap,.zone .wrap,.ct .wrap{grid-template-columns:1fr;gap:2.5rem}
+ .cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+ footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+ body{font-size:16px}
+ .hero h1{font-size:2.05rem;font-stretch:100%}
+ h2{font-size:1.85rem;hyphens:auto}
+ .wrap>*{min-width:0}
+ header{top:52px}
+ .ribbon{font-size:.78rem}
+ .logo img{height:46px}
+ .hero{padding-top:180px}
+ .hero:before{background:linear-gradient(180deg,rgba(20,20,20,.82),rgba(20,20,20,.9))}
+ .stack{padding:0 0 40px 30px}.stack:before{width:90px;height:104px;right:-8px}
+ .cards,.steps,footer .wrap{grid-template-columns:1fr}
+ .card{min-height:260px}
+ .card img{opacity:.35;transform:none}.card:after{opacity:.9}
+ .pane ul{grid-template-columns:1fr}
+ .sw{display:flex}.sw button{flex:1;padding:.85em .6em;font-size:.78rem}
+ .hm{grid-template-columns:repeat(4,78px);grid-auto-rows:68px}
+ .hm div{width:78px;height:90px}.hm .o{margin-left:39px}
+ .hm div b{font-size:1rem}.hm div span{font-size:.6rem}
+ form{grid-template-columns:1fr;padding:1.6rem}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--k);padding:.6rem;gap:.6rem}
+ .mbar a{flex:1;justify-content:center;padding:.9em}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour les Établissements Enjalbert</div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo"><img src="img/logo-blanc.png" alt="Établissements Enjalbert, constructions métalliques agricoles, industrielles et bâtiments en kit" width="173" height="62"></a>
+ <nav class="mn" id="mn">
+  <a href="#entreprise">L'entreprise</a><a href="#prestations">Prestations</a><a href="#offre">Pros et particuliers</a><a href="#zone">Zone</a>
+  <a href="#contact" class="btn b-y">Devis gratuit</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg"></div><div class="grid"></div>
+ <div class="wrap"><div class="in">
+  <span class="tag">Expertise métallique</span>
+  <h1>Construction métallique et serrurerie <span class="y">dans le Tarn et en Occitanie</span></h1>
+  <p>Bienvenue aux <b>Établissements Enjalbert</b>. Situés à <b>Lombers</b>, nous sommes spécialisés dans la <b>fabrication de constructions métalliques</b>, les <b>couvertures métalliques</b> et la <b>serrurerie</b>. Nous accompagnons les particuliers et les professionnels pour des projets sur-mesure ou en kit.</p>
+  <div class="ctas"><a href="#contact" class="btn b-y">Demander un devis gratuit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="tel:+33563555610" class="btn b-o">05 63 55 56 10</a></div>
+ </div></div>
+ <div class="hexes" aria-hidden="true">
+  <div class="hx y"><b>Sur-mesure</b><span>ou en kit</span></div>
+  <div class="hx"><b>Lombers</b><span>Atelier dans le Tarn</span></div>
+  <div class="hx y"><b>Conception</b><span>à la pose</span></div>
+ </div>
+</section>
+
+<section class="sec intro" id="entreprise"><div class="wrap">
+ <div class="rv">
+  <span class="tag">Notre entreprise</span>
+  <h2 style="margin:.4em 0 .5em">Votre constructeur de charpentes métalliques <span class="hl">à Lombers</span></h2>
+  <p>Depuis de nombreuses années, les <b>Établissements Enjalbert</b> mettent leur savoir-faire au service de vos projets de construction. Basée dans le <b>Tarn (81)</b>, notre entreprise familiale intervient avec réactivité et professionnalisme dans les départements limitrophes.</p>
+  <p>Que vous ayez besoin d'un <b>bâtiment agricole</b> robuste ou d'un local <b>industriel fonctionnel</b>, nous maîtrisons l'intégralité de la chaîne, de la conception à la pose. Notre expertise couvre la fabrication de constructions métalliques traditionnelles ainsi que les solutions modernes de <b>bâtiments en kit</b>. Nous nous engageons à fournir des structures durables, respectant les normes en vigueur et parfaitement adaptées à vos exigences climatiques et géographiques.</p>
+  <div class="depts"><span>Tarn</span><span>Aveyron</span><span>Aude</span><span>Hérault</span><span>Gers</span><span>Haute-Garonne</span></div>
+ </div>
+ <div class="stack rv"><img class="a" src="img/structure.webp" alt="Charpente métallique en cours de montage" loading="lazy"><img class="b" src="img/bardage-bois.webp" alt="Bâtiment agricole avec bardage bois" loading="lazy"></div>
+</div></section>
+
+<section class="sec svc" id="prestations"><div class="wrap">
+ <div class="top rv"><div><span class="tag" style="color:#fff">Prestations</span><h2 style="margin-top:.4em">Des solutions complètes pour <span class="y">l'enveloppe de votre bâtiment</span></h2></div><p>Nous proposons une <b>gamme étendue</b> de services pour garantir la longévité et l'esthétique de vos structures. De la structure porteuse aux finitions, découvrez nos domaines d'intervention privilégiés dans tout le Tarn et l'Occitanie.</p></div>
+ <div class="cards">
+  <article class="card rv"><img src="img/batiment-beige.webp" alt="" loading="lazy"><span class="n">01</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21V9l9-6 9 6v12M3 21h18M8 21v-7h8v7"/></svg></i><h3>Bâtiments</h3><p>Structures robustes pour <b>l'agricole</b> et <b>l'industriel</b>, en modèles standards ou totalement sur-mesure.</p></article>
+  <article class="card rv"><img src="img/stockage.webp" alt="" loading="lazy"><span class="n">02</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M2 12l10-8 10 8M5 10v10h14V10M8 14h8M8 17h8"/></svg></i><h3>Couverture</h3><p>Installation de toitures résistantes en <b>fibrociment</b>, <b>bac-acier</b> ou <b>panneaux sandwich</b>.</p></article>
+  <article class="card rv"><img src="img/bardage-bois.webp" alt="" loading="lazy"><span class="n">03</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 3v18M9 3v18M14 3v18M19 3v18"/></svg></i><h3>Bardage</h3><p>Habillage de façades esthétiques en <b>simple peau</b> ou <b>double peau</b> pour protection.</p></article>
+  <article class="card rv"><img src="img/elevage.webp" alt="" loading="lazy"><span class="n">04</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3v18M5 7l7 5 7-5M5 17l7-5 7 5"/></svg></i><h3>Isolation</h3><p>Solutions thermiques performantes garantissant le <b>confort</b> et <b>l'efficacité énergétique</b> de vos locaux.</p></article>
+  <article class="card rv"><img src="img/kit.webp" alt="" loading="lazy"><span class="n">05</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></svg></i><h3>Serrurerie</h3><p>Travaux de métallerie fine pour <b>sécuriser</b> et embellir vos espaces professionnels et privés.</p></article>
+  <article class="card rv"><img src="img/ossature.webp" alt="" loading="lazy"><span class="n">06</span><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21l6-6M14 4l6 6-9 9-6-6zM16 2l6 6"/></svg></i><h3>Notre métier</h3><p>Une <b>expertise globale</b> de la conception à la pose pour tous vos projets.</p></article>
+ </div>
+</div></section>
+
+<section class="sec offre" id="offre"><div class="wrap">
+ <div class="rv">
+  <span class="tag">Pour qui ?</span>
+  <h2 style="margin-top:.4em">Une offre adaptée aux besoins du Tarn <span class="hl">et de l'Aveyron</span></h2>
+  <div class="sw" id="sw"><button class="on" data-p="0">Professionnels</button><button data-p="1">Particuliers</button></div>
+  <div class="pane on"><p>Notre polyvalence nous permet de répondre à une grande variété de demandes. Pour les <b>professionnels</b>, nous réalisons des hangars de stockage, des <b>bâtiments d'élevage</b> et des <b>structures industrielles complexes</b>. Nous comprenons les impératifs de délais et de solidité nécessaires à votre activité.</p><ul><li>Hangars de stockage</li><li>Bâtiments d'élevage</li><li>Structures industrielles</li><li>Couverture et bardage</li></ul></div>
+  <div class="pane"><p>Pour les <b>particuliers</b>, nous proposons des solutions de <b>bâtiments en kit</b> faciles à monter, des garages, ou des travaux de <b>serrurerie</b> sur-mesure pour votre habitation. Quelle que soit l'envergure du chantier, nous intervenons avec la même rigueur à Albi, Castres, Toulouse et Montauban.</p><ul><li>Bâtiments en kit</li><li>Garages</li><li>Serrurerie sur-mesure</li><li>Albi, Castres, Toulouse, Montauban</li></ul></div>
+ </div>
+ <figure class="rv"><img id="oimg" src="img/elevage.webp" alt="Bâtiment d'élevage" loading="lazy"><figcaption id="ocap">Bâtiment d'élevage</figcaption></figure>
+</div></section>
+
+<section class="sec proc"><div class="wrap">
+ <div class="rv" style="max-width:760px"><span class="tag">Notre métier</span><h2 style="margin-top:.4em">De la conception <span class="hl">à la pose</span></h2></div>
+ <div class="steps">
+  <div class="st rv"><h3>Conception</h3><p>Étude de votre projet, de vos contraintes climatiques et géographiques, et des normes en vigueur.</p></div>
+  <div class="st rv"><h3>Fabrication</h3><p>Constructions métalliques fabriquées dans notre atelier de Lombers, sur-mesure ou en kit.</p></div>
+  <div class="st rv"><h3>Livraison</h3><p>Nos équipes sillonnent les routes du grand sud-ouest pour acheminer vos structures.</p></div>
+  <div class="st rv"><h3>Pose</h3><p>Montage, couverture, bardage, isolation et serrurerie : une seule entreprise du début à la fin.</p></div>
+ </div>
+ <div class="bar"></div>
+</div></section>
+
+<section class="sec zone" id="zone"><div class="wrap">
+ <div class="rv"><span class="tag" style="color:#fff">Zone d'intervention</span><h2 style="margin:.4em 0 .5em">Nous nous déplaçons dans <span class="y">tout le grand sud-ouest</span></h2>
+  <p>Les <b>Établissements Enjalbert</b> sont fiers de leur ancrage local. Bien que notre atelier soit situé à <b>Lombers</b>, nos équipes sillonnent les routes pour assembler vos constructions métalliques.</p>
+  <p>Nous couvrons principalement le <b>Tarn</b>, mais aussi la Haute-Garonne, l'Hérault, l'Aude, l'Aveyron, le Tarn-et-Garonne et le Gers. N'hésitez pas à nous contacter pour vérifier si votre chantier se situe dans notre périmètre d'action.</p>
+  <div class="zcta"><a href="#contact" class="btn b-y">Vérifier mon secteur</a></div>
+ </div>
+ <div class="hm rv" aria-label="Départements couverts">
+  <div class="o"><b>82</b><span>Tarn-et-Garonne</span></div><div><b>12</b><span>Aveyron</span></div><div style="visibility:hidden"></div><div style="visibility:hidden"></div>
+  <div><b>32</b><span>Gers</span></div><div><b>31</b><span>Haute-Garonne</span></div><div class="c"><b>81</b><span>Tarn · Lombers</span></div><div style="visibility:hidden"></div>
+  <div class="o" style="visibility:hidden"></div><div><b>11</b><span>Aude</span></div><div><b>34</b><span>Hérault</span></div>
+ </div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv"><span class="tag">Contact</span><h2 style="margin:.4em 0 .5em">Prêt à lancer votre <span class="hl">construction métallique ?</span></h2>
+  <p>Que vous ayez besoin d'une structure <b>sur-mesure</b> ou d'une rénovation, notre équipe est à votre écoute. Nous intervenons rapidement dans l'Aveyron, la Haute-Garonne et tout le Tarn pour étudier votre demande.</p>
+  <div class="cl">
+   <a href="tel:+33563555610"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Téléphone</small><b>05 63 55 56 10</b></span></a>
+   <a href="mailto:enjalbert.compta@gmail.com"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg></i><span><small>Courriel</small><b>enjalbert.compta@gmail.com</b></span></a>
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Atelier</small><b>16 bis Plaine de Balmes, 81120 Lombers</b></span></div>
+  </div>
+ </div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, nous vous rappelons rapidement'">
+  <h3>Demander un devis gratuit</h3>
+  <div class="who"><label><input type="radio" name="w" checked><span>Professionnel</span></label><label><input type="radio" name="w"><span>Particulier</span></label></div>
+  <label>Nom<input required></label>
+  <label>Téléphone<input type="tel" required></label>
+  <label>Courriel<input type="email"></label>
+  <label>Commune du chantier<input></label>
+  <label class="f">Type de projet<select><option>Bâtiment agricole</option><option>Bâtiment industriel</option><option>Bâtiment en kit</option><option>Couverture ou bardage</option><option>Isolation</option><option>Serrurerie</option></select></label>
+  <label class="f">Dimensions, usage, délais<textarea rows="4"></textarea></label>
+  <button class="btn b-y" type="submit">Envoyer ma demande</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><img src="img/logo-blanc.png" alt="Établissements Enjalbert"><p>Spécialiste en construction métallique et serrurerie dans le Tarn et en Occitanie, Enjalbert Construction garantit des solutions fiables, durables et sur mesure.</p></div>
+ <div><h4>Prestations</h4><a href="#prestations">Bâtiments</a><a href="#prestations">Couverture</a><a href="#prestations">Bardage</a><a href="#prestations">Isolation</a><a href="#prestations">Serrurerie</a></div>
+ <div><h4>Contact</h4><a href="tel:+33563555610">05 63 55 56 10</a><a href="mailto:enjalbert.compta@gmail.com">enjalbert.compta@gmail.com</a><span>16 bis Plaine de Balmes<br>81120 Lombers</span></div>
+ <div class="cp">Tous droits réservés © 2026 Enjalbert Construction</div>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33563555610" class="btn b-o">Appeler</a><a href="#contact" class="btn b-y">Devis</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#FBD700" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>40);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const P=[['elevage','Bâtiment d\'élevage'],['kit','Bâtiment en kit, prêt à livrer']],panes=document.querySelectorAll('.pane'),oi=document.getElementById('oimg');
+document.querySelectorAll('#sw button').forEach(b=>b.onclick=()=>{const i=+b.dataset.p;document.querySelectorAll('#sw button').forEach(x=>x.classList.toggle('on',x===b));panes.forEach((p,j)=>p.classList.toggle('on',i===j));oi.style.opacity=0;setTimeout(()=>{oi.src='img/'+P[i][0]+'.webp';document.getElementById('ocap').textContent=P[i][1];oi.style.opacity=1},250)});
+</script>
+</body>
+</html>
