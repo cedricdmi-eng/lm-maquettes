@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>2iP Énergie · Aperçu de la page d'accueil</title>
+<meta name="description" content="2iP Énergie, électricien en Occitanie et PACA : électricité générale, panneaux photovoltaïques, bornes IRVE, éclairage paysager et courant faible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#172B6E;--navy2:#0E1C4C;--navy3:#08122F;--silver:#C9CFDB;--silver2:#EEF1F6;--ink:#101A33;--muted:#5E6880;--line:rgba(23,43,110,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+section{position:relative}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,3.8vw,3.2rem)}
+.eye{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+.eye:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 5px rgba(23,43,110,.12)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:14px;font-family:Sora,sans-serif;font-weight:600;font-size:.98rem;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .25s,background .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-n{background:var(--navy);color:#fff;box-shadow:0 16px 34px -16px rgba(23,43,110,.9)}
+.btn-n:hover{background:var(--navy2)}
+.btn-w{background:#fff;color:var(--navy)}
+.btn-gl{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px)}
+.btn-gl:hover{background:rgba(255,255,255,.22)}
+
+.ribbon{background:var(--navy);color:#fff;font-size:.8rem;text-align:center;padding:8px 12px;position:relative;z-index:9}
+.top{position:absolute;top:36px;left:0;right:0;z-index:8}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px}
+.top.fixed{position:fixed;top:0;background:rgba(8,18,47,.9);backdrop-filter:blur(14px);animation:sd .35s}
+@keyframes sd{from{transform:translateY(-100%)}to{transform:none}}
+.brand img{height:70px;width:auto;transition:height .3s}
+.top.fixed .brand img{height:50px}
+.nav{display:flex;gap:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px;border-radius:16px;backdrop-filter:blur(10px)}
+.nav a{color:#fff;text-decoration:none;font-weight:500;font-size:.94rem;padding:9px 16px;border-radius:11px;transition:background .25s}
+.nav a:hover{background:rgba(255,255,255,.14)}
+.right{display:flex;gap:10px;align-items:center}
+.btn-sm{padding:12px 20px;font-size:.92rem}
+.burger{display:none;width:48px;height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);position:relative;cursor:pointer;z-index:10}
+.burger i{position:absolute;left:14px;right:14px;height:2px;background:#fff;transition:.3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
+body.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.open .burger i:nth-child(2){opacity:0}
+body.open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:7;background:var(--navy3);display:flex;flex-direction:column;justify-content:center;padding:100px 30px 40px;opacity:0;pointer-events:none;transition:opacity .35s}
+body.open{overflow:hidden}body.open .panel{opacity:1;pointer-events:auto}
+.panel a.l{color:#fff;font-family:Sora,sans-serif;font-weight:700;font-size:1.9rem;text-decoration:none;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.panel .btn{margin-top:26px}
+
+/* héros */
+.hero{min-height:100vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--navy3);color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 28s ease-out forwards}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,18,47,.85),rgba(8,18,47,.35) 60%,rgba(8,18,47,.1)),linear-gradient(180deg,rgba(8,18,47,.7) 0%,rgba(8,18,47,.1) 30%,rgba(8,18,47,.3) 55%,rgba(8,18,47,.95) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:180px;padding-bottom:70px;display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.4rem,4.8vw,4.3rem);font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#fff,var(--silver));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.85);max-width:600px;margin:22px 0 30px}
+.hero .eye{color:#DCE3F3}
+.hero .eye:before{background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.18)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.glass{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);border-radius:24px;padding:26px;display:grid;gap:16px}
+.glass .row{display:flex;gap:14px;align-items:center}
+.glass i{width:46px;height:46px;border-radius:14px;background:#fff;color:var(--navy);display:grid;place-items:center;flex:none}
+.glass svg{width:22px;height:22px}
+.glass b{display:block;font-family:Sora,sans-serif;font-size:1.05rem}
+.glass small{color:rgba(255,255,255,.72)}
+
+/* intro */
+.intro{padding:110px 0 90px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro h2{margin:16px 0 20px}
+.intro p{color:var(--muted);font-size:1.07rem;margin:0}
+.big15{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3}
+.big15 img{width:100%;height:100%;object-fit:cover}
+.big15 .badge{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:20px;padding:18px 22px;display:flex;gap:16px;align-items:center;box-shadow:0 20px 40px -20px rgba(8,18,47,.6)}
+.big15 .badge b{font-family:Sora,sans-serif;font-size:2.6rem;color:var(--navy);line-height:1}
+.big15 .badge span{font-weight:600;color:var(--muted);font-size:.92rem;line-height:1.3}
+
+/* métiers en onglets */
+.trades{background:var(--silver2);padding:110px 0}
+.thead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.thead h2{max-width:640px;margin-top:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{border:1px solid var(--line);background:#fff;color:var(--ink);font:600 .95rem Sora,sans-serif;padding:13px 18px;border-radius:12px;cursor:pointer;display:flex;align-items:center;gap:10px;transition:.25s}
+.tabs button svg{width:18px;height:18px;color:var(--navy)}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabs button.on svg{color:#fff}
+.stage{display:grid;grid-template-columns:1.25fr 1fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(8,18,47,.6);min-height:460px}
+.stage .ph{position:relative;overflow:hidden;background:var(--navy3)}
+.stage .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s}
+.stage .ph img.on{opacity:1;transform:none}
+.stage .tx{padding:50px 46px;display:flex;flex-direction:column;justify-content:center}
+.pane{display:none;animation:fi .5s}
+.pane.on{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.pane .n{font-family:Sora,sans-serif;font-weight:800;color:var(--silver);font-size:1rem}
+.pane h3{font-size:2rem;margin:8px 0 14px;color:var(--navy)}
+.pane p{color:var(--muted);margin:0 0 20px}
+.pane ul{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px}
+.pane li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.pane li:before{content:"";width:20px;height:20px;flex:none;margin-top:3px;border-radius:6px;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* engagements */
+.why{padding:110px 0}
+.why .head{text-align:center;max-width:760px;margin:0 auto 56px}
+.why .head h2{margin:16px 0 16px}
+.why .head p{color:var(--muted);margin:0;font-size:1.06rem}
+.wgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wc{border:1px solid var(--line);border-radius:24px;padding:34px 30px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.wc:before{content:"";position:absolute;right:-60px;top:-60px;width:160px;height:160px;border-radius:50%;background:var(--silver2);transition:transform .5s}
+.wc:hover{transform:translateY(-8px);box-shadow:0 30px 60px -36px rgba(8,18,47,.5);border-color:transparent}
+.wc:hover:before{transform:scale(2.6)}
+.wc>*{position:relative}
+.wc i{width:58px;height:58px;border-radius:16px;background:var(--navy);color:#fff;display:grid;place-items:center;margin-bottom:22px}
+.wc svg{width:28px;height:28px}
+.wc h3{font-size:1.35rem;margin-bottom:10px;color:var(--navy)}
+.wc p{margin:0;color:var(--muted)}
+
+/* nuit */
+.night{background:var(--navy3);color:#fff;padding:110px 0;overflow:hidden}
+.night .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:50px}
+.night figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
+.night figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.night figure:hover img{transform:scale(1.05)}
+.night figcaption{position:absolute;left:14px;bottom:14px;background:rgba(8,18,47,.7);backdrop-filter:blur(8px);padding:7px 14px;border-radius:10px;font-size:.86rem;font-weight:500}
+.n1{grid-column:span 7;height:420px}.n2{grid-column:span 5;height:420px}.n3{grid-column:span 5;height:320px}.n4{grid-column:span 7;height:320px}
+.night h2{max-width:720px;margin-top:16px}
+.night .eye{color:#DCE3F3}.night .eye:before{background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.15)}
+.night p.s{color:rgba(255,255,255,.72);max-width:640px;margin:16px 0 0}
+
+/* contact */
+.contact{padding:110px 0;background:linear-gradient(180deg,var(--silver2),#fff)}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+.contact h2{margin:16px 0 18px}
+.contact p{color:var(--muted);margin:0 0 28px}
+.cards{display:grid;gap:12px}
+.cards a,.cards div{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);text-decoration:none;transition:border-color .25s}
+.cards a:hover{border-color:var(--navy)}
+.cards i{width:46px;height:46px;border-radius:14px;background:var(--silver2);color:var(--navy);display:grid;place-items:center;flex:none}
+.cards svg{width:21px;height:21px}
+.cards small{display:block;color:var(--muted);font-size:.82rem}
+.cards b{font-family:Sora,sans-serif;font-weight:600}
+form{background:#fff;border-radius:26px;padding:36px;box-shadow:0 40px 80px -50px rgba(8,18,47,.6);display:grid;gap:14px;border:1px solid var(--line)}
+form h3{font-size:1.4rem;color:var(--navy);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form input,form select,form textarea{width:100%;padding:15px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--silver2);font:500 1rem "DM Sans",sans-serif;color:var(--ink);outline:none}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--navy);background:#fff}
+form textarea{min-height:110px;resize:vertical}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:flex;align-items:center;gap:8px;padding:9px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:.92rem;font-weight:500;cursor:pointer}
+.chk input{width:auto;accent-color:var(--navy)}
+form .btn{width:100%}
+
+footer{background:var(--navy3);color:rgba(255,255,255,.7);padding:50px 0 100px;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:64px}
+footer p{margin:0}
+
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;border:0;background:var(--navy);color:#fff;cursor:pointer;z-index:6;opacity:0;transform:translateY(20px);transition:.35s;display:grid;place-items:center}
+.totop.on{opacity:1;transform:none}
+.totop svg.r{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.a{width:20px;height:20px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1080px){.nav{display:none}.burger{display:block}.right .btn{display:none}}
+@media(max-width:980px){
+ .hero .wrap,.intro .grid,.cgrid{grid-template-columns:1fr}
+ .stage{grid-template-columns:1fr}.stage .ph{height:320px}
+ .wgrid{grid-template-columns:1fr}
+ .n1,.n2,.n3,.n4{grid-column:span 12;height:280px}
+}
+@media(max-width:640px){
+ .brand img{height:54px}
+ .hero .wrap{padding-top:140px;padding-bottom:40px}
+ .hero:after{background:linear-gradient(180deg,rgba(8,18,47,.8),rgba(8,18,47,.5) 40%,rgba(8,18,47,.96) 80%)}
+ .intro,.why,.trades,.night,.contact{padding:80px 0}
+ .stage .tx{padding:30px 22px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin-left:-24px;margin-right:-24px;padding:0 24px 6px}
+ .tabs button{flex:none}
+ form{padding:24px 18px}.two{grid-template-columns:1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;box-shadow:0 -10px 30px -14px rgba(8,18,47,.4);padding:10px 12px;gap:10px}
+ .mbar a{flex:1;padding:14px 8px}
+ .mbar .o{background:var(--silver2);color:var(--navy)}
+ .totop{bottom:84px;right:14px;width:48px;height:48px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>2iP Énergie</b></div>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#accueil"><img src="img/logo-blanc.webp" alt="2iP Énergie"></a>
+  <nav class="nav"><a href="#metiers">Nos métiers</a><a href="#engagements">Engagements</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
+  <div class="right">
+   <a class="btn btn-w btn-sm" href="#contact">Demander un devis</a>
+   <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<div class="panel">
+ <a class="l" href="#metiers">Nos métiers</a><a class="l" href="#engagements">Engagements</a><a class="l" href="#realisations">Réalisations</a><a class="l" href="#contact">Contact</a>
+ <a class="btn btn-w" href="#contact">Demander un devis</a>
+</div>
+
+<section class="hero" id="accueil">
+ <img class="bg" src="img/facade.webp" alt="Mise en lumière d'une façade en pierre par 2iP Énergie">
+ <div class="wrap">
+  <div>
+   <span class="eye">Électricien en Occitanie et PACA</span>
+   <h1 style="margin-top:18px">Votre partenaire pour l'installation électrique <em>en Occitanie</em></h1>
+   <p class="lead">Avec une équipe d'électriciens certifiés, nous assurons des travaux de qualité supérieure, adaptés à vos besoins spécifiques, pour garantir votre sécurité et votre satisfaction.</p>
+   <div class="cta">
+    <a class="btn btn-w" href="#contact">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn-gl" href="tel:+33665010016">06 65 01 00 16</a>
+   </div>
+  </div>
+  <div class="glass">
+   <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M3 10h18M9 4v12M15 4v12M12 16v4M8 20h8"/></svg></i><div><b>Panneaux photovoltaïques</b><small>Produisez votre énergie</small></div></div>
+   <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V6a2 2 0 012-2h6a2 2 0 012 2v14M3 20h14M15 9h2a2 2 0 012 2v4a1 1 0 002 0V8l-3-3M10 8l-2 4h4l-2 4"/></svg></i><div><b>Bornes de recharge IRVE</b><small>Pour particuliers et pros</small></div></div>
+   <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V17h8v-2.3A7 7 0 0012 2z"/></svg></i><div><b>Éclairage et domotique</b><small>Intérieur et paysager</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="intro">
+ <div class="wrap grid">
+  <div class="rv">
+   <span class="eye">2iP Énergie</span>
+   <h2>Créer des espaces modernes grâce à nos solutions électriques</h2>
+   <p>2iP Énergie transforme vos espaces avec des installations électriques innovantes et fiables. Nous travaillons dans toute l'Occitanie et le PACA : notre équipe d'experts s'engage à fournir des solutions sur mesure pour chaque projet, assurant efficacité et sécurité.</p>
+  </div>
+  <div class="big15 rv">
+   <img src="img/pv-ventoux.webp" alt="Panneaux photovoltaïques face au mont Ventoux" loading="lazy">
+   <div class="badge"><b>15</b><span>ans d'expérience<br>en Occitanie et PACA</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="trades" id="metiers">
+ <div class="wrap">
+  <div class="thead rv">
+   <div><span class="eye">Nos métiers</span><h2>Une gamme complète de services électriques</h2></div>
+   <p style="max-width:420px;color:var(--muted);margin:0">Nous vous conseillons sur les équipements les plus adaptés pour optimiser votre consommation d'énergie.</p>
+  </div>
+  <div class="tabs rv" role="tablist">
+   <button class="on" data-i="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M3 10h18M9 4v12M15 4v12"/></svg>Photovoltaïque</button>
+   <button data-i="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Bornes IRVE</button>
+   <button data-i="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M8 22h8M12 12a5 5 0 100-10 5 5 0 000 10z"/></svg>Éclairage paysager</button>
+   <button data-i="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 10h6"/></svg>Électricité générale</button>
+   <button data-i="4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 20h.01"/></svg>Courant faible</button>
+  </div>
+  <div class="stage rv">
+   <div class="ph">
+    <img class="on" src="img/pv-toit.webp" alt="Pose de panneaux photovoltaïques sur toiture en tuiles" loading="lazy">
+    <img src="img/portail.webp" alt="Entrée éclairée d'une propriété" loading="lazy">
+    <img src="img/paysager.webp" alt="Éclairage paysager des arbres d'un jardin" loading="lazy">
+    <img src="img/tableau.webp" alt="Tableau électrique neuf" loading="lazy" style="object-position:50% 20%">
+    <img src="img/terrasse.webp" alt="Terrasse éclairée d'une maison en pierre" loading="lazy">
+   </div>
+   <div class="tx">
+    <div class="pane on"><span class="n">01</span><h3>Panneaux photovoltaïques</h3><p>Des solutions électriques durables et sur mesure pour produire votre propre énergie et réduire votre facture.</p><ul><li>Étude et dimensionnement de votre installation</li><li>Pose sur toiture tuiles</li><li>Raccordement et mise en service</li></ul><a class="btn btn-n" href="#contact">Étudier mon projet solaire</a></div>
+    <div class="pane"><span class="n">02</span><h3>Chargeurs de véhicules électriques (IRVE)</h3><p>Installation de bornes de recharge IRVE, avec des solutions innovantes adaptées à vos besoins.</p><ul><li>Bornes pour maison et copropriété</li><li>Bornes pour entreprises et commerces</li><li>Conseil sur la puissance adaptée</li></ul><a class="btn btn-n" href="#contact">Installer ma borne</a></div>
+    <div class="pane"><span class="n">03</span><h3>Éclairage paysager</h3><p>Des systèmes d'éclairage modernes pour mettre en valeur vos jardins, façades, allées et terrasses.</p><ul><li>Mise en lumière des arbres et façades</li><li>Éclairage d'allées et de portails</li><li>Pilotage et domotique</li></ul><a class="btn btn-n" href="#contact">Éclairer mon extérieur</a></div>
+    <div class="pane"><span class="n">04</span><h3>Électricité générale</h3><p>Installation électrique dans tous types de locaux, et maintenance de vos installations existantes, pour transformer vos espaces en lieux sécurisés et efficaces.</p><ul><li>Neuf et rénovation</li><li>Tableaux électriques et mises aux normes</li><li>Maintenance et dépannage</li></ul><a class="btn btn-n" href="#contact">Demander un devis</a></div>
+    <div class="pane"><span class="n">05</span><h3>Courant faible (sécurité &amp; Internet)</h3><p>Fort de notre savoir-faire en systèmes connectés : sécurité, réseau et Internet pour la maison comme pour l'entreprise.</p><ul><li>Réseau et Internet</li><li>Systèmes de sécurité</li><li>Interphonie et contrôle d'accès</li></ul><a class="btn btn-n" href="#contact">Parler de mon projet</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="why" id="engagements">
+ <div class="wrap">
+  <div class="head rv">
+   <span class="eye">Nos engagements</span>
+   <h2>Solutions électriques durables pour un avenir énergétique sain</h2>
+   <p>La satisfaction client et la transition énergétique sont nos principales priorités. Nous vous accompagnons à chaque étape de votre projet.</p>
+  </div>
+  <div class="wgrid">
+   <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><h3>Expertise électrique</h3><p>Notre expertise en électricité et énergies durables, comprenant l'installation de panneaux photovoltaïques et de bornes IRVE, avec des solutions innovantes adaptées à vos besoins.</p></div>
+   <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 20A7 7 0 014 13c0-5 4-8 11-9 0 0 5 5 5 9a7 7 0 01-9 7zM4 21c3-3 6-6 10-9"/></svg></i><h3>Engagement envers l'énergie durable</h3><p>Associez le confort, la sécurité et l'efficacité énergétique grâce à notre approche tournée vers les technologies durables et un accompagnement sur mesure.</p></div>
+   <div class="wc rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M8.2 13.2L7 22l5-3 5 3-1.2-8.8"/></svg></i><h3>Expertise et savoir-faire</h3><p>Fort de 15 ans d'expérience, notre savoir-faire en installations électriques et systèmes connectés garantit des travaux fiables et esthétiques, avec un suivi personnalisé.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="night" id="realisations">
+ <div class="wrap">
+  <div class="rv">
+   <span class="eye">Nos réalisations</span>
+   <h2>Systèmes d'éclairage et solutions domotiques pour tout espace</h2>
+   <p class="s">Façades, terrasses, jardins et entrées : quelques mises en lumière réalisées par nos équipes.</p>
+  </div>
+  <div class="grid">
+   <figure class="n1 rv"><img src="img/terrasse.webp" alt="Terrasse couverte éclairée" loading="lazy"><figcaption>Terrasse et façade en pierre</figcaption></figure>
+   <figure class="n2 rv"><img src="img/paysager.webp" alt="Arbres mis en lumière" loading="lazy"><figcaption>Éclairage paysager</figcaption></figure>
+   <figure class="n3 rv"><img src="img/portail.webp" alt="Entrée de propriété éclairée" loading="lazy"><figcaption>Entrée et allée</figcaption></figure>
+   <figure class="n4 rv"><img src="img/facade.webp" alt="Façade mise en lumière" loading="lazy"><figcaption>Mise en lumière de façade</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap cgrid">
+  <div class="rv">
+   <span class="eye">Contact</span>
+   <h2>Une solution d'installation électrique sur mesure</h2>
+   <p>Complétez notre formulaire ou appelez-nous : nous revenons vers vous rapidement pour étudier votre projet.</p>
+   <div class="cards">
+    <a href="tel:+33665010016"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></i><span><small>Téléphone</small><b>06 65 01 00 16</b></span></a>
+    <a href="mailto:contact@2ip-energie.fr"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></i><span><small>Courriel</small><b>contact@2ip-energie.fr</b></span></a>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></i><span><small>Adresse</small><b>7 rue de la Roque, 34160 Saint-Hilaire-de-Beauvoir</b></span></div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><small>Horaires</small><b>Lundi au vendredi, 7 h à 18 h 30</b></span></div>
+   </div>
+  </div>
+  <form class="rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, nous vous recontactons rapidement'">
+   <h3>Votre projet</h3>
+   <div class="chk"><label><input type="checkbox">Photovoltaïque</label><label><input type="checkbox">Borne IRVE</label><label><input type="checkbox">Éclairage</label><label><input type="checkbox">Électricité générale</label><label><input type="checkbox">Courant faible</label></div>
+   <div class="two"><input placeholder="Nom et prénom" required><input placeholder="Téléphone" required></div>
+   <div class="two"><input type="email" placeholder="Courriel"><input placeholder="Ville"></div>
+   <textarea placeholder="Décrivez votre besoin…"></textarea>
+   <button class="btn btn-n" type="submit">Envoyer ma demande</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <img src="img/logo-blanc.webp" alt="2iP Énergie">
+  <p>2iP Énergie · 7 rue de la Roque, 34160 Saint-Hilaire-de-Beauvoir · Occitanie et PACA</p>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn o" href="tel:+33665010016">Appeler</a><a class="btn btn-n" href="#contact">Devis</a></div>
+<button class="totop" aria-label="Haut de page"><svg class="r" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script>
+const t=document.getElementById('top'),tt=document.querySelector('.totop'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY;t.classList.toggle('fixed',y>120);tt.classList.toggle('on',y>600);ring.style.strokeDashoffset=150.8*(1-y/(document.documentElement.scrollHeight-innerHeight))},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.querySelector('.burger').onclick=()=>document.body.classList.toggle('open');
+document.querySelectorAll('.panel a').forEach(a=>a.onclick=()=>document.body.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const btns=document.querySelectorAll('.tabs button'),imgs=document.querySelectorAll('.stage .ph img'),panes=document.querySelectorAll('.pane');
+btns.forEach(b=>b.onclick=()=>{const i=+b.dataset.i;[btns,imgs,panes].forEach(l=>l.forEach((e,j)=>e.classList.toggle('on',j===i)))});
+</script>
+</body>
+</html>
