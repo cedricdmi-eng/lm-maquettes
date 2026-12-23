@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>France Néon Design · Aperçu de la page d'accueil</title>
+<meta name="description" content="Enseignes lumineuses, néons LED sur mesure, caissons et écrans LED. Conçus, fabriqués et installés depuis 1997 par France Néon Design à Saleilles (66).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Tilt+Neon&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#08A0E3;--blue2:#4CC3F5;--ink:#231F20;--night:#07090F;--night2:#0E131D;--night3:#161D2B;--paper:#F4F7FA;--muted:#8C97A8;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--night);color:#E9EEF5;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:700;line-height:1.04;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,4.4vw,3.6rem)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--blue2)}
+.kicker:before{content:"";width:28px;height:2px;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.glow{color:#fff;text-shadow:0 0 6px rgba(76,195,245,.9),0 0 22px rgba(8,160,227,.9),0 0 48px rgba(8,160,227,.6)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit;white-space:nowrap;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 0 0 1px rgba(76,195,245,.5),0 14px 40px -10px rgba(8,160,227,.9)}
+.btn-blue:hover{box-shadow:0 0 0 1px var(--blue2),0 0 30px rgba(8,160,227,.9),0 18px 44px -10px rgba(8,160,227,1)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{border-color:var(--blue2);color:var(--blue2)}
+
+.ribbon{background:var(--blue);color:#fff;text-align:center;font-size:.8rem;font-weight:600;padding:8px 12px;position:relative;z-index:9}
+.ribbon b{font-weight:800}
+
+.top{position:absolute;left:0;right:0;top:36px;z-index:8}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;transition:padding .3s}
+.top.fixed{position:fixed;top:0;background:rgba(7,9,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);animation:sd .35s ease}
+.top.fixed .wrap{padding-top:10px;padding-bottom:10px}
+@keyframes sd{from{transform:translateY(-100%)}to{transform:none}}
+.brand img{height:58px;width:auto;transition:height .3s}
+.top.fixed .brand img{height:42px}
+.nav{display:flex;gap:30px;align-items:center}
+.nav a{text-decoration:none;font-weight:700;font-size:.95rem;color:rgba(255,255,255,.82);position:relative;padding:4px 0}
+.nav a:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--blue);box-shadow:0 0 8px var(--blue);transform:scaleX(0);transition:transform .3s}
+.nav a:hover{color:#fff}.nav a:hover:after{transform:scaleX(1)}
+.right{display:flex;gap:10px;align-items:center}
+.btn-sm{padding:12px 20px;font-size:.92rem}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);position:relative;cursor:pointer;z-index:10}
+.burger i{position:absolute;left:15px;right:15px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:23px}.burger i:nth-child(3){top:29px}
+body.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.open .burger i:nth-child(2){opacity:0}
+body.open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:7;background:radial-gradient(circle at 80% 10%,rgba(8,160,227,.35),transparent 50%),var(--night);display:flex;flex-direction:column;justify-content:center;padding:100px 34px 40px;opacity:0;pointer-events:none;transition:opacity .35s}
+body.open{overflow:hidden}
+body.open .panel{opacity:1;pointer-events:auto}
+.panel a.l{font-family:Fredoka,sans-serif;font-size:2.1rem;font-weight:700;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line);transform:translateY(14px);opacity:0;transition:.4s}
+body.open .panel a.l{transform:none;opacity:1}
+.panel .btn{margin-top:28px}
+
+/* héros */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 40%;transform-origin:25% 35%;animation:kb 28s ease-out forwards}
+@keyframes kb{from{transform:scale(1.16)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,9,15,.35) 0%,rgba(7,9,15,.55) 40%,rgba(7,9,15,.93) 66%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}
+.hero .wrap{position:relative;z-index:2;width:100%;display:flex;justify-content:flex-end;padding-top:170px;padding-bottom:130px}
+.hero .txt{max-width:600px}
+.hero h1{font-size:clamp(2.5rem,5vw,4.4rem);margin:22px 0 0;color:#fff}
+.hero h1 .neon{display:inline-block;font-family:"Tilt Neon",Fredoka,sans-serif;font-weight:400;color:#fff;animation:flick 6s infinite;text-shadow:0 0 6px #bfeaff,0 0 18px var(--blue2),0 0 40px var(--blue),0 0 80px var(--blue)}
+@keyframes flick{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.55}}
+.hero p.lead{font-size:1.15rem;color:rgba(255,255,255,.82);margin:24px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.chips span{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);font-weight:700;font-size:.88rem}
+.chips svg{width:16px;height:16px;color:var(--blue2)}
+.since{position:absolute;left:max(24px,calc((100vw - 1220px)/2 + 24px));bottom:110px;z-index:3;border:1.5px solid rgba(76,195,245,.7);border-radius:22px;padding:18px 24px;background:rgba(7,9,15,.55);backdrop-filter:blur(10px);box-shadow:0 0 24px rgba(8,160,227,.45),inset 0 0 18px rgba(8,160,227,.25);animation:fl 6s ease-in-out infinite}
+.since b{display:block;font-family:"Tilt Neon",sans-serif;font-weight:400;font-size:3rem;line-height:1}
+.since small{font-weight:700;color:rgba(255,255,255,.75);font-size:.85rem}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;width:26px;height:42px;border:2px solid rgba(255,255,255,.45);border-radius:20px}
+.scroll:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--blue2);box-shadow:0 0 8px var(--blue);animation:sc 1.8s infinite}
+@keyframes sc{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* bandeau */
+.tube{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--night2)}
+.tube .tr{display:flex;width:max-content;animation:mq 34s linear infinite}
+.tube span{font-family:"Tilt Neon",sans-serif;font-size:1.6rem;white-space:nowrap;padding-right:44px;display:flex;align-items:center;gap:44px;color:#dff4ff;text-shadow:0 0 10px rgba(8,160,227,.8)}
+.tube span:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px var(--blue)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.pad{padding:120px 0}
+.head{max-width:760px;margin:0 0 60px}
+.head.c{text-align:center;margin:0 auto 60px}
+.head h2{margin:16px 0 16px}
+.head p{color:var(--muted);font-size:1.1rem;margin:0}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;border-radius:26px;padding:34px 30px;background:linear-gradient(180deg,var(--night3),var(--night2));border:1px solid var(--line);overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s}
+.card:before{content:"";position:absolute;inset:-1px;border-radius:26px;padding:1px;background:linear-gradient(140deg,var(--blue2),transparent 40%,transparent 60%,var(--blue));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(8,160,227,.6)}
+.card:hover:before{opacity:1}
+.card .ic{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;background:rgba(8,160,227,.12);color:var(--blue2);margin-bottom:22px;transition:.35s}
+.card:hover .ic{background:var(--blue);color:#fff;box-shadow:0 0 28px var(--blue)}
+.card .ic svg{width:30px;height:30px}
+.card h3{font-size:1.5rem;margin-bottom:10px;color:#fff}
+.card p{margin:0;color:var(--muted)}
+
+/* réalisations */
+.works{background:var(--night2)}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:180px;gap:16px}
+figure{margin:0}
+.g{position:relative;border-radius:22px;overflow:hidden;background:#000}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform 1s,filter .5s;filter:saturate(1.05)}
+.g:hover img{transform:scale(1.06);filter:saturate(1.25)}
+.g figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.g figcaption b{background:rgba(7,9,15,.72);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);padding:8px 14px;border-radius:999px;font-size:.88rem}
+.g1{grid-column:span 7;grid-row:span 3}.g2{grid-column:span 5;grid-row:span 2}.g3{grid-column:span 5;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 3}.g5{grid-column:span 4;grid-row:span 3}.g6{grid-column:span 5;grid-row:span 2}
+
+/* atelier du néon */
+.lab{background:radial-gradient(circle at 50% 0%,rgba(8,160,227,.16),transparent 60%),var(--night)}
+.labbox{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.wall{position:relative;border-radius:30px;aspect-ratio:5/4;background:#0b0f16 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30'%3E%3Cpath d='M0 29.5h60M30 0v15M0 14.5h60M0 0v15' stroke='%23ffffff' stroke-opacity='.035'/%3E%3C/svg%3E");border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;padding:30px}
+.wall:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(0deg,rgba(0,0,0,.5),transparent)}
+#preview{font-family:"Tilt Neon",sans-serif;font-size:clamp(2.2rem,5vw,4.2rem);text-align:center;line-height:1.1;color:#fff;word-break:break-word;position:relative;z-index:1;transition:text-shadow .4s}
+.ctrl label{display:block;font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.ctrl input{width:100%;padding:16px 18px;border-radius:16px;border:1px solid rgba(255,255,255,.15);background:var(--night3);color:#fff;font:600 1.1rem Manrope,sans-serif;outline:none}
+.ctrl input:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(8,160,227,.2)}
+.sw{display:flex;gap:12px;flex-wrap:wrap}
+.sw button{width:44px;height:44px;border-radius:50%;border:2px solid transparent;cursor:pointer;background:var(--c);box-shadow:0 0 14px var(--c);transition:transform .2s}
+.sw button.on{border-color:#fff;transform:scale(1.12)}
+.ctrl .btn{margin-top:30px}
+.ctrl p.s{color:var(--muted);font-size:.92rem;margin:14px 0 0}
+
+/* savoir-faire */
+.about .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.about .ph{position:relative}
+.about .ph .f{border-radius:30px;overflow:hidden;aspect-ratio:4/4.5}
+.about .ph img{width:100%;height:100%;object-fit:cover}
+.about .ph .f2{position:absolute;right:-30px;bottom:-40px;width:48%;border-radius:22px;overflow:hidden;border:6px solid var(--night);box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.about .ph:before{content:"";position:absolute;inset:-18px auto auto -18px;width:120px;height:120px;border-left:2px solid var(--blue);border-top:2px solid var(--blue);border-radius:30px 0 0 0;box-shadow:-4px -4px 18px -6px var(--blue)}
+.about p.t{color:#C7D0DC;font-size:1.08rem;margin:0 0 18px}
+.steps{display:grid;gap:14px;margin-top:30px}
+.st{display:flex;gap:18px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:var(--night2);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.st:hover{transform:translateX(6px);border-color:rgba(8,160,227,.5)}
+.st i{font-style:normal;font-family:"Tilt Neon",sans-serif;font-size:1.7rem;color:#fff;text-shadow:0 0 12px var(--blue);width:44px;flex:none}
+.st b{display:block;font-family:Fredoka,sans-serif;font-size:1.2rem;color:#fff}
+.st span{color:var(--muted);font-size:.96rem}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--night),#04060A)}
+.cbox{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;border-radius:34px;padding:56px;background:linear-gradient(140deg,#0A2234,var(--night2) 55%);border:1px solid rgba(8,160,227,.3);box-shadow:0 0 60px -20px rgba(8,160,227,.5);overflow:hidden;position:relative}
+.cbox h2{margin:16px 0 18px;font-size:clamp(2rem,3.4vw,2.9rem)}
+.cbox p{color:#C7D0DC;margin:0 0 26px}
+.coord{display:grid;gap:12px}
+.coord a,.coord div{display:flex;gap:14px;align-items:center;text-decoration:none;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-weight:700;transition:border-color .3s}
+.coord a:hover{border-color:var(--blue)}
+.coord i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--blue);flex:none}
+.coord svg{width:19px;height:19px;color:#fff}
+form{display:grid;gap:14px;background:rgba(7,9,15,.6);padding:30px;border-radius:24px;border:1px solid var(--line)}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form input,form textarea,form select{width:100%;padding:15px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:var(--night3);color:#fff;font:500 1rem Manrope,sans-serif;outline:none}
+form textarea{min-height:120px;resize:vertical}
+form input:focus,form textarea:focus,form select:focus{border-color:var(--blue)}
+form .btn{width:100%}
+
+footer{padding:50px 0 110px;border-top:1px solid var(--line);background:#04060A}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer img{height:54px}
+footer p{color:var(--muted);margin:0;font-size:.92rem}
+.soc{display:flex;gap:10px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:.3s}
+.soc a:hover{background:var(--blue);border-color:var(--blue);box-shadow:0 0 18px var(--blue)}
+.soc svg{width:19px;height:19px}
+
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--night2);border:0;cursor:pointer;z-index:6;opacity:0;transform:translateY(20px);transition:.35s;display:grid;place-items:center;color:#fff}
+.totop.on{opacity:1;transform:none}
+.totop svg.r{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.a{width:20px;height:20px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+ .nav,.right .btn{display:none}.burger{display:block}
+ .svc{grid-template-columns:1fr 1fr}
+ .labbox,.about .grid,.cbox{grid-template-columns:1fr}
+ .about .ph{max-width:520px;margin-bottom:50px}
+ .gal{grid-auto-rows:150px}
+ .g1{grid-column:span 12}.g2,.g3{grid-column:span 6}.g4,.g5{grid-column:span 6}.g6{grid-column:span 12}
+ .since{display:none}
+}
+@media(max-width:640px){
+ .pad{padding:84px 0}
+ .brand img{height:46px}
+ .hero .wrap{padding-top:140px;padding-bottom:110px}
+ .hero:after{background:linear-gradient(0deg,rgba(7,9,15,.96) 10%,rgba(7,9,15,.7) 55%,rgba(7,9,15,.4))}
+ .svc{grid-template-columns:1fr}
+ .gal{grid-auto-rows:130px;gap:10px}
+ .g2,.g3,.g4,.g5{grid-column:span 6}
+ .cbox{padding:30px 20px}
+ form{padding:20px}
+ form .two{grid-template-columns:1fr}
+ .about .ph .f2{right:-8px;bottom:-30px}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(7,9,15,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 12px;gap:10px}
+ .mbar a{flex:1;padding:14px 10px;font-size:.95rem}
+ .totop{bottom:84px;right:14px;width:48px;height:48px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour <b>France Néon Design</b></div>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#accueil"><img src="img/logo-blanc.webp" alt="France Néon Design"></a>
+  <nav class="nav">
+   <a href="#services">Nos enseignes</a>
+   <a href="#realisations">Réalisations</a>
+   <a href="#atelier">L'Atelier du Néon</a>
+   <a href="#savoir-faire">Savoir-faire</a>
+  </nav>
+  <div class="right">
+   <a class="btn btn-blue btn-sm" href="#contact">Demander un devis</a>
+   <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+ </div>
+</header>
+<div class="panel">
+ <a class="l" href="#services">Nos enseignes</a>
+ <a class="l" href="#realisations">Réalisations</a>
+ <a class="l" href="#atelier">L'Atelier du Néon</a>
+ <a class="l" href="#savoir-faire">Savoir-faire</a>
+ <a class="btn btn-blue" href="#contact">Demander un devis</a>
+</div>
+
+<section class="hero" id="accueil">
+ <img class="bg" src="img/etrille.webp" alt="Enseigne lumineuse du restaurant L'Étrille réalisée par France Néon Design">
+ <div class="wrap">
+  <div class="txt">
+   <span class="kicker">Saleilles · Perpignan · Pyrénées-Orientales</span>
+   <h1>Expert de l'enseigne lumineuse et du <span class="neon">néon LED</span> à Perpignan</h1>
+   <p class="lead">France Neon Design réalise des enseignes sur mesure pour offrir à chaque entreprise une visibilité optimale. Néons LED personnalisés, lettres relief, caissons lumineux et totems sont fabriqués artisanalement dans notre atelier.</p>
+   <div class="cta">
+    <a class="btn btn-blue" href="#contact">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn-ghost" href="#atelier">Créer mon néon</a>
+   </div>
+   <div class="chips">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>Depuis 1997</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h18M5 21V9l7-5 7 5v12"/></svg>Fabrication dans notre atelier</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94z"/></svg>Pose par nos soins</span>
+   </div>
+  </div>
+ </div>
+ <div class="since"><b class="glow">1997</b><small>Conception, fabrication<br>et installation à Saleilles</small></div>
+ <a class="scroll" href="#services" aria-label="Défiler"></a>
+</section>
+
+<div class="tube"><div class="tr">
+ <span>Néon LED</span><span>Enseignes caisson &amp; drapeaux</span><span>Enseignes lumineuses</span><span>Lettres lumineuses</span><span>Logos lumineux</span><span>Écrans LED</span>
+ <span>Néon LED</span><span>Enseignes caisson &amp; drapeaux</span><span>Enseignes lumineuses</span><span>Lettres lumineuses</span><span>Logos lumineux</span><span>Écrans LED</span>
+</div></div>
+
+<section class="pad" id="services">
+ <div class="wrap">
+  <div class="head rv">
+   <span class="kicker">Nos enseignes</span>
+   <h2>Votre façade, <span class="glow">de jour comme de nuit</span></h2>
+   <p>Néons, LED, lettres relief, caissons lumineux, totems, impression numérique, flocage de véhicules et écrans LED : des solutions d'affichage personnalisées pour une identité visuelle forte.</p>
+  </div>
+  <div class="svc">
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 17c2-6 4-10 6-10s1 10 3 10 3-8 5-8 2 4 2 4"/></svg></div><h3>Néon personnalisé</h3><p>Donnez vie à votre identité avec un néon LED sur-mesure : couleurs, formes et typographies 100 % personnalisables pour un rendu unique et impactant.</p></article>
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 21h10M12 17v4M7 9h10M7 13h6"/></svg></div><h3>Caissons lumineux</h3><p>Attirez tous les regards de jour comme de nuit grâce à des caissons lumineux durables, puissants et conçus pour valoriser votre façade.</p></article>
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="7" cy="9" r=".6" fill="currentColor"/><circle cx="10" cy="9" r=".6" fill="currentColor"/><circle cx="13" cy="9" r=".6" fill="currentColor"/><circle cx="7" cy="12" r=".6" fill="currentColor"/><circle cx="10" cy="12" r=".6" fill="currentColor"/></svg></div><h3>Écrans LED</h3><p>Diffusez vos messages en haute luminosité avec nos écrans LED professionnels : visibilité maximale, même en plein soleil.</p></article>
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V6l4-2v16M12 20V8M16 20V4l4 2v14"/></svg></div><h3>Enseignes lumineuses</h3><p>Néons LED personnalisés, lettres relief, caissons lumineux et totems sont fabriqués artisanalement dans notre atelier.</p></article>
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13l4 4v6H3z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/></svg></div><h3>Publicité et signalétique</h3><p>Flocage de véhicules, impression numérique, affiches, flyers, banderoles et panneaux pour valoriser votre image.</p></article>
+   <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2h12v20H6zM10 18h4"/></svg></div><h3>Display LED</h3><p>Des écrans adaptés aux commerces, vitrines et espaces professionnels pour diffuser vos messages, animations et promotions en continu.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="pad works" id="realisations">
+ <div class="wrap">
+  <div class="head rv">
+   <span class="kicker">Réalisations</span>
+   <h2>Ils brillent dans le 66</h2>
+   <p>Commerces, artisans, restaurants et entreprises : quelques enseignes conçues, fabriquées et posées par France Néon Design.</p>
+  </div>
+  <div class="gal">
+   <figure class="g g1 rv"><img src="img/terrasse.webp" alt="Caisson lumineux et éclairage LED de La Terrasse" loading="lazy"><figcaption><b>La Terrasse · caisson et LED</b></figcaption></figure>
+   <figure class="g g2 rv"><img src="img/kiosque.webp" alt="Enseigne lettres lumineuses Le Kiosque" loading="lazy"><figcaption><b>Le Kiosque · lettres lumineuses</b></figcaption></figure>
+   <figure class="g g3 rv"><img src="img/open.webp" alt="Lettres ampoules vintage" loading="lazy"><figcaption><b>Lettres ampoules vintage</b></figcaption></figure>
+   <figure class="g g4 rv"><img src="img/corsaire.webp" alt="Enseigne sur mesure Le Corsaire" loading="lazy" style="object-position:50% 30%"><figcaption><b>Le Corsaire</b></figcaption></figure>
+   <figure class="g g5 rv"><img src="img/bar.webp" alt="Néon LED Bar" loading="lazy"><figcaption><b>Néon LED</b></figcaption></figure>
+   <figure class="g g6 rv"><img src="img/etrille.webp" alt="Restaurant L'Étrille" loading="lazy" style="object-position:30% 30%"><figcaption><b>L'Étrille · enseignes et néon</b></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="pad lab" id="atelier">
+ <div class="wrap labbox">
+  <div class="wall rv"><div id="preview">Votre texte ici</div></div>
+  <div class="ctrl rv">
+   <span class="kicker">L'Atelier du Néon</span>
+   <h2 style="margin:16px 0 14px">Créez votre <span class="glow">néon LED</span> en quelques minutes</h2>
+   <p style="color:var(--muted);margin:0">Grâce à notre configurateur interactif, vous pouvez créer facilement votre néon LED personnalisé. Choix du texte, de la couleur, du style et du format : votre enseigne prend forme en quelques minutes.</p>
+   <label for="txt">Votre texte</label>
+   <input id="txt" maxlength="28" value="Votre texte ici">
+   <label>Couleur</label>
+   <div class="sw">
+    <button style="--c:#4CC3F5" class="on" aria-label="Bleu"></button>
+    <button style="--c:#FF3EA5" aria-label="Rose"></button>
+    <button style="--c:#FFE14D" aria-label="Jaune"></button>
+    <button style="--c:#39FF88" aria-label="Vert"></button>
+    <button style="--c:#FF5A36" aria-label="Rouge"></button>
+    <button style="--c:#F4F1E8" aria-label="Blanc chaud"></button>
+   </div>
+   <a class="btn btn-blue" href="#contact">Recevoir mon devis néon</a>
+   <p class="s">Aperçu indicatif. Le rendu final est conçu avec vous en atelier.</p>
+  </div>
+ </div>
+</section>
+
+<section class="pad about" id="savoir-faire">
+ <div class="wrap grid">
+  <div class="ph rv">
+   <div class="f"><img src="img/corsaire.webp" alt="Enseigne Le Corsaire Bistro" loading="lazy"></div>
+   <div class="f2"><img src="img/kiosque.webp" alt="Le Kiosque de nuit" loading="lazy"></div>
+  </div>
+  <div class="rv">
+   <span class="kicker">Notre savoir-faire</span>
+   <h2 style="margin:16px 0 22px">Une enseigne pensée, fabriquée et posée par la même équipe</h2>
+   <p class="t">Depuis 1997, France Neon Design conçoit, fabrique et installe des enseignes lumineuses sur mesure pour les professionnels du département 66.</p>
+   <p class="t">Située à Saleilles, notre entreprise accompagne commerces, artisans, restaurants et entreprises dans la création d'une identité visuelle forte grâce à des solutions d'affichage personnalisées.</p>
+   <div class="steps">
+    <div class="st"><i>01</i><div><b>Conception</b><span>Votre logo, vos couleurs, votre façade : on dessine l'enseigne avec vous.</span></div></div>
+    <div class="st"><i>02</i><div><b>Fabrication</b><span>Néons, lettres relief et caissons fabriqués artisanalement dans notre atelier.</span></div></div>
+    <div class="st"><i>03</i><div><b>Installation</b><span>Pose sur place, partout dans les Pyrénées-Orientales.</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="pad contact" id="contact">
+ <div class="wrap">
+  <div class="cbox rv">
+   <div>
+    <span class="kicker">Contact</span>
+    <h2>Vous souhaitez une enseigne lumineuse sur mesure ou un <span class="glow">néon personnalisé</span>&nbsp;?</h2>
+    <p>Parlez-nous de votre projet : on vous répond rapidement avec une proposition adaptée.</p>
+    <div class="coord">
+     <a href="tel:+33608430523"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></i>06 08 43 05 23</a>
+     <a href="mailto:franceneondesign66@gmail.com"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></i>franceneondesign66@gmail.com</a>
+     <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></i>4 rue Pasteur, 66280 Saleilles</div>
+    </div>
+   </div>
+   <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Merci, nous vous rappelons très vite !'">
+    <div class="two"><input placeholder="Nom et prénom" required><input placeholder="Téléphone" required></div>
+    <input type="email" placeholder="Courriel">
+    <select><option>Type de projet</option><option>Néon LED personnalisé</option><option>Enseigne lumineuse / caisson</option><option>Lettres relief ou lumineuses</option><option>Écran LED</option><option>Flocage, impression, signalétique</option></select>
+    <textarea placeholder="Décrivez votre projet : texte, dimensions, façade…"></textarea>
+    <button class="btn btn-blue" type="submit">Envoyer ma demande</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <img src="img/logo-blanc.webp" alt="France Néon Design">
+  <p>France Néon Design · 4 rue Pasteur, 66280 Saleilles · Fabricant d'enseignes néon &amp; LED</p>
+  <div class="soc">
+   <a href="https://www.facebook.com/Franceneondesign/" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V7c0-1 .5-1.5 1.5-1.5H17V2h-3c-3 0-4 2-4 4.5V9H7.5v3.5H10V22h4v-9.5h2.8L17 9z"/></svg></a>
+   <a href="https://www.instagram.com/france.neon.design/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+  </div>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-ghost" href="tel:+33608430523">Appeler</a><a class="btn btn-blue" href="#contact">Devis gratuit</a></div>
+<button class="totop" aria-label="Haut de page"><svg class="r" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#08A0E3" stroke-width="3" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="150.8"/></svg><svg class="a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script>
+const top_=document.getElementById('top'),tt=document.querySelector('.totop'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY;top_.classList.toggle('fixed',y>120);tt.classList.toggle('on',y>600);const h=document.documentElement.scrollHeight-innerHeight;ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.querySelector('.burger').onclick=()=>document.body.classList.toggle('open');
+document.querySelectorAll('.panel a').forEach(a=>a.onclick=()=>document.body.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const pv=document.getElementById('preview'),tx=document.getElementById('txt');
+let col='#4CC3F5';
+function paint(){pv.textContent=tx.value||'Votre texte ici';pv.style.textShadow=`0 0 5px #fff,0 0 14px ${col},0 0 34px ${col},0 0 70px ${col}`}
+tx.oninput=paint;
+document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sw button').forEach(x=>x.classList.remove('on'));b.classList.add('on');col=getComputedStyle(b).getPropertyValue('--c').trim();paint()});
+paint();
+</script>
+</body>
+</html>
