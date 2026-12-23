@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bricolonzac | Entreprise de peinture à Olonzac</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bl:#2A4A8B;--bl2:#1C3466;--nv:#121E38;--rd:#CF0822;--rd2:#A8061B;--bg:#F3F5F9;--ln:#DCE2EE;--mut:#5B6478}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--nv);background:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.005em}
+h2{font-size:clamp(2.4rem,5vw,4rem)}
+h2 .r{color:var(--rd)}
+section{position:relative}
+.wrap{width:min(1240px,92vw);margin:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.6em;font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rd)}
+.eyebrow i{width:10px;height:10px;background:var(--rd);transform:rotate(45deg)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.7em;font-family:"Barlow Condensed";font-weight:700;font-size:1.12rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;transition:.3s;border:2px solid transparent;cursor:pointer;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+.btn svg{width:18px;height:18px}
+.b-rd{background:var(--rd);color:#fff}.b-rd:hover{background:var(--rd2)}
+.b-wh{background:#fff;color:var(--bl)}.b-wh:hover{background:var(--bg)}
+.b-ol{border-color:#fff;color:#fff}.b-ol:hover{background:#fff;color:var(--bl)}
+.ribbon{background:var(--nv);color:#dfe6f5;text-align:center;font-size:.86rem;padding:.55em 1em;position:relative;z-index:60}
+.ribbon b{color:#fff}
+.topbar{background:var(--bl2);color:#cdd7ee;font-size:.88rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5em 0}
+.topbar a{text-decoration:none}.topbar span{display:inline-flex;gap:1.5rem}
+header{position:sticky;top:0;z-index:50;background:#fff;transition:.3s;box-shadow:0 1px 0 var(--ln)}
+header.s{box-shadow:0 12px 30px -18px rgba(18,30,56,.4)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:84px;transition:.3s}
+header.s .hd{height:70px}
+.logo{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.logo img{height:52px;width:auto;transition:.3s}header.s .logo img{height:44px}
+.logo b{font-family:"Barlow Condensed";font-size:1.75rem;font-weight:800;color:var(--bl);letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600}
+nav.mn{display:flex;gap:1.9rem;align-items:center}
+nav.mn a{text-decoration:none;font-weight:600;font-size:.98rem;position:relative}
+nav.mn a:not(.btn):after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:var(--rd);transition:.3s}
+nav.mn a:not(.btn):hover:after{width:100%}
+.burger{display:none;width:48px;height:48px;border:0;background:var(--bl);cursor:pointer;position:relative;z-index:2}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.open .burger span:nth-child(1){top:23px;transform:rotate(45deg)}.open .burger span:nth-child(2){opacity:0}.open .burger span:nth-child(3){top:23px;transform:rotate(-45deg)}
+/* hero */
+.hero{min-height:calc(100vh - 150px);min-height:calc(100svh - 150px);display:flex;align-items:center;overflow:hidden;color:#fff;padding:90px 0 120px}
+.hero .bg{position:absolute;inset:0;background:url(img/facade.webp) center/cover;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.15) translate(-1%,1%)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(28,52,102,.97) 0%,rgba(42,74,139,.93) 44%,rgba(42,74,139,.35) 66%,rgba(18,30,56,.15) 100%)}
+.hero:after{content:"";position:absolute;z-index:1;left:0;right:0;bottom:0;height:70px;background:#fff;clip-path:polygon(0 100%,100% 0,100% 100%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .in{max-width:700px}
+.hero h1{font-size:clamp(2.9rem,6.8vw,5.6rem);margin:.35em 0 .35em}
+.rot{display:inline-block;color:#fff;background:var(--rd);padding:0 .18em;min-width:4ch}
+.hero p{font-size:1.15rem;color:#dbe3f4;margin:0 0 2rem;max-width:600px}
+.ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.kpis{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.kpi b{display:block;font-family:"Barlow Condensed";font-size:2.6rem;line-height:1;font-weight:800}
+.kpi span{font-size:.92rem;color:#c5d1ea}
+.kpi{border-left:3px solid var(--rd);padding-left:.9rem}
+/* intro */
+.sec{padding:clamp(80px,10vw,130px) 0}
+.intro .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+.intro p{color:var(--mut);font-size:1.08rem}
+.van{position:relative;background:var(--bg);padding:3rem 1.5rem 2rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),calc(100% - 30px) 100%,0 100%)}
+.van:before{content:"";position:absolute;left:0;top:0;width:100%;height:10px;background:linear-gradient(90deg,var(--bl) 0 70%,var(--rd) 70%)}
+.van img{animation:drive 6s ease-in-out infinite}
+@keyframes drive{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.van .cap{display:flex;justify-content:space-between;margin-top:1rem;font-weight:600;color:var(--mut);font-size:.95rem;gap:1rem;flex-wrap:wrap}
+.van .cap b{color:var(--bl)}
+/* services: nuancier */
+.svc{background:var(--bg)}
+.svc .top{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.svc .top p{max-width:520px;color:var(--mut);margin:0}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.chip{background:#fff;display:flex;flex-direction:column;transition:.4s;box-shadow:0 24px 50px -36px rgba(18,30,56,.5)}
+.chip:hover{transform:translateY(-10px) rotate(-.6deg)}
+.chip .sw{aspect-ratio:4/3;overflow:hidden;position:relative}
+.chip .sw img{width:100%;height:100%;object-fit:cover;transition:1s}
+.chip:hover .sw img{transform:scale(1.08)}
+.chip .code{position:absolute;left:0;bottom:0;background:var(--c);color:#fff;font-family:"Barlow Condensed";font-weight:700;letter-spacing:.08em;padding:.3em .8em;font-size:.95rem}
+.chip .bd{padding:1.4rem 1.4rem 1.6rem;border-top:8px solid var(--c);flex:1;display:flex;flex-direction:column}
+.chip h3{font-size:1.6rem;color:var(--nv)}
+.chip p{color:var(--mut);font-size:.96rem;margin:.6em 0 1em}
+.chip ul{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.45rem}
+.chip li{display:flex;gap:.6rem;font-size:.93rem;font-weight:500}
+.chip li:before{content:"";flex:none;width:8px;height:8px;background:var(--c);margin-top:.5em}
+.chip a{margin-top:auto;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--c);text-decoration:none}
+/* réalisations */
+.gal .top{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:2.5rem}
+.gal .top p{color:var(--mut);margin:0}
+.mos{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,200px);gap:12px}
+.mos figure{margin:0;overflow:hidden;position:relative}
+.mos img{width:100%;height:100%;object-fit:cover;transition:.8s}
+.mos figure:hover img{transform:scale(1.07)}
+.mos figcaption{position:absolute;left:0;bottom:0;background:var(--bl);color:#fff;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:.35em .8em;font-size:.92rem}
+.m1{grid-area:1/1/3/3}.m2{grid-area:1/3/2/5}.m3{grid-area:2/3/3/4}.m4{grid-area:2/4/3/5}.m5{grid-area:3/1/4/2}.m6{grid-area:3/2/4/4}.m7{grid-area:3/4/4/5}
+/* équipe pro */
+.pro{background:var(--nv);color:#e5eaf5;overflow:hidden}
+.pro:before{content:"B";position:absolute;right:-60px;top:-120px;font-family:"Barlow Condensed";font-weight:800;font-size:44rem;line-height:1;color:rgba(255,255,255,.03)}
+.pro .wrap{position:relative}
+.pro .grid2{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem}
+.pro article{border-top:3px solid var(--rd);padding-top:1.5rem}
+.pro h3{font-size:1.9rem;margin-bottom:.6em}
+.pro p{color:#b9c4dc;margin:0}
+.found{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;margin-top:5rem;padding-top:4rem;border-top:1px solid rgba(255,255,255,.1)}
+.found p{color:#b9c4dc}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.per{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:1.6rem;text-align:center}
+.per .mono{width:86px;height:86px;margin:0 auto 1rem;background:var(--bl);display:grid;place-items:center;font-family:"Barlow Condensed";font-weight:800;font-size:2.2rem;color:#fff;position:relative}
+.per .mono:after{content:"";position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;background:var(--rd)}
+.per b{display:block;font-family:"Barlow Condensed";font-size:1.4rem;text-transform:uppercase}
+.per span{color:#9fb0d2;font-size:.9rem}
+.crew{grid-column:1/-1;font-size:.95rem;color:#9fb0d2;text-align:center;border:1px dashed rgba(255,255,255,.2);padding:.9rem}
+/* chiffres */
+.num{display:grid;grid-template-columns:repeat(4,1fr);background:var(--bl);color:#fff}
+.num div{padding:2.4rem 1.5rem;border-right:1px solid rgba(255,255,255,.15);text-align:center}
+.num div:last-child{border:0}
+.num b{display:block;font-family:"Barlow Condensed";font-size:clamp(2.6rem,4.5vw,3.8rem);font-weight:800;line-height:1}
+.num span{color:#c9d4ec;font-weight:500}
+.quals{display:flex;justify-content:center;align-items:center;gap:3rem;flex-wrap:wrap;margin-top:3rem}
+.quals img{height:110px;width:auto;filter:grayscale(.2);transition:.3s}
+.quals img:hover{filter:none;transform:scale(1.05)}
+/* zone */
+.zone .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.zone p{color:var(--mut)}
+.towns{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.towns span{border:2px solid var(--ln);padding:.35em .9em;font-weight:600}
+.towns span.h{background:var(--bl);border-color:var(--bl);color:#fff}
+.map{background:var(--bg);aspect-ratio:1.35;position:relative;overflow:hidden}
+.map svg{width:100%;height:100%}
+.pin{animation:pul 2.4s infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pul{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+/* contact */
+.ct{background:linear-gradient(105deg,var(--bl2),var(--bl));color:#fff;overflow:hidden}
+.ct .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:4rem;align-items:start}
+.ct p{color:#d2dbef}
+.cl{display:grid;gap:.8rem;margin-top:2rem}
+.cl a,.cl div{display:flex;align-items:center;gap:1rem;text-decoration:none;background:rgba(255,255,255,.08);padding:1rem 1.2rem;border-left:4px solid var(--rd);transition:.3s}
+.cl a:hover{background:rgba(255,255,255,.16)}
+.cl svg{width:24px;height:24px;flex:none;stroke:#fff}
+.cl small{display:block;color:#b6c4e2;font-size:.82rem}.cl b{font-size:1.08rem}
+form{background:#fff;color:var(--nv);padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),calc(100% - 30px) 100%,0 100%)}
+form h3{grid-column:1/-1;font-size:2rem}
+form h3 small{display:block;font-family:Barlow;text-transform:none;font-weight:500;font-size:1rem;color:var(--mut);margin-top:.3em}
+label{display:grid;gap:.35em;font-weight:600;font-size:.9rem}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;font-weight:400;padding:.8em 1em;border:2px solid var(--ln);background:#fff;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bl)}
+form .btn{grid-column:1/-1;justify-content:center}
+footer{background:var(--nv);color:#9fb0d2;padding:3.5rem 0 6rem;font-size:.93rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+footer h4{font-family:"Barlow Condensed";text-transform:uppercase;color:#fff;font-size:1.2rem;margin:0 0 .8em;letter-spacing:.04em}
+footer a{display:block;text-decoration:none;margin:.3em 0}footer a:hover{color:#fff}
+footer .fl{display:flex;gap:.8rem;align-items:center;margin-bottom:1rem}
+footer .fl img{height:46px}
+footer .fl b{font-family:"Barlow Condensed";font-size:1.6rem;color:#fff}
+.cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:1.3rem;font-size:.84rem}
+.mbar{display:none}
+.totop{position:fixed;right:22px;bottom:22px;width:54px;height:54px;background:var(--rd);border:0;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:40;display:grid;place-items:center;border-radius:50%}
+.totop.v{opacity:1;pointer-events:auto}
+.totop svg.ring{position:absolute;inset:0;transform:rotate(-90deg)}
+.totop svg.ar{width:20px;height:20px;stroke:#fff}
+.rv{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:1080px){
+ .burger{display:block}
+ nav.mn{position:fixed;inset:0;background:#fff;flex-direction:column;justify-content:center;gap:1.6rem;opacity:0;pointer-events:none;transition:.35s}
+ nav.mn a{font-size:1.4rem}
+ .open nav.mn{opacity:1;pointer-events:auto}
+ .intro .wrap,.gal .top,.found,.zone .wrap,.ct .wrap{grid-template-columns:1fr;gap:2.5rem}
+ .chips{grid-template-columns:1fr 1fr}
+ .num{grid-template-columns:1fr 1fr}.num div:nth-child(2){border-right:0}.num div{border-bottom:1px solid rgba(255,255,255,.15)}
+ footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+ body{font-size:16px}
+ .topbar{display:none}
+ .ribbon{font-size:.78rem}
+ .logo img{height:42px}.logo b{font-size:1.45rem}.logo small{display:none}
+ .hero{padding:60px 0 110px}
+ .hero:before{background:linear-gradient(180deg,rgba(28,52,102,.9),rgba(42,74,139,.88))}
+ .kpis{gap:1.3rem}.kpi b{font-size:2rem}
+ .chips,.pro .grid2,.duo,footer .wrap{grid-template-columns:1fr}
+ .mos{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:140px}
+ .mos figure{grid-area:auto!important}
+ .mos .m1,.mos .m2,.mos .m6{grid-column:1/-1!important;grid-row:span 2!important}
+ .quals img{height:80px}
+ form{grid-template-columns:1fr;padding:1.5rem}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;padding:.6rem;gap:.6rem;box-shadow:0 -8px 30px -12px rgba(0,0,0,.3)}
+ .mbar a{flex:1;justify-content:center;padding:.85em}
+ .mbar .b-bl{background:var(--bl);color:#fff}
+ .totop{bottom:86px;right:14px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Aperçu de votre future page d'accueil, préparé par <b>LM Web</b> pour Bricolonzac</div>
+<div class="topbar"><div class="wrap"><span>5 rue de la République, 34210 Olonzac</span><span><a href="mailto:contact@bricolonzac.fr">contact@bricolonzac.fr</a><a href="tel:+33468913666">04 68 91 36 66</a></span></div></div>
+
+<header id="hd"><div class="wrap hd">
+ <a href="#top" class="logo"><img src="img/logo-b.png" alt="" width="57" height="52"><span><b>BRICOLONZAC</b><small>Entreprise générale de peinture</small></span></a>
+ <nav class="mn" id="mn">
+  <a href="#services">Nos services</a><a href="#realisations">Réalisations</a><a href="#equipe">L'équipe</a><a href="#zone">Zone</a>
+  <a href="#contact" class="btn b-rd">Devis gratuit</a>
+ </nav>
+ <button class="burger" id="bg" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="bg"></div>
+ <div class="wrap"><div class="in">
+  <span class="eyebrow" style="color:#fff"><i></i>Artisan local, Olonzac · Hérault</span>
+  <h1>L'expertise du bâtiment au service de votre <span class="rot" id="rot">habitat</span></h1>
+  <p>Revêtements de murs et sols, ravalement de façade, isolation thermique intérieure et extérieure. Bricolonzac accompagne particuliers et professionnels depuis 1996 dans l'Hérault et l'Aude.</p>
+  <div class="ctas"><a href="#contact" class="btn b-rd">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#services" class="btn b-ol">Voir nos prestations</a></div>
+  <div class="kpis">
+   <div class="kpi"><b>1996</b><span>Fondée à Olonzac</span></div>
+   <div class="kpi"><b>18</b><span>Employés qualifiés</span></div>
+   <div class="kpi"><b>RGE</b><span>Certifié Qualibat</span></div>
+  </div>
+ </div></div>
+</section>
+
+<section class="sec intro"><div class="wrap">
+ <div class="rv">
+  <span class="eyebrow"><i></i>Notre entreprise</span>
+  <h2 style="margin:.35em 0 .5em">Entreprise de peinture <span class="r">à Olonzac</span></h2>
+  <p>Depuis 1996, Bricolonzac met près de trente ans d'expérience au service des particuliers, bailleurs sociaux et promoteurs immobiliers de l'Hérault, de l'Aude et des Pyrénées-Orientales, avec une équipe de professionnels qualifiés et certifiés Qualibat RGE, spécialisée dans le revêtement de murs et de sols, le ravalement de façade et l'isolation thermique.</p>
+  <p>Revêtement de murs, revêtement de sols, ravalement de façade, isolation thermique : nous intervenons sur tous les postes de l'enveloppe intérieure et extérieure de votre habitation.</p>
+ </div>
+ <div class="van rv"><img src="img/fourgon.webp" alt="Fourgon Bricolonzac, entreprise générale de peinture" loading="lazy"><div class="cap"><span><b>12 véhicules</b> sur les routes du Minervois</span><span><b>Plus de 25 ans</b> d'expérience</span></div></div>
+</div></section>
+
+<section class="sec svc" id="services"><div class="wrap">
+ <div class="top rv"><div><span class="eyebrow"><i></i>Nos services</span><h2 style="margin-top:.35em">Tout l'habillage <span class="r">de votre maison</span></h2></div><p>Quatre spécialités du bâtiment, une seule équipe pour l'intérieur comme pour l'extérieur.</p></div>
+ <div class="chips">
+  <article class="chip rv" style="--c:#2A4A8B"><div class="sw"><img src="img/tasseaux.webp" alt="Revêtement de murs" loading="lazy"><span class="code">B-01 · MURS</span></div><div class="bd"><h3>Revêtement de murs</h3><p>Des solutions esthétiques et durables pour sublimer chaque surface intérieure de votre habitation.</p><ul><li>Peinture intérieure tous supports</li><li>Papier peint et toile de verre</li><li>Enduits décoratifs et béton ciré</li><li>Faïence et carrelage mural</li><li>Matériaux écologiques sur demande</li></ul><a href="#contact">En savoir plus →</a></div></article>
+  <article class="chip rv" style="--c:#121E38;transition-delay:.08s"><div class="sw"><img src="img/sol.webp" alt="Revêtement de sols" loading="lazy"><span class="code">B-02 · SOLS</span></div><div class="bd"><h3>Revêtement de sols</h3><p>Un choix rigoureux adapté au trafic, à l'usage et au style de chaque pièce de votre intérieur.</p><ul><li>Carrelage intérieur et extérieur</li><li>Parquet massif et stratifié</li><li>Sol souple (vinyle, linoléum)</li><li>Peinture de sol et résine</li><li>Pose de chape et ragréage</li></ul><a href="#contact">En savoir plus →</a></div></article>
+  <article class="chip rv" style="--c:#CF0822;transition-delay:.16s"><div class="sw"><img src="img/maison.webp" alt="Ravalement de façade" loading="lazy"><span class="code">B-03 · FAÇADES</span></div><div class="bd"><h3>Ravalement de façade</h3><p>La restauration complète de vos murs extérieurs pour retrouver leurs performances d'origine et valoriser votre bien.</p><ul><li>Diagnostic de l'état des façades</li><li>Enduit de façade et peinture ravalement</li><li>Enduit à la chaux traditionnel</li><li>Nettoyage et traitement anti-mousse</li><li>Peinture de ravalement tous supports</li></ul><a href="#contact">En savoir plus →</a></div></article>
+  <article class="chip rv" style="--c:#1C3466;transition-delay:.24s"><div class="sw"><img src="img/isolation.webp" alt="Isolation thermique" loading="lazy"><span class="code">B-04 · ISOLATION</span></div><div class="bd"><h3>Isolation thermique</h3><p>ITE et ITI pour réduire vos déperditions de chaleur, améliorer votre confort et bénéficier des aides de l'État (RGE).</p><ul><li>Isolation thermique par l'extérieur (ITE)</li><li>Isolation thermique par l'intérieur (ITI)</li><li>Isolation des murs, plafonds et rampants</li><li>Isolation phonique</li><li>Dossiers MaPrimeRénov' et aides CEE</li></ul><a href="#contact">En savoir plus →</a></div></article>
+ </div>
+</div></section>
+
+<section class="sec gal" id="realisations"><div class="wrap">
+ <div class="top rv"><div><span class="eyebrow"><i></i>Nos réalisations</span><h2 style="margin-top:.35em">Des chantiers qui parlent <span class="r">d'eux-mêmes</span></h2></div><p>Quelques exemples de travaux réalisés par nos équipes en Hérault et dans l'Aude, pour des particuliers et des professionnels.</p></div>
+ <div class="mos rv">
+  <figure class="m1"><img src="img/facade.webp" alt="Façade d'immeuble" loading="lazy"><figcaption>Façade</figcaption></figure>
+  <figure class="m2"><img src="img/isolation.webp" alt="Isolation" loading="lazy"><figcaption>Isolation</figcaption></figure>
+  <figure class="m3"><img src="img/briques.webp" alt="Maison en briques" loading="lazy"><figcaption>Ravalement</figcaption></figure>
+  <figure class="m4"><img src="img/ite.webp" alt="ITE" loading="lazy"></figure>
+  <figure class="m5"><img src="img/echafaudage.webp" alt="Échafaudage" loading="lazy"></figure>
+  <figure class="m6"><img src="img/sol.webp" alt="Pose de sol" loading="lazy"><figcaption>Sols</figcaption></figure>
+  <figure class="m7"><img src="img/tasseaux.webp" alt="Revêtement mural" loading="lazy"><figcaption>Murs</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec pro" id="equipe"><div class="wrap">
+ <div class="rv"><span class="eyebrow"><i></i>Une équipe professionnelle</span><h2 style="margin-top:.35em">Un savoir-faire qui se voit <span class="r">dans la durée</span></h2></div>
+ <div class="grid2">
+  <article class="rv"><h3>Des chantiers maîtrisés, des délais respectés</h3><p>Confier vos travaux à une entreprise structurée, c'est aussi la garantie d'une organisation rigoureuse. Avec une équipe complète et une flotte de 12 véhicules, nous menons plusieurs chantiers de front sans jamais sacrifier la qualité ni faire glisser les délais. Chaque intervention est planifiée, encadrée et suivie, pour vous éviter les mauvaises surprises et les retards qui pèsent sur un projet.</p></article>
+  <article class="rv"><h3>Un accompagnement et des garanties qui vous protègent</h3><p>Au-delà du geste technique, une équipe professionnelle vous apporte conseil et sérénité. Nous prenons le temps d'étudier votre projet, de vous orienter vers les solutions les plus adaptées et de vous informer sur les aides disponibles, notamment grâce à notre qualification RGE. C'est cette confiance, bâtie depuis 1996, qui fait que nos clients nous renouvellent régulièrement leur fidélité.</p></article>
+ </div>
+ <div class="found">
+  <div class="rv"><span class="eyebrow"><i></i>Notre équipe</span><h2 style="margin:.35em 0 .5em;font-size:clamp(2rem,3.8vw,3rem)">Des artisans passionnés, <span class="r">à votre écoute</span></h2><p>Fondée en 1996 par Frédéric Cros et Jean-Yves Dufaud, deux sapeurs-pompiers volontaires, Bricolonzac a grandi avec ses clients. Aujourd'hui, 18 collaborateurs qualifiés assurent chaque chantier avec le même engagement de rigueur et de proximité.</p><a href="#contact" class="btn b-wh" style="margin-top:1rem">Échanger avec l'équipe</a></div>
+  <div class="duo rv">
+   <div class="per"><div class="mono">FC</div><b>Frédéric Cros</b><span>Co-gérant et fondateur</span></div>
+   <div class="per"><div class="mono">JYD</div><b>Jean-Yves Dufaud</b><span>Co-gérant et fondateur</span></div>
+   <div class="crew">Poseurs, peintres, applicateurs : tous qualifiés et formés en continu</div>
+  </div>
+ </div>
+</div></section>
+
+<div class="num">
+ <div><b>1996</b><span>Année de création</span></div>
+ <div><b>4</b><span>Spécialités du bâtiment</span></div>
+ <div><b>RGE</b><span>Certification Qualibat</span></div>
+ <div><b>34 · 11</b><span>Hérault et Aude</span></div>
+</div>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap rv" style="text-align:center">
+ <span class="eyebrow"><i></i>Nos qualifications</span>
+ <div class="quals"><img src="img/qualibat.png" alt="Qualibat RGE, entreprise qualifiée" loading="lazy"><img src="img/ecoartisan.png" alt="RGE Eco Artisan" loading="lazy"><img src="img/handibat.png" alt="Handibat" loading="lazy"></div>
+</div></section>
+
+<section class="sec zone" id="zone"><div class="wrap">
+ <div class="rv"><span class="eyebrow"><i></i>Zone d'intervention</span><h2 style="margin:.35em 0 .5em">Présents entre Béziers, <span class="r">Lézignan, Narbonne et Carcassonne</span></h2><p>Basés à Olonzac, nous intervenons sur l'ensemble du Minervois et ses environs. Notre connaissance du territoire local garantit des délais d'intervention rapides.</p>
+  <div class="towns"><span class="h">Olonzac</span><span>Béziers</span><span>Lézignan-Corbières</span><span>Narbonne</span><span>Carcassonne</span><span>Minervois</span></div></div>
+ <div class="map rv"><svg viewBox="0 0 540 400" aria-label="Carte schématique de la zone d'intervention">
+  <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#DCE2EE" stroke-width="1"/></pattern></defs>
+  <rect width="540" height="400" fill="url(#g)"/>
+  <circle cx="258" cy="170" r="135" fill="rgba(42,74,139,.08)" stroke="#2A4A8B" stroke-dasharray="6 6"/>
+  <g font-family="Barlow Condensed" font-weight="700" font-size="17" fill="#121E38">
+   <circle cx="258" cy="170" r="9" fill="#CF0822"/><circle class="pin" cx="258" cy="170" r="9" fill="#CF0822"/><text x="274" y="166" font-size="22">OLONZAC</text>
+   <circle cx="420" cy="150" r="6" fill="#2A4A8B"/><text x="432" y="155">BÉZIERS</text>
+   <circle cx="210" cy="250" r="6" fill="#2A4A8B"/><text x="110" y="276">LÉZIGNAN-CORBIÈRES</text>
+   <circle cx="350" cy="275" r="6" fill="#2A4A8B"/><text x="362" y="280">NARBONNE</text>
+   <circle cx="90" cy="230" r="6" fill="#2A4A8B"/><text x="40" y="214">CARCASSONNE</text>
+  </g>
+  <path d="M258 170L420 150M258 170L210 250M258 170L350 275M258 170L90 230" stroke="#2A4A8B" stroke-width="1.5" stroke-dasharray="3 5" opacity=".5"/>
+ </svg></div>
+</div></section>
+
+<section class="sec ct" id="contact"><div class="wrap">
+ <div class="rv"><span class="eyebrow" style="color:#fff"><i></i>Contactez-nous</span><h2 style="margin:.35em 0 .5em">Devis gratuit, <span style="color:#fff;background:var(--rd);padding:0 .15em">réponse sous 48 h</span></h2><p>Un projet de peinture, de façade, de sol ou d'isolation ? Décrivez-le en quelques lignes, nous revenons vers vous rapidement.</p>
+  <div class="cl">
+   <a href="tel:+33468913666"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Nous appeler</small><b>04 68 91 36 66</b></span></a>
+   <a href="mailto:contact@bricolonzac.fr"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg><span><small>Nous écrire</small><b>contact@bricolonzac.fr</b></span></a>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Nous rendre visite</small><b>5 rue de la République, 34210 Olonzac</b></span></div>
+  </div>
+ </div>
+ <form class="rv" onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Merci, réponse sous 48 h'">
+  <h3>Demander un devis gratuit<small>Particulier, bailleur ou promoteur</small></h3>
+  <label>Nom<input required></label>
+  <label>Téléphone<input type="tel" required></label>
+  <label>Courriel<input type="email"></label>
+  <label>Commune du chantier<input></label>
+  <label class="f">Type de travaux<select><option>Revêtement de murs</option><option>Revêtement de sols</option><option>Ravalement de façade</option><option>Isolation thermique</option><option>Plusieurs postes</option></select></label>
+  <label class="f">Votre projet<textarea rows="4"></textarea></label>
+  <button class="btn b-rd" type="submit">Envoyer ma demande</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><div class="fl"><img src="img/logo-b.png" alt=""><b>BRICOLONZAC</b></div><p>Entreprise générale de peinture depuis 1996. Revêtements de murs et sols, ravalement de façade, isolation thermique en Hérault et dans l'Aude.</p></div>
+ <div><h4>Nos services</h4><a href="#services">Revêtement de murs</a><a href="#services">Revêtement de sols</a><a href="#services">Isolation thermique</a><a href="#services">Ravalement de façade</a></div>
+ <div><h4>Contact</h4><a href="tel:+33468913666">04 68 91 36 66</a><a href="mailto:contact@bricolonzac.fr">contact@bricolonzac.fr</a><span>5 rue de la République<br>34210 Olonzac</span></div>
+ <div class="cp">© Bricolonzac · Mentions légales · Charte d'utilisation des données</div>
+</div></footer>
+
+<div class="mbar"><a href="tel:+33468913666" class="btn b-bl">Appeler</a><a href="#contact" class="btn b-rd">Devis gratuit</a></div>
+<button class="totop" id="tt" aria-label="Haut de page"><svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="3"/><circle id="ring" cx="27" cy="27" r="24" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="150.8" stroke-dashoffset="150.8" stroke-linecap="round"/></svg><svg class="ar" viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+const hd=document.getElementById('hd'),tt=document.getElementById('tt'),ring=document.getElementById('ring');
+addEventListener('scroll',()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;hd.classList.toggle('s',y>120);tt.classList.toggle('v',y>600);ring.style.strokeDashoffset=150.8*(1-y/h)},{passive:true});
+tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('bg').onclick=()=>hd.classList.toggle('open');
+document.querySelectorAll('#mn a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const w=['habitat','façade','intérieur','maison'];let k=0;const r=document.getElementById('rot');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{k=(k+1)%w.length;r.textContent=w[k]},2400);
+</script>
+</body>
+</html>
