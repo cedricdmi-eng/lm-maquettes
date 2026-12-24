@@ -1,0 +1,296 @@
+:root{
+	--nuit:var(--wp--preset--color--contrast);--orange:var(--wp--preset--color--accent-1);--bleu:var(--wp--preset--color--accent-2);
+	--profond:var(--wp--preset--color--accent-3);--gris:var(--wp--preset--color--accent-4);--ecume:var(--wp--preset--color--accent-5);--filet:var(--wp--preset--color--accent-6);
+	--bord:clamp(1.25rem,4vw,4rem);--marge:max(var(--bord),calc((100vw - 1480px)/2));--air:clamp(5rem,11vw,10rem);--ease:cubic-bezier(.2,.7,.1,1);
+}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vsf-sort .35s ease both}
+::view-transition-new(root){animation:vsf-entre .6s var(--ease) both}
+@keyframes vsf-sort{to{opacity:0}}
+@keyframes vsf-entre{from{opacity:0;transform:translateY(24px)}}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wp-site-blocks>*,.wp-site-blocks main>*,.wp-site-blocks .wp-block-post-content>*{margin-block:0!important}
+main p{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
+::selection{background:var(--orange);color:var(--nuit)}
+:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.vsf-sec--appel :focus-visible{outline-color:var(--nuit)}
+.vsf-sec{padding-block:var(--air)}
+.has-contrast-background-color,.has-accent-3-background-color{--filet:rgba(255,255,255,.18)}
+
+/* Boutons : une vague de couleur monte au survol */
+.wp-block-button__link,.vsf-form button{position:relative;isolation:isolate;overflow:hidden;transition:color .35s,border-color .35s;cursor:pointer}
+.wp-block-button__link::before,.vsf-form button::before{content:"";position:absolute;inset:-2px;z-index:-1;background:#fff;transform:translateY(102%);transition:transform .5s var(--ease)}
+.wp-block-button__link:hover::before,.vsf-form button:hover::before{transform:none}
+.wp-block-button.is-style-outline .wp-block-button__link{border:1px solid currentColor;padding:calc(1rem - 1px) calc(1.75rem - 1px);background:transparent;color:inherit}
+.wp-block-button.is-style-outline .wp-block-button__link:hover{color:var(--nuit);border-color:#fff}
+.wp-block-buttons{gap:.75rem}
+.vsf-duo__texte .wp-block-button__link::before,.vsf-fiche .wp-block-button__link::before,.vsf-intro .wp-block-button__link::before{background:var(--nuit)}
+.vsf-duo__texte .wp-block-button .wp-block-button__link:hover,.vsf-fiche .wp-block-button .wp-block-button__link:hover,.vsf-intro .wp-block-button .wp-block-button__link:hover{color:#fff;border-color:var(--nuit)}
+
+/* En-tête */
+header.wp-block-template-part{position:fixed;inset:0 0 auto;z-index:50;transition:transform .5s var(--ease)}
+.vsf-entete{padding:1.5rem var(--marge)!important;color:#fff;transition:padding .4s,background-color .4s}
+.defile .vsf-entete{background:rgba(6,26,41,.94);padding-block:.85rem!important}
+.cache-entete header.wp-block-template-part:not(:focus-within){transform:translateY(-101%)}
+.vsf-entete .wp-block-site-logo img{width:clamp(140px,14vw,190px);height:auto;display:block}
+.vsf-entete__droite{gap:2rem!important}
+.vsf-nav{font-size:1.0625rem}
+.vsf-nav .wp-block-navigation__container{gap:1.9rem}
+.vsf-nav a{position:relative;padding-block:.35rem}
+.vsf-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.vsf-nav a:hover::after,.vsf-nav a[aria-current=page]::after{transform:none;transform-origin:left}
+.vsf-nav a:hover{text-decoration:none!important}
+.vsf-entete__cta .wp-block-button__link{padding:.7rem 1.25rem;white-space:nowrap}
+@media(max-width:1099px){
+	.vsf-nav .wp-block-navigation__responsive-container-open:not(.always-shown){display:flex!important;padding:.5rem;margin-right:-.5rem}
+	.vsf-nav .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open){display:none!important}
+	.vsf-nav .wp-block-navigation__responsive-container-open svg,.vsf-nav .wp-block-navigation__responsive-container-close svg{width:32px;height:32px;fill:#fff}
+	.vsf-nav .is-menu-open{padding:1.5rem var(--marge)!important;background:var(--nuit) url(../fonds-marins.svg) center/cover!important}
+	.vsf-nav .is-menu-open .wp-block-navigation__responsive-container-content{align-items:flex-start!important;justify-content:center!important;padding-top:4.5rem!important;min-height:calc(100svh - 6rem)}
+	.vsf-nav .is-menu-open .wp-block-navigation__container{align-items:flex-start!important;gap:.35rem!important}
+	.vsf-nav .is-menu-open a{font-size:clamp(2rem,9vw,3rem);font-weight:300;letter-spacing:-.02em;line-height:1.25}
+	.vsf-nav .is-menu-open li{animation:vsf-monte .7s var(--ease) both}
+	.vsf-nav .is-menu-open li:nth-child(2){animation-delay:.06s}.vsf-nav .is-menu-open li:nth-child(3){animation-delay:.12s}.vsf-nav .is-menu-open li:nth-child(4){animation-delay:.18s}.vsf-nav .is-menu-open li:nth-child(5){animation-delay:.24s}.vsf-nav .is-menu-open li:nth-child(6){animation-delay:.3s}
+	.cache-entete:has(.is-menu-open) header.wp-block-template-part{transform:none}
+	header.wp-block-template-part:has(.is-menu-open){transition:none}
+}
+@media(max-width:640px){.vsf-entete__cta{display:none!important}}
+@keyframes vsf-monte{from{opacity:0;transform:translateY(40px)}}
+
+/* Bannières */
+.wp-block-cover.vsf-hero,.wp-block-cover.vsf-ecole{padding:0;overflow:hidden;overflow:clip;color:#fff;background:var(--nuit)}
+.vsf-hero .wp-block-cover__background,.vsf-ecole .wp-block-cover__background{opacity:1!important}
+.wp-block-cover:is(.vsf-hero,.vsf-ecole) .wp-block-cover__inner-container{z-index:2}
+.vsf-hero{align-items:flex-end!important}
+.vsf-hero .wp-block-cover__inner-container{padding:8rem var(--marge) clamp(2rem,4.5vw,4rem);max-width:none;width:100%}
+.vsf-hero .wp-block-cover__inner-container>*{max-width:var(--wp--style--global--wide-size)!important}
+.vsf-hero h1{margin:0;color:#fff}
+.vsf-hero:not(.vsf-hero--page) h1{font-size:clamp(4rem,13.2vw,13.5rem);line-height:.86;letter-spacing:-.045em;margin-left:-.07em!important}
+.vsf-hero__bas{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-top:clamp(1.75rem,3.5vw,3rem);padding-top:1.5rem;position:relative}
+.vsf-hero__bas::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:rgba(255,255,255,.45);transform-origin:left}
+.vsf-hero__bas>*{margin:0}
+.vsf-hero__intro{font-size:clamp(1.2rem,1.7vw,1.6rem);line-height:1.4;max-width:30ch}
+.vsf-hero--page .vsf-hero__intro{margin-top:1.25rem;max-width:40ch}
+.vsf-hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:0;transition:opacity 1.2s}
+.vsf-hero canvas.pret{opacity:1}
+.vsf-hero .wp-block-cover__background{z-index:1}
+.vsf-hero .wp-block-cover__image-background{object-position:62% 50%}
+@media(max-width:1099px){.vsf-hero:not(.vsf-hero--page) .wp-block-cover__image-background{object-position:90% 50%}}
+@media(max-width:781px){.vsf-hero__bas{flex-direction:column;align-items:flex-start;gap:1.25rem}}
+
+/* Manifeste */
+.vsf-sec--manifeste{padding-block:clamp(7rem,18vw,16rem)}
+.vsf-manifeste{font-size:clamp(1.9rem,4.4vw,4.2rem);font-weight:300;line-height:1.18;letter-spacing:-.025em}
+.vsf-manifeste .mot{opacity:.2;transition:opacity .5s}
+.vsf-manifeste .mot.vu{opacity:1}
+
+/* Volets Lac Champlain et Québec */
+.vsf-volets{display:flex;min-height:100svh;gap:0}
+.vsf-volets>*{margin:0!important}
+.vsf-volet{position:relative;flex:1 1 0;overflow:hidden;overflow:clip;display:flex;align-items:flex-end;transition:flex-grow 1s var(--ease)}
+.vsf-volet .wp-block-image{position:absolute;inset:0;margin:0}
+.vsf-volet .wp-block-image img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.vsf-volet::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,41,.05) 30%,rgba(6,26,41,.88));pointer-events:none}
+.vsf-volet__texte{position:relative;z-index:1;padding:clamp(1.5rem,4vw,4rem) var(--bord);width:min(36rem,100%)}
+.vsf-volet:first-child .vsf-volet__texte{padding-left:var(--marge)}
+.vsf-volet h2{font-size:clamp(2.6rem,5.4vw,5.5rem);margin:0;white-space:nowrap}
+.vsf-volet h2 a{text-decoration:none;color:#fff}
+.vsf-volet h2 a::after{content:"";position:absolute;inset:-100vh -100vw 0 0}
+.vsf-volet p{margin:1rem 0 0;max-width:34ch}
+.vsf-lien{display:inline-block;padding-bottom:.25rem;background:linear-gradient(var(--orange),var(--orange)) 0 100%/2.5rem 2px no-repeat;transition:background-size .7s var(--ease)}
+@media(hover:hover){
+	.vsf-volet:hover{flex-grow:1.7}
+	.vsf-volet:hover img{transform:scale(1.05)}
+	.vsf-volet:hover .vsf-lien{background-size:100% 2px}
+}
+@media(max-width:781px){.vsf-volets{flex-direction:column}.vsf-volet{min-height:78svh}}
+
+/* Flotte : défilement horizontal épinglé */
+.vsf-flotte{position:relative}
+.vsf-flotte__cadre{padding-block:var(--air);overflow:hidden}
+.vsf-flotte__tete{display:grid;grid-template-columns:1.6fr 1fr;gap:1.5rem 3rem;align-items:end;padding-inline:var(--marge);margin-bottom:clamp(2rem,4vw,3.5rem)}
+.vsf-flotte__tete>*{margin:0}
+.vsf-flotte__tete p{color:var(--gris);max-width:36ch}
+.vsf-flotte__piste{display:flex;gap:clamp(1rem,2vw,2rem);padding-inline:var(--marge);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--marge);scrollbar-width:none}
+.vsf-flotte__piste::-webkit-scrollbar{display:none}
+.vsf-bateau{position:relative;flex:0 0 min(78vw,30rem);margin:0!important;scroll-snap-align:start}
+.vsf-bateau .wp-block-image{margin:0;aspect-ratio:4/3;overflow:hidden}
+.vsf-bateau img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.vsf-bateau:hover img{transform:scale(1.05)}
+.vsf-bateau__texte{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding-top:1.1rem;align-items:baseline}
+.vsf-bateau__texte>*{margin:0}
+.vsf-bateau h3 a{text-decoration:none}
+.vsf-bateau h3 a::after{content:"";position:absolute;inset:0}
+.vsf-bateau__modele{text-align:right;color:var(--gris)}
+.vsf-bateau__spec,.vsf-bateau__prix{grid-column:1/-1}
+.vsf-bateau__spec{color:var(--gris)}
+.vsf-bateau__prix{margin-top:.5rem!important;font-weight:500;color:var(--bleu)}
+@media(max-width:781px){.vsf-flotte__tete{grid-template-columns:1fr}.vsf-bateau__texte{grid-template-columns:1fr}.vsf-bateau__modele{text-align:left}}
+.epingle .vsf-flotte__cadre{position:sticky;top:0;height:100vh;padding-block:0;display:flex;flex-direction:column;justify-content:center}
+.epingle .vsf-flotte__piste{overflow:visible;width:max-content;will-change:transform}
+.epingle .vsf-bateau{flex-basis:clamp(20rem,min(34vw,62vh),36rem)}
+.vsf-flotte__jauge{height:1px;background:var(--filet);margin:clamp(2rem,4vh,3.5rem) var(--marge) 0}
+.vsf-flotte__jauge i{display:block;height:3px;margin-top:-1px;background:var(--orange);transform-origin:left;transform:scaleX(0)}
+
+/* Image et texte */
+.vsf-image{margin:0;overflow:hidden;overflow:clip}
+.vsf-image img{width:100%;display:block}
+.vsf-duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem);align-items:center}
+.vsf-duo>*{margin:0}
+.vsf-duo>.vsf-image img{aspect-ratio:4/5;object-fit:cover}
+.vsf-intro+.vsf-duo>.vsf-image img{aspect-ratio:16/10}
+.vsf-intro+*{margin-top:clamp(3rem,7vw,6rem)!important}
+.vsf-duo__texte>*{margin:0}.vsf-duo__texte>*+*{margin-top:1.6rem}
+.vsf-liste{list-style:none;padding:0;margin:0}
+.vsf-liste li{padding:.8rem 0;border-top:1px solid var(--filet)}
+.vsf-liste li:last-child{border-bottom:1px solid var(--filet)}
+.vsf-liste strong{font-weight:500}
+.vsf-intro{display:grid;grid-template-columns:1.15fr 1fr;gap:1.5rem clamp(2rem,7vw,7rem);align-items:start}
+.vsf-intro>*{margin:0}
+.vsf-texte{font-size:1.2rem}
+.vsf-texte>*{margin:0}.vsf-texte>*+*{margin-top:1.25rem}
+.vsf-panoramas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2vw,2rem)}
+.vsf-panoramas .vsf-image img{aspect-ratio:3/2;object-fit:cover}
+.vsf-image--large img{aspect-ratio:2/1;object-fit:cover}
+@media(max-width:860px){.vsf-duo,.vsf-intro{grid-template-columns:1fr}.vsf-panoramas{grid-template-columns:1fr}.vsf-duo>.vsf-image img{aspect-ratio:4/3}}
+
+/* Chiffres */
+.vsf-sec--chiffres{padding-block:clamp(4rem,8vw,7rem)}
+.vsf-chiffres{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2.5rem clamp(1.5rem,4vw,4rem)}
+.vsf-chiffre{margin:0;border-top:1px solid var(--filet);padding-top:1.5rem}
+.vsf-chiffre>*{margin:0;max-width:26ch}
+.vsf-chiffre__n{font-size:clamp(3.6rem,8.2vw,8.5rem);font-weight:300;line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums;white-space:nowrap;margin-bottom:.9rem!important}
+@media(max-width:860px){.vsf-chiffres{grid-template-columns:1fr}}
+
+/* École */
+.vsf-ecole .wp-block-cover__inner-container{padding:8rem var(--marge);width:100%}
+.vsf-ecole .wp-block-cover__inner-container>*{max-width:var(--wp--style--global--content-size)}
+.vsf-ecole .wp-block-cover__inner-container>h2{max-width:min(var(--wp--style--global--content-size),100%)}
+.vsf-ecole h2{color:#fff;margin:0}
+.vsf-ecole p{box-sizing:border-box;font-size:1.2rem;padding-right:max(0px,100% - 33rem);margin-top:1.75rem}
+.vsf-ecole .wp-block-buttons{margin-top:2.25rem}
+
+/* Périple : route tracée sur la carte */
+.vsf-sec--periple{background-image:url(../fonds-marins.svg);background-size:cover;background-position:center}
+.vsf-periple{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem clamp(2rem,7vw,7rem)}
+.vsf-periple>*{margin:0}
+.vsf-periple__tete{align-self:start;position:sticky;top:8rem}
+.vsf-periple__tete>*{margin:0}.vsf-periple__tete>*+*{margin-top:1.6rem}
+.vsf-periple__tete p{font-size:1.2rem;max-width:36ch}
+.vsf-route{list-style:none;padding:0;position:relative}
+.vsf-route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.vsf-route li{position:relative;font-size:clamp(1.4rem,2.2vw,2.1rem);font-weight:300;line-height:1.2;padding:1.6rem 0 1.6rem 3.5rem;margin:0}
+.vsf-route li::before{content:"";position:absolute;left:0;top:50%;width:14px;height:14px;margin-top:-7px;border:2px solid var(--orange);border-radius:50%;background:var(--nuit);z-index:1;transition:background-color .4s,box-shadow .6s}
+.vsf-route li.atteint::before{background:var(--orange);box-shadow:0 0 0 8px rgba(235,122,57,.2)}
+.vsf-route li{transition:opacity .6s}
+.js .vsf-route li:not(.atteint){opacity:.45}
+.vsf-route li:nth-of-type(even){margin-left:clamp(1.5rem,8vw,8rem)}
+.vsf-route li:nth-of-type(4n+3){margin-left:clamp(.5rem,3vw,3rem)}
+@media(max-width:860px){.vsf-periple{grid-template-columns:1fr}.vsf-periple__tete{position:static}}
+
+/* Appel final */
+.vsf-sec--appel{color:var(--nuit)}
+.vsf-sec--appel h2{font-size:clamp(2.8rem,8vw,8rem);line-height:.95;margin:0}
+.vsf-sec--appel p{font-size:1.3rem;margin-top:1.5rem}
+.vsf-sec--appel .wp-block-buttons{margin-top:2.25rem}
+.vsf-sec--appel .wp-block-button:not(.is-style-outline) .wp-block-button__link{background:var(--nuit);color:#fff}
+.vsf-sec--appel .wp-block-button .wp-block-button__link:hover{color:var(--nuit)}
+
+/* Fiches de bateaux */
+.vsf-note{color:var(--gris);max-width:62ch!important;margin-left:max(0px,(100% - var(--wp--style--global--content-size))/2)!important}
+.vsf-fiche{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,5vw,5rem);align-items:center;margin-top:clamp(3.5rem,8vw,7rem)!important}
+.vsf-fiche>*{margin:0}
+.vsf-fiche:nth-of-type(even)>.vsf-image{order:2}
+.vsf-fiche>.vsf-image img{aspect-ratio:1/1;object-fit:cover}
+.vsf-fiche h3{font-size:clamp(2.2rem,4vw,3.6rem)}
+.vsf-fiche__texte>*{margin:0}.vsf-fiche__texte>*+*{margin-top:1.1rem}
+.vsf-fiche__texte .vsf-fiche__modele{margin-top:.4rem;color:var(--bleu);font-size:1.2rem}
+.vsf-fiche__texte .wp-block-buttons{margin-top:1.75rem}
+.vsf-tarifs table{border:0;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.vsf-tarifs thead{border:0}
+.vsf-tarifs th,.vsf-tarifs td{border:0;border-bottom:1px solid var(--filet);padding:.75rem 0;text-align:right;font-weight:400}
+.vsf-tarifs th{font-size:1rem;color:var(--gris)}
+.vsf-tarifs th:first-child,.vsf-tarifs td:first-child{text-align:left}
+.vsf-tarifs td:nth-child(2){font-weight:500}
+.vsf-tarifs tbody tr{transition:background-color .25s}
+.vsf-tarifs tbody tr:hover{background:#fff}
+@media(max-width:860px){.vsf-fiche{grid-template-columns:1fr}.vsf-fiche:nth-of-type(even)>.vsf-image{order:0}.vsf-fiche>.vsf-image img{aspect-ratio:4/3}}
+
+/* Conditions */
+.vsf-conditions{margin-top:clamp(2rem,4vw,3.5rem);border-top:1px solid var(--filet)}
+.vsf-conditions details{margin:0;border-bottom:1px solid var(--filet);interpolate-size:allow-keywords}
+.vsf-conditions summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0;font-size:clamp(1.25rem,2vw,1.6rem)}
+.vsf-conditions summary::-webkit-details-marker{display:none}
+.vsf-conditions summary::after{content:"";flex:none;width:.7rem;height:.7rem;border:solid var(--orange);border-width:0 2px 2px 0;transform:translateY(-25%) rotate(45deg);transition:transform .4s var(--ease)}
+.vsf-conditions details[open] summary::after{transform:translateY(25%) rotate(225deg)}
+.vsf-conditions details>p{margin:0 0 1rem;max-width:68ch}
+.vsf-conditions details>p:last-child{padding-bottom:1rem}
+.vsf-conditions details::details-content{height:0;overflow:clip;transition:height .5s var(--ease),content-visibility .5s allow-discrete}
+.vsf-conditions details[open]::details-content{height:auto}
+
+/* Équipe et contact */
+.vsf-sec--titre{padding-top:clamp(10rem,20vw,17rem);padding-bottom:clamp(4rem,8vw,7rem);background-image:url(../fonds-marins.svg);background-size:cover;background-position:center}
+.vsf-sec--titre h1{margin:0}
+.vsf-sec--titre>.vsf-hero__intro{margin-top:1.75rem;max-width:var(--wp--style--global--content-size)}
+.vsf-membre{display:grid;grid-template-columns:minmax(0,24rem) 1fr;gap:clamp(1.5rem,6vw,6rem);align-items:center}
+.vsf-membre+.vsf-membre{margin-top:clamp(4rem,9vw,8rem)!important}
+.vsf-membre>*{margin:0}
+.vsf-membre .vsf-image img{aspect-ratio:4/5;object-fit:cover}
+.vsf-membre__texte>*{margin:0;max-width:56ch}.vsf-membre__texte>*+*{margin-top:1.1rem}
+.vsf-membre__texte .vsf-membre__role{margin-top:.6rem;color:var(--bleu);font-size:1.2rem}
+@media(max-width:781px){.vsf-membre{grid-template-columns:1fr}}
+.vsf-contact{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem clamp(2rem,7vw,7rem);align-items:start}
+.vsf-contact>*{margin:0}
+.vsf-contact h1{font-size:clamp(3rem,6.4vw,6.4rem)}
+.vsf-contact .vsf-hero__intro{margin-top:1.5rem}
+.vsf-coord{margin-top:3rem}.vsf-coord>*{margin:.9rem 0 0}
+.vsf-tel{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:300;letter-spacing:-.02em}.vsf-tel a{text-decoration:none}
+.vsf-sec--contact{padding-top:clamp(9rem,14vw,13rem)}
+.vsf-form{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1.5rem}
+.vsf-form p{margin:0;min-width:0}
+.vsf-form label{display:block;margin-bottom:.35rem;font-size:1rem}
+.vsf-form input:not([type=checkbox]),.vsf-form select,.vsf-form textarea{width:100%;box-sizing:border-box;font:inherit;color:#fff;color-scheme:dark;background:rgba(6,26,41,.6);border:1px solid rgba(255,255,255,.42);border-radius:0;padding:.8rem .9rem;min-height:3.35rem;transition:border-color .25s}
+.vsf-form :is(input,select,textarea):focus{border-color:var(--orange);outline:1px solid var(--orange);outline-offset:0}
+.vsf-form__case label{display:flex;gap:.7rem;align-items:flex-start;margin:0}
+.vsf-form__case input{width:1.25rem;height:1.25rem;margin:.15rem 0 0;accent-color:var(--orange);flex:none}
+.vsf-form__large,.vsf-form__msg{grid-column:1/-1}
+.vsf-form button{border:0;font:inherit;font-weight:500;padding:1rem 1.75rem;background:var(--orange);color:var(--nuit)}
+.vsf-form__piege{position:absolute;left:-9999px}
+.vsf-form__msg{padding:1rem 1.25rem;background:#fff;color:var(--nuit)}
+@media(max-width:860px){.vsf-contact{grid-template-columns:1fr}}
+@media(max-width:480px){.vsf-form{grid-template-columns:1fr}}
+
+/* Pied de page */
+footer.wp-block-template-part{background:var(--nuit);color:#fff}
+.vsf-pied{padding-block:clamp(3.5rem,7vw,6rem) 1.75rem}
+.vsf-pied__grille{display:grid;grid-template-columns:2fr 1.3fr 1.3fr 1fr;gap:2rem}
+.vsf-pied__grille>*{margin:0}.vsf-pied__grille p{margin:0}
+.vsf-pied__grille .wp-block-site-logo+p{margin-top:1.25rem}
+.vsf-pied a{text-decoration-color:rgba(255,255,255,.35);text-underline-offset:.2em;transition:color .2s}
+.vsf-pied a:hover{color:var(--orange)}
+.vsf-pied__bas{margin-top:3.5rem;font-size:1rem;color:#B9C8D2}
+@media(max-width:960px){.vsf-pied__grille{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.vsf-pied__grille{grid-template-columns:1fr}}
+
+/* Mouvement, seulement avec JavaScript et sans préférence contraire */
+@media(prefers-reduced-motion:no-preference){
+	.js .vsf-hero .ligne,.js .titre-anime .ligne{display:block;overflow:clip;overflow-clip-margin:.02em;padding-bottom:.12em;margin-bottom:-.12em}
+	.js .ligne>span{display:block;transform:translateY(112%);transition:transform 1.3s var(--ease)}
+	.js .ligne:nth-child(2)>span{transition-delay:.12s}
+	.js .vu>.ligne>span{transform:none}
+	.js .vsf-hero__bas::before{transform:scaleX(0);transition:transform 1.6s .5s var(--ease)}
+	.js .vsf-hero__bas>*{opacity:0;transform:translateY(20px);transition:opacity 1s .8s,transform 1s .8s var(--ease)}
+	.js .vsf-hero.vu .vsf-hero__bas::before{transform:none}
+	.js .vsf-hero.vu .vsf-hero__bas>*{opacity:1;transform:none}
+	.js .rv{opacity:0;transform:translateY(36px)}
+	.js .rv.vu{opacity:1;transform:none;transition:opacity 1s var(--d,0s),transform 1.1s var(--d,0s) var(--ease)}
+	.js .vsf-image img{clip-path:inset(100% 0 0 0);transform:scale(1.18)}
+	.js .vsf-image.vu img{clip-path:inset(0);transform:none;transition:clip-path 1.4s var(--ease),transform 1.8s var(--ease)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.js .rv,.js .vsf-hero__bas>*{opacity:1!important;transform:none!important}.js .vsf-image img{clip-path:none!important}.js .ligne>span{transform:none!important}}
+
+/* Éditeur : sections à hauteur raisonnable */
+.editor-styles-wrapper .vsf-volets{min-height:600px}
+.editor-styles-wrapper .wp-block-cover.vsf-hero,.editor-styles-wrapper .wp-block-cover.vsf-ecole{min-height:640px!important}

@@ -1,0 +1,31 @@
+{
+ "$schema":"https://schemas.wp.org/trunk/theme.json","version":3,
+ "settings":{
+  "color":{"defaultPalette":false,"palette":[
+   {"color":"#FFFFFF","name":"Blanc","slug":"base"},
+   {"color":"#061A29","name":"Bleu nuit","slug":"contrast"},
+   {"color":"#EB7A39","name":"Orange VSF","slug":"accent-1"},
+   {"color":"#00517A","name":"Bleu VSF","slug":"accent-2"},
+   {"color":"#0B2E45","name":"Bleu profond","slug":"accent-3"},
+   {"color":"#4D6475","name":"Gris marin","slug":"accent-4"},
+   {"color":"#F3F6F8","name":"Écume","slug":"accent-5"},
+   {"color":"#D3DDE4","name":"Filet","slug":"accent-6"}]},
+  "layout":{"contentSize":"1480px","wideSize":"1480px"},
+  "typography":{"fluid":true,"fontFamilies":[{"name":"Jost","slug":"jost","fontFamily":"Jost, 'Century Gothic', Futura, sans-serif","fontFace":[{"fontFamily":"Jost","fontStyle":"normal","fontWeight":"100 900","fontDisplay":"swap","src":["file:./assets/fonts/jost.woff2"]}]}]}
+ },
+ "styles":{
+  "color":{"background":"var:preset|color|base","text":"var:preset|color|contrast"},
+  "spacing":{"blockGap":"1.25rem","padding":{"left":"clamp(1.25rem, 4vw, 4rem)","right":"clamp(1.25rem, 4vw, 4rem)"}},
+  "typography":{"fontFamily":"var:preset|font-family|jost","fontSize":"1.125rem","fontWeight":"400","lineHeight":"1.6","letterSpacing":"0"},
+  "elements":{
+   "heading":{"typography":{"fontFamily":"var:preset|font-family|jost","fontWeight":"300","letterSpacing":"-0.025em","lineHeight":"1.05"}},
+   "h1":{"typography":{"fontSize":"clamp(3.1rem, 8.4vw, 8.5rem)","lineHeight":"0.95"}},
+   "h2":{"typography":{"fontSize":"clamp(2.3rem, 5vw, 4.75rem)"}},
+   "h3":{"typography":{"fontSize":"clamp(1.6rem, 2.4vw, 2.3rem)"}},
+   "h4":{"typography":{"fontSize":"1.25rem","fontWeight":"500","letterSpacing":"0"}},
+   "link":{"color":{"text":"currentColor"}},
+   "button":{"border":{"radius":"0"},"color":{"background":"var:preset|color|accent-1","text":"var:preset|color|contrast"},"typography":{"fontSize":"1.0625rem","fontWeight":"500"},"spacing":{"padding":{"top":"1rem","bottom":"1rem","left":"1.75rem","right":"1.75rem"}},":hover":{"color":{"background":"var:preset|color|accent-1","text":"var:preset|color|contrast"}}}
+  }
+ },
+ "templateParts":[{"area":"header","name":"header","title":"En-tête"},{"area":"footer","name":"footer","title":"Pied de page"}]
+}
