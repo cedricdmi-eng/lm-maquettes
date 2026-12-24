@@ -29,8 +29,8 @@ main p{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
 .vsf-duo__texte .wp-block-button .wp-block-button__link:hover,.vsf-fiche .wp-block-button .wp-block-button__link:hover,.vsf-intro .wp-block-button .wp-block-button__link:hover{color:#fff;border-color:var(--nuit)}
 
 /* En-tête */
-header.wp-block-template-part{position:fixed;inset:0 0 auto;z-index:50;transition:transform .5s var(--ease)}
-.vsf-entete{padding:1.5rem var(--marge)!important;color:#fff;transition:padding .4s,background-color .4s}
+header.wp-block-template-part{position:fixed;inset:var(--wp-admin--admin-bar--height,0px) 0 auto;z-index:50;transition:transform .5s var(--ease)}
+.vsf-entete{padding:1.9rem var(--marge) 1.5rem!important;color:#fff;transition:padding .4s,background-color .4s}
 .defile .vsf-entete{background:rgba(6,26,41,.94);padding-block:.85rem!important}
 .cache-entete header.wp-block-template-part:not(:focus-within){transform:translateY(-101%)}
 .vsf-entete .wp-block-site-logo img{width:clamp(140px,14vw,190px);height:auto;display:block}
@@ -57,6 +57,10 @@ header.wp-block-template-part{position:fixed;inset:0 0 auto;z-index:50;transitio
 }
 @media(max-width:640px){.vsf-entete__cta{display:none!important}}
 @keyframes vsf-monte{from{opacity:0;transform:translateY(40px)}}
+
+/* Barre d'administration : sous 600 px, elle défile avec la page */
+@media(max-width:600px){.admin-bar.admin-bar header.wp-block-template-part{transition:transform .5s var(--ease),top .3s}.defile .admin-bar header.wp-block-template-part{top:0}}
+.cache-entete .admin-bar header.wp-block-template-part:not(:focus-within){transform:translateY(calc(-101% - var(--wp-admin--admin-bar--height,0px)))}
 
 /* Bannières */
 .wp-block-cover.vsf-hero,.wp-block-cover.vsf-ecole{padding:0;overflow:hidden;overflow:clip;color:#fff;background:var(--nuit)}

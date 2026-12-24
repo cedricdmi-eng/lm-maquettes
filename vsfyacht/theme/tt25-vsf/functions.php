@@ -2,7 +2,7 @@
 /** VSF Yacht, thème enfant de Twenty Twenty-Five. */
 defined( 'ABSPATH' ) || exit;
 
-const VSF_VERSION = '1.0.0';
+const VSF_VERSION = '1.0.1';
 
 add_action( 'after_setup_theme', function () {
 	add_editor_style( 'assets/css/site.css' );
