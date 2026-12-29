@@ -159,6 +159,15 @@ header.wp-block-template-part{position:fixed;inset:var(--wp-admin--admin-bar--he
 .vsf-image--large img{aspect-ratio:2/1;object-fit:cover}
 @media(max-width:860px){.vsf-duo,.vsf-intro{grid-template-columns:1fr}.vsf-panoramas{grid-template-columns:1fr}.vsf-duo>.vsf-image img{aspect-ratio:4/3}}
 
+/* Emplacement d'une photo à venir */
+.vsf-attente{display:flex;align-items:flex-end;padding:1.5rem;color:#fff;background:var(--profond) url(../fonds-marins.svg) center/cover}
+.vsf-attente p{margin:0}
+.vsf-bateau .vsf-attente{aspect-ratio:4/3}
+.vsf-fiche>.vsf-attente{aspect-ratio:4/3;align-self:stretch;width:100%;box-sizing:border-box}
+.vsf-membre>.vsf-attente{aspect-ratio:4/5}
+
+@media(max-width:781px){.vsf-membre>.vsf-attente{aspect-ratio:16/9}}
+
 /* Chiffres */
 .vsf-sec--chiffres{padding-block:clamp(4rem,8vw,7rem)}
 .vsf-chiffres{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2.5rem clamp(1.5rem,4vw,4rem)}

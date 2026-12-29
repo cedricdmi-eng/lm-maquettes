@@ -270,10 +270,11 @@
 	/* Formulaire : voilier choisi, plan d'eau et délai anti-robots */
 	$$('.vsf-form').forEach((f) => {
 		const q = new URLSearchParams(location.search);
-		const noms = { latika: 'Latika', 'sea-wolf': 'Sea Wolf', desirade: 'Desirade', 'folies-a-deux': 'Folies à Deux', 'mlle-chouinie': 'Mlle Chouinie', '7e-ciel': '7e ciel' };
+		const noms = { 'la-gaspesienne': 'La Gaspésienne', desirade: 'Desirade', 'folies-a-deux': 'Folies à Deux', '7e-ciel': '7e ciel' };
 		const b = q.get('bateau');
 		if (noms[b]) f.demande.value = `Voilier souhaité : ${noms[b]}\n`;
-		if (q.get('zone') === 'quebec' || b === 'mlle-chouinie' || b === '7e-ciel') f.zone.selectedIndex = 1;
+		if (q.get('zone') === 'quebec' || b === 'desirade' || b === '7e-ciel') f.zone.selectedIndex = 1;
+		if (q.get('zone') === 'autre') f.zone.selectedIndex = 3;
 		const t0 = Date.now();
 		/* Si l'envoi échoue, le texte saisi est remis en place. */
 		const champs = ['nom', 'courriel', 'tel', 'zone', 'depart', 'retour_date', 'demande'];

@@ -1,6 +1,9 @@
 <?php
 /** Exécuté une seule fois : images, pages, menu, réglages. */
 defined( 'ABSPATH' ) || exit;
+if ( ! add_option( 'vsf_setup_fait', gmdate( 'c' ), '', false ) ) {
+	return;
+}
 require_once ABSPATH . 'wp-admin/includes/image.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
 
@@ -43,13 +46,12 @@ foreach ( $pages as $slug => $p ) {
 	}
 }
 
-if ( ! get_posts( array( 'post_type' => 'wp_navigation', 'name' => 'menu-principal', 'numberposts' => 1 ) ) ) {
-	$menu = '';
-	foreach ( array( 'Lac Champlain' => '/lac-champlain/', 'Québec' => '/quebec/', 'Courtage' => '/#courtage', 'École de voile' => '/#ecole', 'Équipe' => '/equipe/', 'Contact' => '/contact/' ) as $l => $u ) {
-		$menu .= '<!-- wp:navigation-link ' . wp_json_encode( array( 'label' => $l, 'url' => $u, 'kind' => 'custom' ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . " /-->\n";
-	}
-	wp_insert_post( wp_slash( array( 'post_type' => 'wp_navigation', 'post_status' => 'publish', 'post_name' => 'menu-principal', 'post_title' => 'Menu principal', 'post_content' => $menu ) ) );
+$nav = get_posts( array( 'post_type' => 'wp_navigation', 'name' => 'menu-principal', 'numberposts' => 1 ) );
+$menu = '';
+foreach ( array( 'Lac Champlain' => '/lac-champlain/', 'Québec' => '/quebec/', 'Courtage' => '/courtage/', 'École de voile' => '/#ecole', 'Équipe' => '/equipe/', 'Contact' => '/contact/' ) as $l => $u ) {
+	$menu .= '<!-- wp:navigation-link ' . wp_json_encode( array( 'label' => $l, 'url' => $u, 'kind' => 'custom' ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . " /-->\n";
 }
+wp_insert_post( wp_slash( array( 'ID' => $nav ? $nav[0]->ID : 0, 'post_type' => 'wp_navigation', 'post_status' => 'publish', 'post_name' => 'menu-principal', 'post_title' => 'Menu principal', 'post_content' => $menu ) ) );
 
 set_theme_mod( 'custom_logo', $ids['logo-vsf-yacht-blanc'] ?? 0 );
 update_option( 'site_logo', $ids['logo-vsf-yacht-blanc'] ?? 0 );

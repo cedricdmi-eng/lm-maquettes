@@ -26,7 +26,7 @@ add_shortcode( 'vsf_devis', function () {
 		<p><label for="d-depart">Départ</label><input id="d-depart" name="depart" type="date"></p>
 		<p><label for="d-retour">Retour</label><input id="d-retour" name="retour_date" type="date"></p>
 		<p class="vsf-form__case"><label><input type="checkbox" name="flexible" value="oui"> Mes dates sont flexibles</label></p>
-		<p class="vsf-form__case"><label><input type="checkbox" name="rachat" value="oui"> Je veux l’option de rachat de caution</label></p>
+		<p class="vsf-form__case"><label><input type="checkbox" name="rachat" value="oui"> Je veux l’option de rachat de caution (lac Champlain)</label></p>
 		<p class="vsf-form__large"><label for="d-demande">Votre demande</label><textarea id="d-demande" name="demande" rows="5" required maxlength="4000"></textarea></p>
 		<p class="vsf-form__large"><button type="submit" class="wp-element-button">Envoyer ma demande</button></p>
 	</form>
