@@ -230,6 +230,18 @@ header.wp-block-template-part{position:fixed;inset:var(--wp-admin--admin-bar--he
 .vsf-tarifs tbody tr:hover{background:#fff}
 @media(max-width:860px){.vsf-fiche{grid-template-columns:1fr}.vsf-fiche:nth-of-type(even)>.vsf-image{order:0}.vsf-fiche>.vsf-image img{aspect-ratio:4/3}}
 
+/* Fiche avec galerie : photos entières, sans recadrage des vues extérieures */
+.vsf-fiche--large>.vsf-image img{aspect-ratio:16/9}
+.vsf-fiche--large:nth-of-type(even)>.vsf-image{order:0}
+.vsf-fiche--large:nth-of-type(even){grid-template-columns:1.1fr 1fr}
+.vsf-fiche__galerie{grid-column:1/-1;display:flex;gap:clamp(.5rem,1vw,1rem)}
+.vsf-fiche__galerie>*{margin:0;flex:1.3333 1 0;min-width:0}
+.vsf-fiche__galerie>:last-child{flex-grow:1.7778}
+.vsf-fiche__galerie img{aspect-ratio:4/3;object-fit:cover}
+.vsf-fiche__galerie>:last-child img{aspect-ratio:16/9}
+.vsf-bateau img[src*="la-gaspesienne"]{object-position:100% 50%}
+@media(max-width:860px){.vsf-fiche--large:nth-of-type(even){grid-template-columns:1fr}.vsf-fiche--large>.vsf-image img{aspect-ratio:16/9}.vsf-fiche__galerie{display:grid;grid-template-columns:1fr 1fr}.vsf-fiche__galerie>:last-child{grid-column:1/-1}}
+
 /* Conditions */
 .vsf-conditions{margin-top:clamp(2rem,4vw,3.5rem);border-top:1px solid var(--filet)}
 .vsf-conditions details{margin:0;border-bottom:1px solid var(--filet);interpolate-size:allow-keywords}
@@ -273,6 +285,10 @@ header.wp-block-template-part{position:fixed;inset:var(--wp-admin--admin-bar--he
 .vsf-form__msg{padding:1rem 1.25rem;background:#fff;color:var(--nuit)}
 @media(max-width:860px){.vsf-contact{grid-template-columns:1fr}}
 @media(max-width:480px){.vsf-form{grid-template-columns:1fr}}
+
+/* Photo agrandie : aucune animation ni recadrage du thème */
+.wp-lightbox-overlay .vsf-image{overflow:visible}
+.js .wp-lightbox-overlay .vsf-image img{clip-path:none!important;transform:none!important;transition:none!important}
 
 /* Pied de page */
 footer.wp-block-template-part{background:var(--nuit);color:#fff}
