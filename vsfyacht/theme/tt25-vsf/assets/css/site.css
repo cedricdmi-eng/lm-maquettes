@@ -88,6 +88,9 @@ header.wp-block-template-part{position:fixed;inset:var(--wp-admin--admin-bar--he
 .vsf-manifeste{font-size:clamp(1.9rem,4.4vw,4.2rem);font-weight:300;line-height:1.18;letter-spacing:-.025em}
 .vsf-manifeste .mot{opacity:.2;transition:opacity .5s}
 .vsf-manifeste .mot.vu{opacity:1}
+.vsf-sec--engagement{padding-block:clamp(5rem,11vw,10rem)}
+.vsf-sec--engagement h2{font-size:clamp(1.3rem,2vw,1.7rem);margin:0 0 1.5rem}
+.vsf-sec--titre>.vsf-courtage__intro{margin-top:1.25rem;font-size:1.2rem;max-width:62ch;margin-left:max(0px,calc((100% - var(--wp--style--global--content-size))/2))!important}
 
 /* Volets Lac Champlain et Québec */
 .vsf-volets{display:flex;min-height:100svh;gap:0}
